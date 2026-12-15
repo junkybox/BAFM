@@ -1,14 +1,18 @@
-# B-AFM
+# B-AFM: Belief-Conditioned Active Flow Matching
+
+*Selective Frontier Deferral for Efficient Autonomous Robot Exploration*
 
 [설치와 실행](docs/README.md) · [확인 실험](experiments/README.md) · [한국 특허 초안과 검토 자료](patents/README.md)
 
 이 비공개 저장소에는 출원 검토 중인 자료가 포함되어 있다.
 
-B-AFM(Belief-Conditioned Active Flow Matching)은 이동 로봇이 부분 점유 지도에서 탐사할 경계(frontier)를 선택하는 방법이다. Discrete Flow Matching으로 목표 순서를 생성하고, 관측된 자유 공간에서 경로를 검증한 뒤 첫 구간만 이동한다. 이동 후에는 새 관측으로 지도를 갱신하고 다시 계획한다.
+**B-AFM**은 이동 로봇이 부분 점유 지도에서 다음 탐사 목표를 선택하는 방법을 연구하는 프로젝트다. **선택적 탐사 경계 보류(Selective Frontier Deferral, SFD)**는 이 프로젝트에서 개발한 제어 방법으로, 현재 특허 초안의 핵심 기술이다.
+
+실험에서 `bafm`은 탐사 중 관측한 피드백으로 생성 모델을 갱신하는 기존 비교 정책이다. SFD를 구현한 `defer_geo`와 `defer_bounded`는 학습된 Discrete Flow Matching 모델의 가중치를 고정하고, 실제 관측 결과에 따라 첫 목표로 선택할 수 있는 관측점과 그 선택 확률을 조정한다.
 
 ## 선택적 frontier 보류
 
-로봇이 가까운 관측점을 들렀다가 다른 구역으로 가는 경우와 그 구역으로 곧장 가는 경우를 비교한다. `defer_geo`는 다음 절차로 첫 목표를 정한다.
+SFD는 가까운 관측점을 경유할 때 추가로 이동하는 거리에 비해 새로 관측할 수 있는 면적이 충분한지 판단한다. `defer_geo`는 기하학적 면적 상한을 직접 사용하고, `defer_bounded`는 이 상한을 넘지 않도록 제한한 신경망 예측값을 사용한다. 다음은 `defer_geo`가 첫 목표를 정하는 과정이다.
 
 1. 같은 대안 지점까지 두 경로의 거리 차이를 구한다. 지금까지 실제로 이동한 거리당 새로 관측한 자유 면적을 이용해 이 추가 거리를 면적으로 환산한다.
 2. 한 번의 이동으로 도착할 수 있는 기준점에서 새로 볼 수 있는 면적의 상한을 계산한다. 상한이 환산 면적보다 작고 설정한 한도 이하라면 국소 경계를 보류하고 대안 경로의 첫 구간을 검증한다.
