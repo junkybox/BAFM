@@ -1,0 +1,28 @@
+{
+  "distinct_map_hashes": 34,
+  "flow_sha256": "e71e4708b39e8d26dcece707e4f13ea6475820928adb3a5ee11d93366d89df8e",
+  "config_map_model_device_and_split_verified": true,
+  "summary": {
+    "runs/bafm/validation/2026-12-15/selective_01/dev": {
+      "episodes": 84,
+      "steps": 7709,
+      "collisions": 0,
+      "failures": 0,
+      "fallbacks": 0
+    },
+    "runs/bafm/evaluation/2026-12-15/selective_01": {
+      "episodes": 216,
+      "steps": 19660,
+      "collisions": 0,
+      "failures": 0,
+      "fallbacks": 14
+    },
+    "runs/bafm/evaluation/2026-12-15/selective_confirm_01": {
+      "episodes": 160,
+      "steps": 15109,
+      "collisions": 0,
+      "failures": 0,
+      "fallbacks": 0
+    }
+  }
+}

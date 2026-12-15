@@ -1,0 +1,14 @@
+{
+  "purpose": "development_map_integration_only",
+  "epochs": 200,
+  "batch_size": 64,
+  "learning_rate": 0.001,
+  "hidden": 32,
+  "model_seeds": [0, 1, 2],
+  "modes": ["executed", "interval", "pairwise"],
+  "map_split": {"train": [0], "validation": [1], "test": [2]},
+  "interval_weight": 1.0,
+  "pair_weight": 0.1,
+  "gradient_clip": 5.0,
+  "torch_threads": 1
+}

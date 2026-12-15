@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1890" height="2304" viewBox="0 0 960 1170">
+ <defs><marker id="arrow" orient="auto" markerWidth="6" markerHeight="6" refX="5.5" refY="3"><path d="M0,0 L6,3 L0,6 Z" fill="black"/></marker></defs>
+ <rect width="960" height="1170" fill="white"/>
+<rect x="18" y="14" width="924" height="1142" stroke="black" stroke-width="2.5" stroke-dasharray="none" fill="none"/>
+<text xml:space="preserve" x="480" y="64.2" font-family="Noto Sans CJK KR" font-weight="400" font-size="30" text-anchor="middle" fill="black">이동 로봇 (100)</text>
+<rect x="145" y="100" width="670" height="90" stroke="black" stroke-width="2.5" stroke-dasharray="none" fill="none"/>
+<text xml:space="preserve" x="480.0" y="153.16" font-family="Noto Sans CJK KR" font-weight="400" font-size="24" text-anchor="middle" fill="black">센서부 (110)    거리 측정값 및 위치</text>
+<rect x="75" y="260" width="810" height="664" stroke="black" stroke-width="2.5" stroke-dasharray="none" fill="none"/>
+<text xml:space="preserve" x="480" y="305.18" font-family="Noto Sans CJK KR" font-weight="400" font-size="27" text-anchor="middle" fill="black">제어 장치 (120)</text>
+<rect x="120" y="340" width="720" height="98" stroke="black" stroke-width="2.5" stroke-dasharray="none" fill="none"/>
+<text xml:space="preserve" x="480.0" y="380.6" font-family="Noto Sans CJK KR" font-weight="400" font-size="24" text-anchor="middle" fill="black">메모리 (130)</text>
+<text xml:space="preserve" x="480.0" y="413.72" font-family="Noto Sans CJK KR" font-weight="400" font-size="24" text-anchor="middle" fill="black">부분 점유 지도 · 보류 집합 · 누적 면적 및 거리</text>
+<rect x="120" y="505" width="720" height="384" stroke="black" stroke-width="2.5" stroke-dasharray="10 7" fill="none"/>
+<text xml:space="preserve" x="480" y="553.18" font-family="Noto Sans CJK KR" font-weight="400" font-size="27" text-anchor="middle" fill="black">프로세서 (140)</text>
+<rect x="160" y="590" width="276" height="94" stroke="black" stroke-width="2.5" stroke-dasharray="none" fill="none"/>
+<text xml:space="preserve" x="298.0" y="645.16" font-family="Noto Sans CJK KR" font-weight="400" font-size="24" text-anchor="middle" fill="black">지도 처리부 (141)</text>
+<rect x="528" y="590" width="276" height="94" stroke="black" stroke-width="2.5" stroke-dasharray="none" fill="none"/>
+<text xml:space="preserve" x="666.0" y="645.16" font-family="Noto Sans CJK KR" font-weight="400" font-size="24" text-anchor="middle" fill="black">목표 생성부 (142)</text>
+<rect x="528" y="760" width="276" height="94" stroke="black" stroke-width="2.5" stroke-dasharray="none" fill="none"/>
+<text xml:space="preserve" x="666.0" y="815.16" font-family="Noto Sans CJK KR" font-weight="400" font-size="24" text-anchor="middle" fill="black">보류 판단부 (143)</text>
+<rect x="160" y="760" width="276" height="94" stroke="black" stroke-width="2.5" stroke-dasharray="none" fill="none"/>
+<text xml:space="preserve" x="298.0" y="815.16" font-family="Noto Sans CJK KR" font-weight="400" font-size="24" text-anchor="middle" fill="black">경로 검사부 (144)</text>
+<path d="M298 190 V260" fill="none" stroke-width="2.8" stroke="black" stroke-dasharray="none" marker-end="url(#arrow)"/>
+<path d="M298 260 V340" fill="none" stroke-width="2.8" stroke="black" stroke-dasharray="none" marker-end="url(#arrow)"/>
+<path d="M360 438 V505" fill="none" stroke-width="2.8" stroke="black" stroke-dasharray="none" marker-end="url(#arrow)"/>
+<path d="M600 505 V438" fill="none" stroke-width="2.8" stroke="black" stroke-dasharray="none" marker-end="url(#arrow)"/>
+<path d="M436 637 H528" fill="none" stroke-width="2.8" stroke="black" stroke-dasharray="none" marker-end="url(#arrow)"/>
+<path d="M645 684 V760" fill="none" stroke-width="2.8" stroke="black" stroke-dasharray="none" marker-end="url(#arrow)"/>
+<path d="M691 760 V684" fill="none" stroke-width="2.8" stroke="black" stroke-dasharray="none" marker-end="url(#arrow)"/>
+<path d="M528 807 H436" fill="none" stroke-width="2.8" stroke="black" stroke-dasharray="none" marker-end="url(#arrow)"/>
+<path d="M298 854 V1010" fill="none" stroke-width="2.8" stroke="black" stroke-dasharray="none" marker-end="url(#arrow)"/>
+<text xml:space="preserve" x="325" y="975.82" font-family="Noto Sans CJK KR" font-weight="400" font-size="23" text-anchor="start" fill="black">검증된 첫 구간의 끝점</text>
+<rect x="145" y="1010" width="670" height="90" stroke="black" stroke-width="2.5" stroke-dasharray="none" fill="none"/>
+<text xml:space="preserve" x="480.0" y="1063.16" font-family="Noto Sans CJK KR" font-weight="400" font-size="24" text-anchor="middle" fill="black">주행부 (150)</text>
+<path d="M815 1055 H914 V145 H815" fill="none" stroke-width="2.8" stroke="black" stroke-dasharray="none" marker-end="url(#arrow)"/>
+</svg>

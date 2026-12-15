@@ -1,0 +1,176 @@
+test_adaptation_and_rollback (test_bafm.FlowTests.test_adaptation_and_rollback) ... ok
+test_belief_excludes_disconnected_and_reindexes (test_bafm.FlowTests.test_belief_excludes_disconnected_and_reindexes) ... ok
+test_cpu (test_bafm.FlowTests.test_cpu) ... ok
+test_cuda0 (test_bafm.FlowTests.test_cuda0) ... ok
+test_fallback_and_unknown (test_bafm.FlowTests.test_fallback_and_unknown) ... ok
+test_permutation_equivariance (test_bafm.FlowTests.test_permutation_equivariance) ... ok
+test_reward_feedback_gate_and_single_sample_online (test_bafm.FlowTests.test_reward_feedback_gate_and_single_sample_online) ... ok
+test_seed_and_rate (test_bafm.FlowTests.test_seed_and_rate) ... ok
+test_utility_weights (test_bafm.FlowTests.test_utility_weights) ... ok
+test_actual_fifty_cell_sensor_range (test_counterfactual.CounterfactualTests.test_actual_fifty_cell_sensor_range) ... ok
+test_endpoint_excluded (test_counterfactual.CounterfactualTests.test_endpoint_excluded) ... ok
+test_exact_sensor_random_maps_and_corners (test_counterfactual.CounterfactualTests.test_exact_sensor_random_maps_and_corners) ... ok
+test_exhaustive_bounds_and_contraction (test_counterfactual.CounterfactualTests.test_exhaustive_bounds_and_contraction) ... ok
+test_invalid_cache_and_visibility_inputs (test_counterfactual.CounterfactualTests.test_invalid_cache_and_visibility_inputs) ... ok
+test_known_map_empty_gain (test_counterfactual.CounterfactualTests.test_known_map_empty_gain) ... ok
+test_observed_cells_not_automatically_credited (test_counterfactual.CounterfactualTests.test_observed_cells_not_automatically_credited) ... ok
+test_reject_invalid_maps_plans_and_monotonicity (test_counterfactual.CounterfactualTests.test_reject_invalid_maps_plans_and_monotonicity) ... ok
+test_reject_invalid_utility_inputs (test_counterfactual.CounterfactualTests.test_reject_invalid_utility_inputs) ... ok
+test_units_unique_pose_reuse_and_lru (test_counterfactual.CounterfactualTests.test_units_unique_pose_reuse_and_lru) ... ok
+test_unknown_completion_exact (test_counterfactual.CounterfactualTests.test_unknown_completion_exact) ... ok
+test_utility_preferences_strict_margin_and_costs (test_counterfactual.CounterfactualTests.test_utility_preferences_strict_margin_and_costs) ... ok
+test_actual_gain_mismatch_fails_even_without_oracle (test_counterfactual_dataset.CounterfactualDatasetTests.test_actual_gain_mismatch_fails_even_without_oracle) ... ok
+test_features_use_frozen_pre_action_map (test_counterfactual_dataset.CounterfactualDatasetTests.test_features_use_frozen_pre_action_map) ... ok
+test_immediate_execution_label_and_fixed_lag_censoring (test_counterfactual_dataset.CounterfactualDatasetTests.test_immediate_execution_label_and_fixed_lag_censoring) ... ok
+test_missing_executed_edge_is_skipped_not_appended (test_counterfactual_dataset.CounterfactualDatasetTests.test_missing_executed_edge_is_skipped_not_appended) ... ok
+test_numeric_padding_and_oracle_separation (test_counterfactual_dataset.CounterfactualDatasetTests.test_numeric_padding_and_oracle_separation) ... ok
+test_oracle_disagreement_fails_without_label_repair (test_counterfactual_dataset.CounterfactualDatasetTests.test_oracle_disagreement_fails_without_label_repair) ... ok
+test_gif_copy_does_not_share_mutable_inode (test_counterfactual_large.CounterfactualLargeTests.test_gif_copy_does_not_share_mutable_inode) ... ok
+test_integration_limits_select_distinct_layouts_and_production_rejects_short_plan (test_counterfactual_large.CounterfactualLargeTests.test_integration_limits_select_distinct_layouts_and_production_rejects_short_plan) ... ok
+test_layout_leak_and_namespaced_map_collision_fail (test_counterfactual_large.CounterfactualLargeTests.test_layout_leak_and_namespaced_map_collision_fail) ... ok
+test_new_source_rejects_changed_controller_before_cache_or_rollout (test_counterfactual_large.CounterfactualLargeTests.test_new_source_rejects_changed_controller_before_cache_or_rollout) ... ok
+test_saved_episode_shard_commit_cache_and_tamper_rejection_without_oracle (test_counterfactual_large.CounterfactualLargeTests.test_saved_episode_shard_commit_cache_and_tamper_rejection_without_oracle) ... ok
+test_snapshot_steps_control_only_sampling_not_full_replay (test_counterfactual_large.CounterfactualLargeTests.test_snapshot_steps_control_only_sampling_not_full_replay) ... ok
+test_training_request_is_immutable_and_rechecked_after_collection (test_counterfactual_large.CounterfactualLargeTests.test_training_request_is_immutable_and_rechecked_after_collection) ... ok
+test_uniform_snapshot_schedule_covers_entire_episode (test_counterfactual_large.CounterfactualLargeTests.test_uniform_snapshot_schedule_covers_entire_episode) ... ok
+test_corrupt_checkpoint_rejected (test_counterfactual_policy.FrozenPolicyTests.test_corrupt_checkpoint_rejected) ... ok
+test_cuda0 (test_counterfactual_policy.FrozenPolicyTests.test_cuda0) ... ok
+test_edge_mixture_matches_control_bank_before_paths_diverge (test_counterfactual_policy.FrozenPolicyTests.test_edge_mixture_matches_control_bank_before_paths_diverge) ... ok
+test_no_online_updates_or_feedback_and_no_misattributed_fallback (test_counterfactual_policy.FrozenPolicyTests.test_no_online_updates_or_feedback_and_no_misattributed_fallback) ... ok
+test_training_inputs_and_duplicate_edges (test_counterfactual_policy.FrozenPolicyTests.test_training_inputs_and_duplicate_edges) ... ok
+test_upper_and_tail (test_counterfactual_policy.FrozenPolicyTests.test_upper_and_tail) ... ok
+test_area_features_preserve_thin_wall_and_inputs (test_counterfactual_predictor.CounterfactualPredictorTests.test_area_features_preserve_thin_wall_and_inputs) ... ok
+test_available_nonfinite_labels_rejected (test_counterfactual_predictor.CounterfactualPredictorTests.test_available_nonfinite_labels_rejected) ... ok
+test_censored_lag_keeps_executed_feedback (test_counterfactual_predictor.CounterfactualPredictorTests.test_censored_lag_keeps_executed_feedback) ... ok
+test_cpu_shapes_bounds_and_gradients (test_counterfactual_predictor.CounterfactualPredictorTests.test_cpu_shapes_bounds_and_gradients) ... ok
+test_cuda0_shapes_bounds_and_gradients (test_counterfactual_predictor.CounterfactualPredictorTests.test_cuda0_shapes_bounds_and_gradients) ... ok
+test_feature_rejects_unknown_pose_and_invalid_inputs (test_counterfactual_predictor.CounterfactualPredictorTests.test_feature_rejects_unknown_pose_and_invalid_inputs) ... ok
+test_interval_has_no_midpoint_target (test_counterfactual_predictor.CounterfactualPredictorTests.test_interval_has_no_midpoint_target) ... ok
+test_invalid_labels_and_floating_tolerance (test_counterfactual_predictor.CounterfactualPredictorTests.test_invalid_labels_and_floating_tolerance) ... ok
+test_losses_mask_padding_invariance (test_counterfactual_predictor.CounterfactualPredictorTests.test_losses_mask_padding_invariance) ... ok
+test_outside_crop_is_occupied (test_counterfactual_predictor.CounterfactualPredictorTests.test_outside_crop_is_occupied) ... ok
+test_pairwise_uses_utility_not_gain_order (test_counterfactual_predictor.CounterfactualPredictorTests.test_pairwise_uses_utility_not_gain_order) ... ok
+test_prior_penalty_common_and_weights_configurable (test_counterfactual_predictor.CounterfactualPredictorTests.test_prior_penalty_common_and_weights_configurable) ... ok
+test_snapshot_normalization_independent_of_label_count (test_counterfactual_predictor.CounterfactualPredictorTests.test_snapshot_normalization_independent_of_label_count) ... ok
+test_diversified_known_free_routes_and_historical_revisit_cost (test_counterfactual_replay.CounterfactualReplayTests.test_diversified_known_free_routes_and_historical_revisit_cost) ... ok
+test_edge_plan_dedup_and_complete_route_validation (test_counterfactual_replay.CounterfactualReplayTests.test_edge_plan_dedup_and_complete_route_validation) ... ok
+test_lag_censoring_and_full_replay_despite_snapshot_limit (test_counterfactual_replay.CounterfactualReplayTests.test_lag_censoring_and_full_replay_despite_snapshot_limit) ... ok
+test_oracle_is_only_a_failing_evaluator_not_a_label_repair (test_counterfactual_replay.CounterfactualReplayTests.test_oracle_is_only_a_failing_evaluator_not_a_label_repair) ... ok
+test_source_gain_mismatch_fails_closed (test_counterfactual_replay.CounterfactualReplayTests.test_source_gain_mismatch_fails_closed) ... ok
+test_cpu_end_to_end_same_initialization_schedule_and_oracle_order (test_counterfactual_train.CounterfactualTrainTests.test_cpu_end_to_end_same_initialization_schedule_and_oracle_order) ... {"mode": "executed", "model_seed": 0, "device": "cpu", "epochs": 2, "optimizer_steps": 2, "best_epoch": 2, "best_validation_executed_mse_m4": 1289.7530294975732, "initial_state_sha256": "dae6c1e210fa1edae86f0978a2e46128828866c8480d42d1f940c591ca799a6e", "batch_schedule_sha256": "01c84f606ffe38ee77bd47a06e5aaca8182c5ba6a3d4e6084c2ea05a0d7d4892", "training_seconds": 0.02145235426723957, "gradient_seconds": 0.014147348701953888, "validation_seconds": 0.003383992239832878, "test_inference_seconds": 0.0027105193585157394, "test_snapshots": 2, "test_candidate_slots": 6, "test_valid_candidates": 6, "untrained_test_inference_seconds": 0.0019727759063243866, "checkpoint": "/tmp/tmpc6926l19/output/seed_0/executed/best.pt", "checkpoint_sha256": "0e6bf8fe71db96370036a77e86884a9a9c0b5ce997f4b72b8dd5d0916315dd7b", "oracle_access": false}
+{"mode": "interval", "model_seed": 0, "device": "cpu", "epochs": 2, "optimizer_steps": 2, "best_epoch": 2, "best_validation_executed_mse_m4": 1289.7543994751904, "initial_state_sha256": "dae6c1e210fa1edae86f0978a2e46128828866c8480d42d1f940c591ca799a6e", "batch_schedule_sha256": "01c84f606ffe38ee77bd47a06e5aaca8182c5ba6a3d4e6084c2ea05a0d7d4892", "training_seconds": 0.02901097945868969, "gradient_seconds": 0.019884653389453888, "validation_seconds": 0.004080766811966896, "test_inference_seconds": 0.0020119603723287582, "test_snapshots": 2, "test_candidate_slots": 6, "test_valid_candidates": 6, "untrained_test_inference_seconds": 0.0019727759063243866, "checkpoint": "/tmp/tmpc6926l19/output/seed_0/interval/best.pt", "checkpoint_sha256": "b67c12fdd90e1f2966619e335c648b16318950e9b3ed921cf8c486f8fc21e0c7", "oracle_access": false}
+{"mode": "pairwise", "model_seed": 0, "device": "cpu", "epochs": 2, "optimizer_steps": 2, "best_epoch": 2, "best_validation_executed_mse_m4": 1289.7543994751904, "initial_state_sha256": "dae6c1e210fa1edae86f0978a2e46128828866c8480d42d1f940c591ca799a6e", "batch_schedule_sha256": "01c84f606ffe38ee77bd47a06e5aaca8182c5ba6a3d4e6084c2ea05a0d7d4892", "training_seconds": 0.027462495490908623, "gradient_seconds": 0.020371420308947563, "validation_seconds": 0.003364846110343933, "test_inference_seconds": 0.0016618892550468445, "test_snapshots": 2, "test_candidate_slots": 6, "test_valid_candidates": 6, "untrained_test_inference_seconds": 0.0019727759063243866, "checkpoint": "/tmp/tmpc6926l19/output/seed_0/pairwise/best.pt", "checkpoint_sha256": "a394c92e852e64683720b9570d454426e1f29906294dfc2660ab6876033c88cc", "oracle_access": false}
+ok
+test_integration_and_config_guards (test_counterfactual_train.CounterfactualTrainTests.test_integration_and_config_guards) ... ok
+test_layout_bootstrap_averages_model_seeds_before_resampling (test_counterfactual_train.CounterfactualTrainTests.test_layout_bootstrap_averages_model_seeds_before_resampling) ... ok
+test_layout_leak_and_censoring_fail_closed (test_counterfactual_train.CounterfactualTrainTests.test_layout_leak_and_censoring_fail_closed) ... ok
+test_loader_does_not_open_oracle (test_counterfactual_train.CounterfactualTrainTests.test_loader_does_not_open_oracle) ... ok
+test_metrics_utility_cost_and_ties (test_counterfactual_train.CounterfactualTrainTests.test_metrics_utility_cost_and_ties) ... ok
+test_oracle_alignment_rejected (test_counterfactual_train.CounterfactualTrainTests.test_oracle_alignment_rejected) ... ok
+test_oracle_field_in_training_and_fractional_identity_rejected (test_counterfactual_train.CounterfactualTrainTests.test_oracle_field_in_training_and_fractional_identity_rejected) ... ok
+test_oracle_rejected_before_job_completion (test_counterfactual_train.CounterfactualTrainTests.test_oracle_rejected_before_job_completion) ... ok
+test_shard_end_to_end_oracle_after_all_jobs (test_counterfactual_train.CounterfactualTrainTests.test_shard_end_to_end_oracle_after_all_jobs) ... {"mode": "executed", "model_seed": 0, "epoch": 1, "epochs": 2, "validation_executed_mse_m4": 1312.2389067339245, "optimizer_steps": 1, "device": "cpu"}
+{"mode": "executed", "model_seed": 0, "epoch": 2, "epochs": 2, "validation_executed_mse_m4": 1289.7530294975732, "optimizer_steps": 2, "device": "cpu"}
+{"mode": "interval", "model_seed": 0, "epoch": 1, "epochs": 2, "validation_executed_mse_m4": 1312.2389067339245, "optimizer_steps": 1, "device": "cpu"}
+{"mode": "interval", "model_seed": 0, "epoch": 2, "epochs": 2, "validation_executed_mse_m4": 1289.7543994751904, "optimizer_steps": 2, "device": "cpu"}
+{"mode": "pairwise", "model_seed": 0, "epoch": 1, "epochs": 2, "validation_executed_mse_m4": 1312.2389067339245, "optimizer_steps": 1, "device": "cpu"}
+{"mode": "pairwise", "model_seed": 0, "epoch": 2, "epochs": 2, "validation_executed_mse_m4": 1289.7543994751904, "optimizer_steps": 2, "device": "cpu"}
+ok
+test_shard_manifest_and_hash_guards (test_counterfactual_train.CounterfactualTrainTests.test_shard_manifest_and_hash_guards) ... ok
+test_shard_production_minimum_and_explicit_unavailable_cuda (test_counterfactual_train.CounterfactualTrainTests.test_shard_production_minimum_and_explicit_unavailable_cuda) ... ok
+test_shard_resume_matches_uninterrupted_weights_and_steps (test_counterfactual_train.CounterfactualTrainTests.test_shard_resume_matches_uninterrupted_weights_and_steps) ... {"mode": "executed", "model_seed": 0, "epoch": 1, "epochs": 2, "validation_executed_mse_m4": 1312.2389067339245, "optimizer_steps": 1, "device": "cpu"}
+{"mode": "executed", "model_seed": 0, "epoch": 2, "epochs": 2, "validation_executed_mse_m4": 1289.7530294975732, "optimizer_steps": 2, "device": "cpu"}
+{"mode": "interval", "model_seed": 0, "epoch": 1, "epochs": 2, "validation_executed_mse_m4": 1312.2389067339245, "optimizer_steps": 1, "device": "cpu"}
+{"mode": "interval", "model_seed": 0, "epoch": 2, "epochs": 2, "validation_executed_mse_m4": 1289.7543994751904, "optimizer_steps": 2, "device": "cpu"}
+{"mode": "pairwise", "model_seed": 0, "epoch": 1, "epochs": 2, "validation_executed_mse_m4": 1312.2389067339245, "optimizer_steps": 1, "device": "cpu"}
+{"mode": "pairwise", "model_seed": 0, "epoch": 2, "epochs": 2, "validation_executed_mse_m4": 1289.7543994751904, "optimizer_steps": 2, "device": "cpu"}
+{"mode": "executed", "model_seed": 0, "epoch": 2, "epochs": 2, "validation_executed_mse_m4": 1289.7530294975732, "optimizer_steps": 2, "device": "cpu"}
+{"mode": "interval", "model_seed": 0, "epoch": 1, "epochs": 2, "validation_executed_mse_m4": 1312.2389067339245, "optimizer_steps": 1, "device": "cpu"}
+{"mode": "interval", "model_seed": 0, "epoch": 2, "epochs": 2, "validation_executed_mse_m4": 1289.7543994751904, "optimizer_steps": 2, "device": "cpu"}
+{"mode": "pairwise", "model_seed": 0, "epoch": 1, "epochs": 2, "validation_executed_mse_m4": 1312.2389067339245, "optimizer_steps": 1, "device": "cpu"}
+{"mode": "pairwise", "model_seed": 0, "epoch": 2, "epochs": 2, "validation_executed_mse_m4": 1289.7543994751904, "optimizer_steps": 2, "device": "cpu"}
+ok
+test_shards_bounded_cache_schedule_and_no_training_oracle (test_counterfactual_train.CounterfactualTrainTests.test_shards_bounded_cache_schedule_and_no_training_oracle) ... ok
+test_custom_lags_sorted_and_invalid_pairs_rejected (test_counterfactual_visuals.CounterfactualVisualTests.test_custom_lags_sorted_and_invalid_pairs_rejected) ... ok
+test_invalid_snapshot_step_rejected (test_counterfactual_visuals.CounterfactualVisualTests.test_invalid_snapshot_step_rejected) ... ok
+test_missing_bounds_or_lag_zero_rejected (test_counterfactual_visuals.CounterfactualVisualTests.test_missing_bounds_or_lag_zero_rejected) ... ok
+test_short_episode_existing_lags_and_no_overwrite (test_counterfactual_visuals.CounterfactualVisualTests.test_short_episode_existing_lags_and_no_overwrite) ... ok
+test_continue_past_95_and_preserve_first_crossing (test_coverage.CoverageTests.test_continue_past_95_and_preserve_first_crossing) ... ok
+test_fractional_threshold_ceil (test_coverage.CoverageTests.test_fractional_threshold_ceil) ... ok
+test_initial_completion_and_legacy_default (test_coverage.CoverageTests.test_initial_completion_and_legacy_default) ... ok
+test_invalid_target (test_coverage.CoverageTests.test_invalid_target) ... ok
+test_one_missing_cell_never_success (test_coverage.CoverageTests.test_one_missing_cell_never_success) ... ok
+test_report_protocol (test_coverage.CoverageTests.test_report_protocol) ... ok
+test_confident_deviation (test_decision_gate.DecisionGateTests.test_confident_deviation) ... ok
+test_cuda_matches_cpu (test_decision_gate.DecisionGateTests.test_cuda_matches_cpu) ... ok
+test_disabled_gate_preserves_reranking (test_decision_gate.DecisionGateTests.test_disabled_gate_preserves_reranking) ... ok
+test_invalid_prediction_rejected (test_decision_gate.DecisionGateTests.test_invalid_prediction_rejected) ... ok
+test_margin_is_strict (test_decision_gate.DecisionGateTests.test_margin_is_strict) ... ok
+test_nonzero_reference_index_and_candidate_order (test_decision_gate.DecisionGateTests.test_nonzero_reference_index_and_candidate_order) ... ok
+test_uncertainty_blocks_alternative_but_alias_is_eligible (test_decision_gate.DecisionGateTests.test_uncertainty_blocks_alternative_but_alias_is_eligible) ... ok
+test_warmup_retains_reference_exactly (test_decision_gate.DecisionGateTests.test_warmup_retains_reference_exactly) ... ok
+test_exact_once_and_matching_shapes (test_distributed.DistributedBatchTests.test_exact_once_and_matching_shapes) ... ok
+test_global_batches_independent_of_world_for_same_capacity (test_distributed.DistributedBatchTests.test_global_batches_independent_of_world_for_same_capacity) ... ok
+test_constant_event_preserves_reference (test_edge_proposal.EdgeProposalTests.test_constant_event_preserves_reference) ... ok
+test_globally_underflowed_group_can_still_be_sampled (test_edge_proposal.EdgeProposalTests.test_globally_underflowed_group_can_still_be_sampled) ... ok
+test_kl_budget_and_event_law (test_edge_proposal.EdgeProposalTests.test_kl_budget_and_event_law) ... ok
+test_permutation_preserves_edge_distribution (test_edge_proposal.EdgeProposalTests.test_permutation_preserves_edge_distribution) ... ok
+test_sampling_determinism_masking_and_mixture (test_edge_proposal.EdgeProposalTests.test_sampling_determinism_masking_and_mixture) ... ok
+test_shared_edge_reward_features (test_edge_proposal.EdgeProposalTests.test_shared_edge_reward_features) ... ok
+test_validation_gate_and_active_tilt (test_edge_proposal.EdgeProposalTests.test_validation_gate_and_active_tilt) ... ok
+test_zero_budget_and_extreme_events (test_edge_proposal.EdgeProposalTests.test_zero_budget_and_extreme_events) ... ok
+test_active_final_distribution_is_sampled_without_best_of_n (test_execution_control.ExecutionControlTests.test_active_final_distribution_is_sampled_without_best_of_n) ... ok
+test_all_invalid_is_stop_without_policy_or_reward_prediction (test_execution_control.ExecutionControlTests.test_all_invalid_is_stop_without_policy_or_reward_prediction) ... ok
+test_complete_route_mapping_not_nominal_first_edge (test_execution_control.ExecutionControlTests.test_complete_route_mapping_not_nominal_first_edge) ... ok
+test_cuda0_real_flow_device_consistency (test_execution_control.ExecutionControlTests.test_cuda0_real_flow_device_consistency) ... ok
+test_fallback_reward_uses_executed_edge_features (test_execution_control.ExecutionControlTests.test_fallback_reward_uses_executed_edge_features) ... ok
+test_final_kl_bound_and_candidate_budget_at_all_counts (test_execution_control.ExecutionControlTests.test_final_kl_bound_and_candidate_budget_at_all_counts) ... ok
+test_safe_but_substituted_command_and_bad_propensity_are_rejected (test_execution_control.ExecutionControlTests.test_safe_but_substituted_command_and_bad_propensity_are_rejected) ... ok
+test_seed_reproducibility_and_stale_snapshot_rejection (test_execution_control.ExecutionControlTests.test_seed_reproducibility_and_stale_snapshot_rejection) ... ok
+test_single_candidate_may_execute_unsampled_class_without_extra_generation (test_execution_control.ExecutionControlTests.test_single_candidate_may_execute_unsampled_class_without_extra_generation) ... ok
+test_tail_proxy_changes_final_action_law_before_sampling (test_execution_control.ExecutionControlTests.test_tail_proxy_changes_final_action_law_before_sampling) ... ok
+test_underflowed_checkpoint_support_still_has_finite_execution_law (test_execution_control.ExecutionControlTests.test_underflowed_checkpoint_support_still_has_finite_execution_law) ... ok
+test_warmup_exact_reference_and_empirical_propensity (test_execution_control.ExecutionControlTests.test_warmup_exact_reference_and_empirical_propensity) ... ok
+test_analytic_artifacts_are_explicit_and_never_overwritten (test_execution_control.ExecutionMechanismStudyTests.test_analytic_artifacts_are_explicit_and_never_overwritten) ... ok
+test_counterexample_transforms_both_reference_and_adapted_laws (test_execution_control.ExecutionMechanismStudyTests.test_counterexample_transforms_both_reference_and_adapted_laws) ... ok
+test_completed_sweep_and_explicit_missing_config (test_final_assessment.FinalAssessmentTests.test_completed_sweep_and_explicit_missing_config) ... ok
+test_duplicates_missing_pairs_and_changed_map_rejected (test_final_assessment.FinalAssessmentTests.test_duplicates_missing_pairs_and_changed_map_rejected) ... ok
+test_equal_distance_does_not_imply_equal_paths (test_final_assessment.FinalAssessmentTests.test_equal_distance_does_not_imply_equal_paths) ... ok
+test_equal_truncation_rejected_by_explicit_design (test_final_assessment.FinalAssessmentTests.test_equal_truncation_rejected_by_explicit_design) ... ok
+test_incomplete_trace_and_bad_terminal_summary_rejected (test_final_assessment.FinalAssessmentTests.test_incomplete_trace_and_bad_terminal_summary_rejected) ... ok
+test_truncated_write_rejected (test_final_assessment.FinalAssessmentTests.test_truncated_write_rejected) ... ok
+test_immediate_viewpoint_has_no_extra_gain (test_frontier_completion.FrontierCompletionTests.test_immediate_viewpoint_has_no_extra_gain) ... ok
+test_legacy_disabled_does_not_credit_remote_target (test_frontier_completion.FrontierCompletionTests.test_legacy_disabled_does_not_credit_remote_target) ... ok
+test_missing_edge_viewpoint_is_explicitly_optimistic (test_frontier_completion.FrontierCompletionTests.test_missing_edge_viewpoint_is_explicitly_optimistic) ... ok
+test_overlapping_edge_visibility_is_subtracted (test_frontier_completion.FrontierCompletionTests.test_overlapping_edge_visibility_is_subtracted) ... ok
+test_remote_viewpoint_credits_only_additional_frontiers (test_frontier_completion.FrontierCompletionTests.test_remote_viewpoint_credits_only_additional_frontiers) ... ok
+test_requires_complete_travel_cost (test_frontier_completion.FrontierCompletionTests.test_requires_complete_travel_cost) ... ok
+test_route_cost_is_charged_once_and_tail_novelty_excludes_edge (test_frontier_completion.FrontierCompletionTests.test_route_cost_is_charged_once_and_tail_novelty_excludes_edge) ... ok
+test_cache_is_bounded_immutable_geometry_only (test_graph_safety_parity.GraphSafetyParityTests.test_cache_is_bounded_immutable_geometry_only) ... ok
+test_diagonal_side_cells_boundaries_and_fresh_map (test_graph_safety_parity.GraphSafetyParityTests.test_diagonal_side_cells_boundaries_and_fresh_map) ... ok
+test_randomized_geometry_frames_and_clearance (test_graph_safety_parity.GraphSafetyParityTests.test_randomized_geometry_frames_and_clearance) ... ok
+test_real_map_belief_and_receding_horizon_parity (test_graph_safety_parity.GraphSafetyParityTests.test_real_map_belief_and_receding_horizon_parity) ... ok
+test_training_and_validation_episode_counts (test_large_train.LargeTrainingTests.test_training_and_validation_episode_counts) ... ok
+test_bootstrap_keeps_seeds_in_map_clusters (test_milestone95_report.MilestoneReportTests.test_bootstrap_keeps_seeds_in_map_clusters) ... ok
+test_excludes_costs_after_first_crossing (test_milestone95_report.MilestoneReportTests.test_excludes_costs_after_first_crossing) ... ok
+test_failure_is_retained (test_milestone95_report.MilestoneReportTests.test_failure_is_retained) ... ok
+test_initial_crossing_needs_no_steps (test_milestone95_report.MilestoneReportTests.test_initial_crossing_needs_no_steps) ... ok
+test_positive_full_run_safety_counts_are_not_assigned_to_prefix (test_milestone95_report.MilestoneReportTests.test_positive_full_run_safety_counts_are_not_assigned_to_prefix) ... ok
+test_rejects_incomplete_or_inconsistent_trace (test_milestone95_report.MilestoneReportTests.test_rejects_incomplete_or_inconsistent_trace) ... ok
+test_manifest_partition_with_absolute_map_paths (test_paths.ProjectPathTests.test_manifest_partition_with_absolute_map_paths) ... ok
+test_paths_outside_checkout (test_paths.ProjectPathTests.test_paths_outside_checkout) ... ok
+test_charge_first_route_without_double_counting_edge (test_route_reward.RouteRewardTests.test_charge_first_route_without_double_counting_edge) ... ok
+test_gain_model_keeps_known_cost (test_route_reward.RouteRewardTests.test_gain_model_keeps_known_cost) ... ok
+test_bounded_scan_cap_and_recovery_after_exhaustion (test_selective.SelectiveTests.test_bounded_scan_cap_and_recovery_after_exhaustion) ... ok
+test_deferred_locations_restore_and_follow_new_indices (test_selective.SelectiveTests.test_deferred_locations_restore_and_follow_new_indices) ... ok
+test_feedback_switch_and_revisit (test_selective.SelectiveTests.test_feedback_switch_and_revisit) ... ok
+test_immediate_gain_cannot_overrule_long_detour (test_selective.SelectiveTests.test_immediate_gain_cannot_overrule_long_detour) ... ok
+test_no_skip_for_remote_first_frontier_or_zero_detour (test_selective.SelectiveTests.test_no_skip_for_remote_first_frontier_or_zero_detour) ... ok
+test_open_path_against_enumeration (test_selective.SelectiveTests.test_open_path_against_enumeration) ... ok
+test_static_reference_cpu (test_selective.SelectiveTests.test_static_reference_cpu) ... ok
+test_static_reference_cuda (test_selective.SelectiveTests.test_static_reference_cuda) ... ok
+
+----------------------------------------------------------------------
+Ran 151 tests in 30.183s
+
+OK

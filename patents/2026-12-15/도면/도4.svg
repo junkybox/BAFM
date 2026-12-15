@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1890" height="2304" viewBox="0 0 960 1170">
+ <defs><marker id="arrow" orient="auto" markerWidth="6" markerHeight="6" refX="5.5" refY="3"><path d="M0,0 L6,3 L0,6 Z" fill="black"/></marker></defs>
+ <rect width="960" height="1170" fill="white"/>
+<rect x="16" y="16" width="928" height="446" stroke="black" stroke-width="2.5" stroke-dasharray="none" fill="none"/>
+<text xml:space="preserve" x="480" y="71.86" font-family="Noto Sans CJK KR" font-weight="400" font-size="29" text-anchor="middle" fill="black">보류 집합 B = {f1, f2}</text>
+<text xml:space="preserve" x="132" y="137.16" font-family="Noto Sans CJK KR" font-weight="400" font-size="24" text-anchor="middle" fill="black">관측점</text>
+<text xml:space="preserve" x="353" y="137.16" font-family="Noto Sans CJK KR" font-weight="400" font-size="24" text-anchor="middle" fill="black">경계 좌표</text>
+<text xml:space="preserve" x="577" y="137.16" font-family="Noto Sans CJK KR" font-weight="400" font-size="24" text-anchor="middle" fill="black">기본 확률</text>
+<text xml:space="preserve" x="807" y="137.16" font-family="Noto Sans CJK KR" font-weight="400" font-size="24" text-anchor="middle" fill="black">조건부 확률</text>
+<rect x="54" y="179" width="156" height="64" stroke="black" stroke-width="2.5" stroke-dasharray="none" fill="none"/>
+<text xml:space="preserve" x="132.0" y="219.5" font-family="Noto Sans CJK KR" font-weight="400" font-size="25" text-anchor="middle" fill="black">v1</text>
+<rect x="250" y="179" width="206" height="64" stroke="black" stroke-width="2.5" stroke-dasharray="none" fill="none"/>
+<text xml:space="preserve" x="353.0" y="219.5" font-family="Noto Sans CJK KR" font-weight="400" font-size="25" text-anchor="middle" fill="black">{f1, f2}</text>
+<rect x="501" y="179" width="152" height="64" stroke="black" stroke-width="2.5" stroke-dasharray="none" fill="none"/>
+<text xml:space="preserve" x="577.0" y="219.5" font-family="Noto Sans CJK KR" font-weight="400" font-size="25" text-anchor="middle" fill="black">0.5</text>
+<rect x="720" y="179" width="173" height="64" stroke="black" stroke-width="2.5" stroke-dasharray="none" fill="none"/>
+<text xml:space="preserve" x="806.5" y="219.5" font-family="Noto Sans CJK KR" font-weight="400" font-size="25" text-anchor="middle" fill="black">0</text>
+<path d="M653 211 H720" fill="none" stroke-width="2.8" stroke="black" stroke-dasharray="none" marker-end="url(#arrow)"/>
+<rect x="54" y="268" width="156" height="64" stroke="black" stroke-width="2.5" stroke-dasharray="none" fill="none"/>
+<text xml:space="preserve" x="132.0" y="308.5" font-family="Noto Sans CJK KR" font-weight="400" font-size="25" text-anchor="middle" fill="black">v2</text>
+<rect x="250" y="268" width="206" height="64" stroke="black" stroke-width="2.5" stroke-dasharray="none" fill="none"/>
+<text xml:space="preserve" x="353.0" y="308.5" font-family="Noto Sans CJK KR" font-weight="400" font-size="25" text-anchor="middle" fill="black">{f2, f3}</text>
+<rect x="501" y="268" width="152" height="64" stroke="black" stroke-width="2.5" stroke-dasharray="none" fill="none"/>
+<text xml:space="preserve" x="577.0" y="308.5" font-family="Noto Sans CJK KR" font-weight="400" font-size="25" text-anchor="middle" fill="black">0.3</text>
+<rect x="720" y="268" width="173" height="64" stroke="black" stroke-width="2.5" stroke-dasharray="none" fill="none"/>
+<text xml:space="preserve" x="806.5" y="308.5" font-family="Noto Sans CJK KR" font-weight="400" font-size="25" text-anchor="middle" fill="black">0.6</text>
+<path d="M653 300 H720" fill="none" stroke-width="2.8" stroke="black" stroke-dasharray="none" marker-end="url(#arrow)"/>
+<rect x="54" y="357" width="156" height="64" stroke="black" stroke-width="2.5" stroke-dasharray="none" fill="none"/>
+<text xml:space="preserve" x="132.0" y="397.5" font-family="Noto Sans CJK KR" font-weight="400" font-size="25" text-anchor="middle" fill="black">v3</text>
+<rect x="250" y="357" width="206" height="64" stroke="black" stroke-width="2.5" stroke-dasharray="none" fill="none"/>
+<text xml:space="preserve" x="353.0" y="397.5" font-family="Noto Sans CJK KR" font-weight="400" font-size="25" text-anchor="middle" fill="black">{f1, f3}</text>
+<rect x="501" y="357" width="152" height="64" stroke="black" stroke-width="2.5" stroke-dasharray="none" fill="none"/>
+<text xml:space="preserve" x="577.0" y="397.5" font-family="Noto Sans CJK KR" font-weight="400" font-size="25" text-anchor="middle" fill="black">0.2</text>
+<rect x="720" y="357" width="173" height="64" stroke="black" stroke-width="2.5" stroke-dasharray="none" fill="none"/>
+<text xml:space="preserve" x="806.5" y="397.5" font-family="Noto Sans CJK KR" font-weight="400" font-size="25" text-anchor="middle" fill="black">0.4</text>
+<path d="M653 389 H720" fill="none" stroke-width="2.8" stroke="black" stroke-dasharray="none" marker-end="url(#arrow)"/>
+<text xml:space="preserve" x="480" y="539.52" font-family="Noto Sans CJK KR" font-weight="400" font-size="28" text-anchor="middle" fill="black">보류 및 복원 상태 전이</text>
+<rect x="210" y="580" width="540" height="100" stroke="black" stroke-width="2.5" stroke-dasharray="none" fill="none"/>
+<text xml:space="preserve" x="480.0" y="638.16" font-family="Noto Sans CJK KR" font-weight="400" font-size="24" text-anchor="middle" fill="black">보류 가능 상태</text>
+<path d="M750 610 H884 V651 H750" fill="none" stroke-width="2.8" stroke="black" stroke-dasharray="none" marker-end="url(#arrow)"/>
+<text xml:space="preserve" x="818" y="572.8" font-family="Noto Sans CJK KR" font-weight="400" font-size="20" text-anchor="middle" fill="black">보류 조건 충족</text>
+<text xml:space="preserve" x="819" y="704.14" font-family="Noto Sans CJK KR" font-weight="400" font-size="21" text-anchor="middle" fill="black">B에 L 추가</text>
+<path d="M480 680 V818" fill="none" stroke-width="2.8" stroke="black" stroke-dasharray="none" marker-end="url(#arrow)"/>
+<text xml:space="preserve" x="501" y="755.82" font-family="Noto Sans CJK KR" font-weight="400" font-size="23" text-anchor="start" fill="black">관측점은 있으나 허용 집합 소진</text>
+<rect x="210" y="818" width="540" height="92" stroke="black" stroke-width="2.5" stroke-dasharray="none" fill="none"/>
+<text xml:space="preserve" x="480.0" y="872.16" font-family="Noto Sans CJK KR" font-weight="400" font-size="24" text-anchor="middle" fill="black">보류 집합 비움 및 관측점 복원</text>
+<path d="M480 910 V984" fill="none" stroke-width="2.8" stroke="black" stroke-dasharray="none" marker-end="url(#arrow)"/>
+<rect x="210" y="984" width="540" height="115" stroke="black" stroke-width="2.5" stroke-dasharray="none" fill="none"/>
+<text xml:space="preserve" x="480.0" y="1033.1000000000001" font-family="Noto Sans CJK KR" font-weight="400" font-size="24" text-anchor="middle" fill="black">대기 상태</text>
+<text xml:space="preserve" x="480.0" y="1066.22" font-family="Noto Sans CJK KR" font-weight="400" font-size="24" text-anchor="middle" fill="black">이동 허용 및 재보류 금지</text>
+<path d="M750 1021 H878 V1063 H750" fill="none" stroke-width="2.8" stroke="black" stroke-dasharray="none" marker-end="url(#arrow)"/>
+<text xml:space="preserve" x="820" y="976.14" font-family="Noto Sans CJK KR" font-weight="400" font-size="21" text-anchor="middle" fill="black">신규 면적 = 0</text>
+<path d="M210 1041 H50 V630 H210" fill="none" stroke-width="2.8" stroke="black" stroke-dasharray="none" marker-end="url(#arrow)"/>
+<text xml:space="preserve" x="77" y="797.14" font-family="Noto Sans CJK KR" font-weight="400" font-size="21" text-anchor="start" fill="black">신규 면적 &gt; 0</text>
+</svg>

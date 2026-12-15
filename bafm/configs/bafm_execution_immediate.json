@@ -1,0 +1,9 @@
+{
+  "mode": "bafm",
+  "execution_control": true,
+  "execution_tail_weight": 0.0,
+  "edge_proposal": true,
+  "gain_only": true,
+  "frontier_completion": true,
+  "route_cost": 1.0
+}

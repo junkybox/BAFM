@@ -1,0 +1,21 @@
+{
+  "train": [
+    "maps_train/1.png",
+    "maps_train/10.png",
+    "maps_train/100.png",
+    "maps_train/1000.png",
+    "maps_train/1001.png",
+    "maps_train/1002.png",
+    "maps_train/1003.png"
+  ],
+  "validation": [
+    "maps_train/1004.png"
+  ],
+  "evaluated_test": [
+    "maps_test/1.png",
+    "maps_test/10.png",
+    "maps_test/100.png",
+    "maps_test/11.png",
+    "maps_test/12.png"
+  ]
+}

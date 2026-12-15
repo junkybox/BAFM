@@ -1,0 +1,2484 @@
+{
+  "experiment": {
+    "started_at": "2026-12-03T22:25:29.192996+09:00",
+    "timezone": "Asia/Seoul",
+    "coverage_target": 0.95
+  },
+  "protocol": {
+    "coverage_target": 0.95,
+    "max_steps": 512,
+    "radius": 0.2,
+    "speed": 1.0,
+    "max_frontiers": 48,
+    "candidates": 16,
+    "horizon": 4
+  },
+  "configs": {
+    "rerank": {
+      "execution_control": false,
+      "execution_kl": true,
+      "execution_tail_weight": 1.0,
+      "execution_tail_clip": 5.0,
+      "decision_gate": false,
+      "gate_sigma": 1.0,
+      "gate_margin": 0.0,
+      "frontier_completion": false,
+      "edge_proposal": false,
+      "edge_mixture": 0.25,
+      "edge_tilt": 2.0,
+      "edge_kl": 0.2,
+      "coverage_target": 0.95,
+      "mode": "rerank",
+      "horizon": 4,
+      "candidates": 16,
+      "max_frontiers": 48,
+      "hidden": 64,
+      "belief": true,
+      "uncertainty": true,
+      "regularization": 0.2,
+      "seed": 0,
+      "device": "cuda:1",
+      "radius": 0.2,
+      "speed": 1.0,
+      "weights": [
+        0.01,
+        0.1,
+        0.01,
+        0.1,
+        0.1
+      ],
+      "discount": 0.5,
+      "frontier_area": 2.56,
+      "adapt_frequency": 16,
+      "adapt_samples": 64,
+      "adapt_steps": 3,
+      "adapt_lr": 0.0003,
+      "min_feedback": 16,
+      "replay_size": 512,
+      "quantile": 0.75,
+      "weight_clip": 10.0,
+      "min_ess": 0.25,
+      "max_log_change": 0.5,
+      "rollback_window": 16,
+      "rollback_drop": 1.0,
+      "max_steps": 512,
+      "reward_lcb": 1.0,
+      "torch_threads": 1,
+      "rerank_extra_samples": 0,
+      "route_cost": 0.0,
+      "gain_only": false
+    },
+    "execution_frozen": {
+      "execution_control": true,
+      "execution_kl": true,
+      "execution_tail_weight": 1.0,
+      "execution_tail_clip": 5.0,
+      "decision_gate": false,
+      "gate_sigma": 1.0,
+      "gate_margin": 0.0,
+      "frontier_completion": true,
+      "edge_proposal": true,
+      "edge_mixture": 0.25,
+      "edge_tilt": 2.0,
+      "edge_kl": 0.2,
+      "coverage_target": 0.95,
+      "mode": "static",
+      "horizon": 4,
+      "candidates": 16,
+      "max_frontiers": 48,
+      "hidden": 64,
+      "belief": true,
+      "uncertainty": true,
+      "regularization": 0.2,
+      "seed": 0,
+      "device": "cuda:1",
+      "radius": 0.2,
+      "speed": 1.0,
+      "weights": [
+        0.01,
+        0.1,
+        0.01,
+        0.1,
+        0.1
+      ],
+      "discount": 0.5,
+      "frontier_area": 2.56,
+      "adapt_frequency": 16,
+      "adapt_samples": 64,
+      "adapt_steps": 3,
+      "adapt_lr": 0.0003,
+      "min_feedback": 16,
+      "replay_size": 512,
+      "quantile": 0.75,
+      "weight_clip": 10.0,
+      "min_ess": 0.25,
+      "max_log_change": 0.5,
+      "rollback_window": 16,
+      "rollback_drop": 1.0,
+      "max_steps": 512,
+      "reward_lcb": 1.0,
+      "torch_threads": 1,
+      "rerank_extra_samples": 0,
+      "route_cost": 1.0,
+      "gain_only": true
+    },
+    "bafm_execution_immediate": {
+      "execution_control": true,
+      "execution_kl": true,
+      "execution_tail_weight": 0.0,
+      "execution_tail_clip": 5.0,
+      "decision_gate": false,
+      "gate_sigma": 1.0,
+      "gate_margin": 0.0,
+      "frontier_completion": true,
+      "edge_proposal": true,
+      "edge_mixture": 0.25,
+      "edge_tilt": 2.0,
+      "edge_kl": 0.2,
+      "coverage_target": 0.95,
+      "mode": "bafm",
+      "horizon": 4,
+      "candidates": 16,
+      "max_frontiers": 48,
+      "hidden": 64,
+      "belief": true,
+      "uncertainty": true,
+      "regularization": 0.2,
+      "seed": 0,
+      "device": "cuda:1",
+      "radius": 0.2,
+      "speed": 1.0,
+      "weights": [
+        0.01,
+        0.1,
+        0.01,
+        0.1,
+        0.1
+      ],
+      "discount": 0.5,
+      "frontier_area": 2.56,
+      "adapt_frequency": 16,
+      "adapt_samples": 64,
+      "adapt_steps": 3,
+      "adapt_lr": 0.0003,
+      "min_feedback": 16,
+      "replay_size": 512,
+      "quantile": 0.75,
+      "weight_clip": 10.0,
+      "min_ess": 0.25,
+      "max_log_change": 0.5,
+      "rollback_window": 16,
+      "rollback_drop": 1.0,
+      "max_steps": 512,
+      "reward_lcb": 1.0,
+      "torch_threads": 1,
+      "rerank_extra_samples": 0,
+      "route_cost": 1.0,
+      "gain_only": true
+    },
+    "bafm_execution": {
+      "execution_control": true,
+      "execution_kl": true,
+      "execution_tail_weight": 1.0,
+      "execution_tail_clip": 5.0,
+      "decision_gate": false,
+      "gate_sigma": 1.0,
+      "gate_margin": 0.0,
+      "frontier_completion": true,
+      "edge_proposal": true,
+      "edge_mixture": 0.25,
+      "edge_tilt": 2.0,
+      "edge_kl": 0.2,
+      "coverage_target": 0.95,
+      "mode": "bafm",
+      "horizon": 4,
+      "candidates": 16,
+      "max_frontiers": 48,
+      "hidden": 64,
+      "belief": true,
+      "uncertainty": true,
+      "regularization": 0.2,
+      "seed": 0,
+      "device": "cuda:1",
+      "radius": 0.2,
+      "speed": 1.0,
+      "weights": [
+        0.01,
+        0.1,
+        0.01,
+        0.1,
+        0.1
+      ],
+      "discount": 0.5,
+      "frontier_area": 2.56,
+      "adapt_frequency": 16,
+      "adapt_samples": 64,
+      "adapt_steps": 3,
+      "adapt_lr": 0.0003,
+      "min_feedback": 16,
+      "replay_size": 512,
+      "quantile": 0.75,
+      "weight_clip": 10.0,
+      "min_ess": 0.25,
+      "max_log_change": 0.5,
+      "rollback_window": 16,
+      "rollback_drop": 1.0,
+      "max_steps": 512,
+      "reward_lcb": 1.0,
+      "torch_threads": 1,
+      "rerank_extra_samples": 0,
+      "route_cost": 1.0,
+      "gain_only": true
+    }
+  },
+  "source_metadata": {
+    "rerank": {
+      "checkpoint_sha256": "e71e4708b39e8d26dcece707e4f13ea6475820928adb3a5ee11d93366d89df8e",
+      "torch": "2.4.0+cu118",
+      "numpy": "1.26.4",
+      "device": "cuda:1",
+      "maps": [
+        "1.png",
+        "10.png",
+        "100.png",
+        "11.png",
+        "12.png",
+        "13.png",
+        "14.png",
+        "15.png",
+        "16.png",
+        "17.png",
+        "18.png",
+        "19.png",
+        "2.png",
+        "20.png",
+        "21.png",
+        "22.png",
+        "23.png",
+        "24.png",
+        "25.png",
+        "26.png",
+        "27.png",
+        "28.png",
+        "29.png",
+        "3.png",
+        "30.png",
+        "31.png",
+        "32.png",
+        "33.png",
+        "34.png",
+        "35.png",
+        "36.png",
+        "37.png",
+        "38.png",
+        "39.png",
+        "4.png",
+        "40.png",
+        "41.png",
+        "42.png",
+        "43.png",
+        "44.png",
+        "45.png",
+        "46.png",
+        "47.png",
+        "48.png",
+        "49.png",
+        "5.png",
+        "50.png",
+        "51.png",
+        "52.png",
+        "53.png",
+        "54.png",
+        "55.png",
+        "56.png",
+        "57.png",
+        "58.png",
+        "59.png",
+        "6.png",
+        "60.png",
+        "61.png",
+        "62.png",
+        "63.png",
+        "64.png",
+        "65.png",
+        "66.png",
+        "67.png",
+        "68.png",
+        "69.png",
+        "7.png",
+        "70.png",
+        "71.png",
+        "72.png",
+        "73.png",
+        "74.png",
+        "75.png",
+        "76.png",
+        "77.png",
+        "78.png",
+        "79.png",
+        "8.png",
+        "80.png",
+        "81.png",
+        "82.png",
+        "83.png",
+        "84.png",
+        "85.png",
+        "86.png",
+        "87.png",
+        "88.png",
+        "89.png",
+        "9.png",
+        "90.png",
+        "91.png",
+        "92.png",
+        "93.png",
+        "94.png",
+        "95.png",
+        "96.png",
+        "97.png",
+        "98.png",
+        "99.png"
+      ],
+      "coverage_target": 0.95,
+      "coverage_denominator": "all ground-truth free cells; evaluator only",
+      "seeds": [
+        7,
+        11
+      ],
+      "shard_index": 0,
+      "shard_count": 1,
+      "protocol": "DARE fixed test starts; modeled time = distance/speed + planning + adaptation"
+    },
+    "execution_frozen": {
+      "checkpoint_sha256": "e71e4708b39e8d26dcece707e4f13ea6475820928adb3a5ee11d93366d89df8e",
+      "torch": "2.4.0+cu118",
+      "numpy": "1.26.4",
+      "device": "cuda:1",
+      "maps": [
+        "1.png",
+        "10.png",
+        "100.png",
+        "11.png",
+        "12.png",
+        "13.png",
+        "14.png",
+        "15.png",
+        "16.png",
+        "17.png",
+        "18.png",
+        "19.png",
+        "2.png",
+        "20.png",
+        "21.png",
+        "22.png",
+        "23.png",
+        "24.png",
+        "25.png",
+        "26.png",
+        "27.png",
+        "28.png",
+        "29.png",
+        "3.png",
+        "30.png",
+        "31.png",
+        "32.png",
+        "33.png",
+        "34.png",
+        "35.png",
+        "36.png",
+        "37.png",
+        "38.png",
+        "39.png",
+        "4.png",
+        "40.png",
+        "41.png",
+        "42.png",
+        "43.png",
+        "44.png",
+        "45.png",
+        "46.png",
+        "47.png",
+        "48.png",
+        "49.png",
+        "5.png",
+        "50.png",
+        "51.png",
+        "52.png",
+        "53.png",
+        "54.png",
+        "55.png",
+        "56.png",
+        "57.png",
+        "58.png",
+        "59.png",
+        "6.png",
+        "60.png",
+        "61.png",
+        "62.png",
+        "63.png",
+        "64.png",
+        "65.png",
+        "66.png",
+        "67.png",
+        "68.png",
+        "69.png",
+        "7.png",
+        "70.png",
+        "71.png",
+        "72.png",
+        "73.png",
+        "74.png",
+        "75.png",
+        "76.png",
+        "77.png",
+        "78.png",
+        "79.png",
+        "8.png",
+        "80.png",
+        "81.png",
+        "82.png",
+        "83.png",
+        "84.png",
+        "85.png",
+        "86.png",
+        "87.png",
+        "88.png",
+        "89.png",
+        "9.png",
+        "90.png",
+        "91.png",
+        "92.png",
+        "93.png",
+        "94.png",
+        "95.png",
+        "96.png",
+        "97.png",
+        "98.png",
+        "99.png"
+      ],
+      "coverage_target": 0.95,
+      "coverage_denominator": "all ground-truth free cells; evaluator only",
+      "seeds": [
+        7,
+        11
+      ],
+      "shard_index": 0,
+      "shard_count": 1,
+      "protocol": "DARE fixed test starts; modeled time = distance/speed + planning + adaptation"
+    },
+    "bafm_execution_immediate": {
+      "checkpoint_sha256": "e71e4708b39e8d26dcece707e4f13ea6475820928adb3a5ee11d93366d89df8e",
+      "torch": "2.4.0+cu118",
+      "numpy": "1.26.4",
+      "device": "cuda:1",
+      "maps": [
+        "1.png",
+        "10.png",
+        "100.png",
+        "11.png",
+        "12.png",
+        "13.png",
+        "14.png",
+        "15.png",
+        "16.png",
+        "17.png",
+        "18.png",
+        "19.png",
+        "2.png",
+        "20.png",
+        "21.png",
+        "22.png",
+        "23.png",
+        "24.png",
+        "25.png",
+        "26.png",
+        "27.png",
+        "28.png",
+        "29.png",
+        "3.png",
+        "30.png",
+        "31.png",
+        "32.png",
+        "33.png",
+        "34.png",
+        "35.png",
+        "36.png",
+        "37.png",
+        "38.png",
+        "39.png",
+        "4.png",
+        "40.png",
+        "41.png",
+        "42.png",
+        "43.png",
+        "44.png",
+        "45.png",
+        "46.png",
+        "47.png",
+        "48.png",
+        "49.png",
+        "5.png",
+        "50.png",
+        "51.png",
+        "52.png",
+        "53.png",
+        "54.png",
+        "55.png",
+        "56.png",
+        "57.png",
+        "58.png",
+        "59.png",
+        "6.png",
+        "60.png",
+        "61.png",
+        "62.png",
+        "63.png",
+        "64.png",
+        "65.png",
+        "66.png",
+        "67.png",
+        "68.png",
+        "69.png",
+        "7.png",
+        "70.png",
+        "71.png",
+        "72.png",
+        "73.png",
+        "74.png",
+        "75.png",
+        "76.png",
+        "77.png",
+        "78.png",
+        "79.png",
+        "8.png",
+        "80.png",
+        "81.png",
+        "82.png",
+        "83.png",
+        "84.png",
+        "85.png",
+        "86.png",
+        "87.png",
+        "88.png",
+        "89.png",
+        "9.png",
+        "90.png",
+        "91.png",
+        "92.png",
+        "93.png",
+        "94.png",
+        "95.png",
+        "96.png",
+        "97.png",
+        "98.png",
+        "99.png"
+      ],
+      "coverage_target": 0.95,
+      "coverage_denominator": "all ground-truth free cells; evaluator only",
+      "seeds": [
+        7,
+        11
+      ],
+      "shard_index": 0,
+      "shard_count": 1,
+      "protocol": "DARE fixed test starts; modeled time = distance/speed + planning + adaptation"
+    },
+    "bafm_execution": {
+      "checkpoint_sha256": "e71e4708b39e8d26dcece707e4f13ea6475820928adb3a5ee11d93366d89df8e",
+      "torch": "2.4.0+cu118",
+      "numpy": "1.26.4",
+      "device": "cuda:1",
+      "maps": [
+        "1.png",
+        "10.png",
+        "100.png",
+        "11.png",
+        "12.png",
+        "13.png",
+        "14.png",
+        "15.png",
+        "16.png",
+        "17.png",
+        "18.png",
+        "19.png",
+        "2.png",
+        "20.png",
+        "21.png",
+        "22.png",
+        "23.png",
+        "24.png",
+        "25.png",
+        "26.png",
+        "27.png",
+        "28.png",
+        "29.png",
+        "3.png",
+        "30.png",
+        "31.png",
+        "32.png",
+        "33.png",
+        "34.png",
+        "35.png",
+        "36.png",
+        "37.png",
+        "38.png",
+        "39.png",
+        "4.png",
+        "40.png",
+        "41.png",
+        "42.png",
+        "43.png",
+        "44.png",
+        "45.png",
+        "46.png",
+        "47.png",
+        "48.png",
+        "49.png",
+        "5.png",
+        "50.png",
+        "51.png",
+        "52.png",
+        "53.png",
+        "54.png",
+        "55.png",
+        "56.png",
+        "57.png",
+        "58.png",
+        "59.png",
+        "6.png",
+        "60.png",
+        "61.png",
+        "62.png",
+        "63.png",
+        "64.png",
+        "65.png",
+        "66.png",
+        "67.png",
+        "68.png",
+        "69.png",
+        "7.png",
+        "70.png",
+        "71.png",
+        "72.png",
+        "73.png",
+        "74.png",
+        "75.png",
+        "76.png",
+        "77.png",
+        "78.png",
+        "79.png",
+        "8.png",
+        "80.png",
+        "81.png",
+        "82.png",
+        "83.png",
+        "84.png",
+        "85.png",
+        "86.png",
+        "87.png",
+        "88.png",
+        "89.png",
+        "9.png",
+        "90.png",
+        "91.png",
+        "92.png",
+        "93.png",
+        "94.png",
+        "95.png",
+        "96.png",
+        "97.png",
+        "98.png",
+        "99.png"
+      ],
+      "coverage_target": 0.95,
+      "coverage_denominator": "all ground-truth free cells; evaluator only",
+      "seeds": [
+        7,
+        11
+      ],
+      "shard_index": 0,
+      "shard_count": 1,
+      "protocol": "DARE fixed test starts; modeled time = distance/speed + planning + adaptation"
+    }
+  },
+  "learned_checkpoint_sha256": "e71e4708b39e8d26dcece707e4f13ea6475820928adb3a5ee11d93366d89df8e",
+  "computational_budget": {
+    "rerank": {
+      "candidates": 16,
+      "rerank_extra_samples": 0,
+      "adapt_samples": 64,
+      "adapt_steps": 3,
+      "adapt_frequency": 16
+    },
+    "execution_frozen": {
+      "candidates": 16,
+      "rerank_extra_samples": 0,
+      "adapt_samples": 64,
+      "adapt_steps": 3,
+      "adapt_frequency": 16
+    },
+    "bafm_execution_immediate": {
+      "candidates": 16,
+      "rerank_extra_samples": 0,
+      "adapt_samples": 64,
+      "adapt_steps": 3,
+      "adapt_frequency": 16
+    },
+    "bafm_execution": {
+      "candidates": 16,
+      "rerank_extra_samples": 0,
+      "adapt_samples": 64,
+      "adapt_steps": 3,
+      "adapt_frequency": 16
+    }
+  },
+  "extra_rerank_samples_identical": true,
+  "per_map": {
+    "rerank": {
+      "0": {
+        "episodes": 2,
+        "successes": 2,
+        "metrics": {
+          "distance95": {
+            "n": 2,
+            "maps": 1,
+            "mean": 409.0319216359356,
+            "ci95": [
+              409.0319216359356,
+              409.0319216359356
+            ]
+          },
+          "time95": {
+            "n": 2,
+            "maps": 1,
+            "mean": 455.3284741608375,
+            "ci95": [
+              455.3284741608375,
+              455.3284741608375
+            ]
+          },
+          "steps": {
+            "n": 2,
+            "maps": 1,
+            "mean": 83.0,
+            "ci95": [
+              83.0,
+              83.0
+            ]
+          },
+          "redundant_distance": {
+            "n": 2,
+            "maps": 1,
+            "mean": 4.0,
+            "ci95": [
+              4.0,
+              4.0
+            ]
+          },
+          "efficiency": {
+            "n": 2,
+            "maps": 1,
+            "mean": 7.587476272236597,
+            "ci95": [
+              7.587476272236597,
+              7.587476272236597
+            ]
+          },
+          "inference_ms": {
+            "n": 2,
+            "maps": 1,
+            "mean": 13.47802632140467,
+            "ci95": [
+              13.47802632140467,
+              13.47802632140467
+            ]
+          },
+          "adaptation_seconds": {
+            "n": 2,
+            "maps": 1,
+            "mean": 0.14855490997433662,
+            "ci95": [
+              0.14855490997433662,
+              0.14855490997433662
+            ]
+          },
+          "planning_seconds": {
+            "n": 2,
+            "maps": 1,
+            "mean": 46.14799761492759,
+            "ci95": [
+              46.14799761492759,
+              46.14799761492759
+            ]
+          },
+          "compute_seconds": {
+            "n": 2,
+            "maps": 1,
+            "mean": 46.29655252490193,
+            "ci95": [
+              46.29655252490193,
+              46.29655252490193
+            ]
+          }
+        },
+        "collision_count": 0,
+        "planning_failures": 0,
+        "fallbacks": 0,
+        "adaptation_attempts": 0,
+        "accepted_updates": 0
+      },
+      "1": {
+        "episodes": 2,
+        "successes": 2,
+        "metrics": {
+          "distance95": {
+            "n": 2,
+            "maps": 1,
+            "mean": 352.14462000814376,
+            "ci95": [
+              352.14462000814376,
+              352.14462000814376
+            ]
+          },
+          "time95": {
+            "n": 2,
+            "maps": 1,
+            "mean": 416.9215391421049,
+            "ci95": [
+              416.9215391421049,
+              416.9215391421049
+            ]
+          },
+          "steps": {
+            "n": 2,
+            "maps": 1,
+            "mean": 72.5,
+            "ci95": [
+              72.5,
+              72.5
+            ]
+          },
+          "redundant_distance": {
+            "n": 2,
+            "maps": 1,
+            "mean": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "efficiency": {
+            "n": 2,
+            "maps": 1,
+            "mean": 11.175986620127153,
+            "ci95": [
+              11.175986620127153,
+              11.175986620127153
+            ]
+          },
+          "inference_ms": {
+            "n": 2,
+            "maps": 1,
+            "mean": 4.63995403029688,
+            "ci95": [
+              4.63995403029688,
+              4.63995403029688
+            ]
+          },
+          "adaptation_seconds": {
+            "n": 2,
+            "maps": 1,
+            "mean": 0.007036023773252964,
+            "ci95": [
+              0.007036023773252964,
+              0.007036023773252964
+            ]
+          },
+          "planning_seconds": {
+            "n": 2,
+            "maps": 1,
+            "mean": 64.76988311018795,
+            "ci95": [
+              64.76988311018795,
+              64.76988311018795
+            ]
+          },
+          "compute_seconds": {
+            "n": 2,
+            "maps": 1,
+            "mean": 64.7769191339612,
+            "ci95": [
+              64.7769191339612,
+              64.7769191339612
+            ]
+          }
+        },
+        "collision_count": 0,
+        "planning_failures": 0,
+        "fallbacks": 0,
+        "adaptation_attempts": 0,
+        "accepted_updates": 0
+      },
+      "2": {
+        "episodes": 2,
+        "successes": 2,
+        "metrics": {
+          "distance95": {
+            "n": 2,
+            "maps": 1,
+            "mean": 449.775183419158,
+            "ci95": [
+              449.775183419158,
+              449.775183419158
+            ]
+          },
+          "time95": {
+            "n": 2,
+            "maps": 1,
+            "mean": 516.2615463076357,
+            "ci95": [
+              516.2615463076357,
+              516.2615463076357
+            ]
+          },
+          "steps": {
+            "n": 2,
+            "maps": 1,
+            "mean": 94.5,
+            "ci95": [
+              94.5,
+              94.5
+            ]
+          },
+          "redundant_distance": {
+            "n": 2,
+            "maps": 1,
+            "mean": 16.0,
+            "ci95": [
+              16.0,
+              16.0
+            ]
+          },
+          "efficiency": {
+            "n": 2,
+            "maps": 1,
+            "mean": 7.920737126834433,
+            "ci95": [
+              7.920737126834433,
+              7.920737126834433
+            ]
+          },
+          "inference_ms": {
+            "n": 2,
+            "maps": 1,
+            "mean": 4.5292819969065645,
+            "ci95": [
+              4.5292819969065645,
+              4.5292819969065645
+            ]
+          },
+          "adaptation_seconds": {
+            "n": 2,
+            "maps": 1,
+            "mean": 0.008823591284453869,
+            "ci95": [
+              0.008823591284453869,
+              0.008823591284453869
+            ]
+          },
+          "planning_seconds": {
+            "n": 2,
+            "maps": 1,
+            "mean": 66.47753929719329,
+            "ci95": [
+              66.47753929719329,
+              66.47753929719329
+            ]
+          },
+          "compute_seconds": {
+            "n": 2,
+            "maps": 1,
+            "mean": 66.48636288847774,
+            "ci95": [
+              66.48636288847774,
+              66.48636288847774
+            ]
+          }
+        },
+        "collision_count": 0,
+        "planning_failures": 0,
+        "fallbacks": 0,
+        "adaptation_attempts": 0,
+        "accepted_updates": 0
+      }
+    },
+    "execution_frozen": {
+      "0": {
+        "episodes": 2,
+        "successes": 2,
+        "metrics": {
+          "distance95": {
+            "n": 2,
+            "maps": 1,
+            "mean": 468.7194553291572,
+            "ci95": [
+              468.7194553291572,
+              468.7194553291572
+            ]
+          },
+          "time95": {
+            "n": 2,
+            "maps": 1,
+            "mean": 520.1497997375352,
+            "ci95": [
+              520.1497997375352,
+              520.1497997375352
+            ]
+          },
+          "steps": {
+            "n": 2,
+            "maps": 1,
+            "mean": 86.5,
+            "ci95": [
+              86.5,
+              86.5
+            ]
+          },
+          "redundant_distance": {
+            "n": 2,
+            "maps": 1,
+            "mean": 26.0,
+            "ci95": [
+              26.0,
+              26.0
+            ]
+          },
+          "efficiency": {
+            "n": 2,
+            "maps": 1,
+            "mean": 6.628955460783682,
+            "ci95": [
+              6.628955460783682,
+              6.628955460783682
+            ]
+          },
+          "inference_ms": {
+            "n": 2,
+            "maps": 1,
+            "mean": 40.333248570529456,
+            "ci95": [
+              40.333248570529456,
+              40.333248570529456
+            ]
+          },
+          "adaptation_seconds": {
+            "n": 2,
+            "maps": 1,
+            "mean": 0.14433500356972218,
+            "ci95": [
+              0.14433500356972218,
+              0.14433500356972218
+            ]
+          },
+          "planning_seconds": {
+            "n": 2,
+            "maps": 1,
+            "mean": 51.28600940480828,
+            "ci95": [
+              51.28600940480828,
+              51.28600940480828
+            ]
+          },
+          "compute_seconds": {
+            "n": 2,
+            "maps": 1,
+            "mean": 51.430344408378005,
+            "ci95": [
+              51.430344408378005,
+              51.430344408378005
+            ]
+          }
+        },
+        "collision_count": 0,
+        "planning_failures": 0,
+        "fallbacks": 0,
+        "adaptation_attempts": 0,
+        "accepted_updates": 0
+      },
+      "1": {
+        "episodes": 2,
+        "successes": 2,
+        "metrics": {
+          "distance95": {
+            "n": 2,
+            "maps": 1,
+            "mean": 480.05947506313476,
+            "ci95": [
+              480.05947506313476,
+              480.05947506313476
+            ]
+          },
+          "time95": {
+            "n": 2,
+            "maps": 1,
+            "mean": 578.6051145910965,
+            "ci95": [
+              578.6051145910965,
+              578.6051145910965
+            ]
+          },
+          "steps": {
+            "n": 2,
+            "maps": 1,
+            "mean": 85.0,
+            "ci95": [
+              85.0,
+              85.0
+            ]
+          },
+          "redundant_distance": {
+            "n": 2,
+            "maps": 1,
+            "mean": 19.77269903474535,
+            "ci95": [
+              19.77269903474535,
+              19.77269903474535
+            ]
+          },
+          "efficiency": {
+            "n": 2,
+            "maps": 1,
+            "mean": 8.225670094605384,
+            "ci95": [
+              8.225670094605384,
+              8.225670094605384
+            ]
+          },
+          "inference_ms": {
+            "n": 2,
+            "maps": 1,
+            "mean": 47.73714053646409,
+            "ci95": [
+              47.73714053646409,
+              47.73714053646409
+            ]
+          },
+          "adaptation_seconds": {
+            "n": 2,
+            "maps": 1,
+            "mean": 0.010649831965565681,
+            "ci95": [
+              0.010649831965565681,
+              0.010649831965565681
+            ]
+          },
+          "planning_seconds": {
+            "n": 2,
+            "maps": 1,
+            "mean": 98.53498969599605,
+            "ci95": [
+              98.53498969599605,
+              98.53498969599605
+            ]
+          },
+          "compute_seconds": {
+            "n": 2,
+            "maps": 1,
+            "mean": 98.54563952796161,
+            "ci95": [
+              98.54563952796161,
+              98.54563952796161
+            ]
+          }
+        },
+        "collision_count": 0,
+        "planning_failures": 0,
+        "fallbacks": 0,
+        "adaptation_attempts": 0,
+        "accepted_updates": 0
+      },
+      "2": {
+        "episodes": 2,
+        "successes": 2,
+        "metrics": {
+          "distance95": {
+            "n": 2,
+            "maps": 1,
+            "mean": 602.0726204823738,
+            "ci95": [
+              602.0726204823738,
+              602.0726204823738
+            ]
+          },
+          "time95": {
+            "n": 2,
+            "maps": 1,
+            "mean": 680.2078543065154,
+            "ci95": [
+              680.2078543065154,
+              680.2078543065154
+            ]
+          },
+          "steps": {
+            "n": 2,
+            "maps": 1,
+            "mean": 106.0,
+            "ci95": [
+              106.0,
+              106.0
+            ]
+          },
+          "redundant_distance": {
+            "n": 2,
+            "maps": 1,
+            "mean": 45.30056307974577,
+            "ci95": [
+              45.30056307974577,
+              45.30056307974577
+            ]
+          },
+          "efficiency": {
+            "n": 2,
+            "maps": 1,
+            "mean": 5.966113051232716,
+            "ci95": [
+              5.966113051232716,
+              5.966113051232716
+            ]
+          },
+          "inference_ms": {
+            "n": 2,
+            "maps": 1,
+            "mean": 35.17156767542256,
+            "ci95": [
+              35.17156767542256,
+              35.17156767542256
+            ]
+          },
+          "adaptation_seconds": {
+            "n": 2,
+            "maps": 1,
+            "mean": 0.010748935863375664,
+            "ci95": [
+              0.010748935863375664,
+              0.010748935863375664
+            ]
+          },
+          "planning_seconds": {
+            "n": 2,
+            "maps": 1,
+            "mean": 78.12448488827795,
+            "ci95": [
+              78.12448488827795,
+              78.12448488827795
+            ]
+          },
+          "compute_seconds": {
+            "n": 2,
+            "maps": 1,
+            "mean": 78.13523382414132,
+            "ci95": [
+              78.13523382414132,
+              78.13523382414132
+            ]
+          }
+        },
+        "collision_count": 0,
+        "planning_failures": 0,
+        "fallbacks": 0,
+        "adaptation_attempts": 0,
+        "accepted_updates": 0
+      }
+    },
+    "bafm_execution_immediate": {
+      "0": {
+        "episodes": 2,
+        "successes": 2,
+        "metrics": {
+          "distance95": {
+            "n": 2,
+            "maps": 1,
+            "mean": 414.715066723906,
+            "ci95": [
+              414.715066723906,
+              414.715066723906
+            ]
+          },
+          "time95": {
+            "n": 2,
+            "maps": 1,
+            "mean": 468.58228197266203,
+            "ci95": [
+              468.58228197266203,
+              468.58228197266203
+            ]
+          },
+          "steps": {
+            "n": 2,
+            "maps": 1,
+            "mean": 83.5,
+            "ci95": [
+              83.5,
+              83.5
+            ]
+          },
+          "redundant_distance": {
+            "n": 2,
+            "maps": 1,
+            "mean": 8.0,
+            "ci95": [
+              8.0,
+              8.0
+            ]
+          },
+          "efficiency": {
+            "n": 2,
+            "maps": 1,
+            "mean": 7.507512936498365,
+            "ci95": [
+              7.507512936498365,
+              7.507512936498365
+            ]
+          },
+          "inference_ms": {
+            "n": 2,
+            "maps": 1,
+            "mean": 43.354217675570624,
+            "ci95": [
+              43.354217675570624,
+              43.354217675570624
+            ]
+          },
+          "adaptation_seconds": {
+            "n": 2,
+            "maps": 1,
+            "mean": 0.12887375056743622,
+            "ci95": [
+              0.12887375056743622,
+              0.12887375056743622
+            ]
+          },
+          "planning_seconds": {
+            "n": 2,
+            "maps": 1,
+            "mean": 53.738341498188674,
+            "ci95": [
+              53.738341498188674,
+              53.738341498188674
+            ]
+          },
+          "compute_seconds": {
+            "n": 2,
+            "maps": 1,
+            "mean": 53.86721524875611,
+            "ci95": [
+              53.86721524875611,
+              53.86721524875611
+            ]
+          }
+        },
+        "collision_count": 0,
+        "planning_failures": 0,
+        "fallbacks": 0,
+        "adaptation_attempts": 0,
+        "accepted_updates": 0
+      },
+      "1": {
+        "episodes": 2,
+        "successes": 2,
+        "metrics": {
+          "distance95": {
+            "n": 2,
+            "maps": 1,
+            "mean": 423.6768726583953,
+            "ci95": [
+              423.6768726583953,
+              423.6768726583953
+            ]
+          },
+          "time95": {
+            "n": 2,
+            "maps": 1,
+            "mean": 511.16107548944757,
+            "ci95": [
+              511.16107548944757,
+              511.16107548944757
+            ]
+          },
+          "steps": {
+            "n": 2,
+            "maps": 1,
+            "mean": 82.0,
+            "ci95": [
+              82.0,
+              82.0
+            ]
+          },
+          "redundant_distance": {
+            "n": 2,
+            "maps": 1,
+            "mean": 12.0,
+            "ci95": [
+              12.0,
+              12.0
+            ]
+          },
+          "efficiency": {
+            "n": 2,
+            "maps": 1,
+            "mean": 9.30225559099361,
+            "ci95": [
+              9.30225559099361,
+              9.30225559099361
+            ]
+          },
+          "inference_ms": {
+            "n": 2,
+            "maps": 1,
+            "mean": 48.58526054625132,
+            "ci95": [
+              48.58526054625132,
+              48.58526054625132
+            ]
+          },
+          "adaptation_seconds": {
+            "n": 2,
+            "maps": 1,
+            "mean": 0.009756632149219513,
+            "ci95": [
+              0.009756632149219513,
+              0.009756632149219513
+            ]
+          },
+          "planning_seconds": {
+            "n": 2,
+            "maps": 1,
+            "mean": 87.47444619890302,
+            "ci95": [
+              87.47444619890302,
+              87.47444619890302
+            ]
+          },
+          "compute_seconds": {
+            "n": 2,
+            "maps": 1,
+            "mean": 87.48420283105224,
+            "ci95": [
+              87.48420283105224,
+              87.48420283105224
+            ]
+          }
+        },
+        "collision_count": 0,
+        "planning_failures": 0,
+        "fallbacks": 0,
+        "adaptation_attempts": 0,
+        "accepted_updates": 0
+      },
+      "2": {
+        "episodes": 2,
+        "successes": 2,
+        "metrics": {
+          "distance95": {
+            "n": 2,
+            "maps": 1,
+            "mean": 516.1621540326339,
+            "ci95": [
+              516.1621540326339,
+              516.1621540326339
+            ]
+          },
+          "time95": {
+            "n": 2,
+            "maps": 1,
+            "mean": 594.1169606165674,
+            "ci95": [
+              594.1169606165674,
+              594.1169606165674
+            ]
+          },
+          "steps": {
+            "n": 2,
+            "maps": 1,
+            "mean": 101.0,
+            "ci95": [
+              101.0,
+              101.0
+            ]
+          },
+          "redundant_distance": {
+            "n": 2,
+            "maps": 1,
+            "mean": 32.0,
+            "ci95": [
+              32.0,
+              32.0
+            ]
+          },
+          "efficiency": {
+            "n": 2,
+            "maps": 1,
+            "mean": 7.011093012877834,
+            "ci95": [
+              7.011093012877834,
+              7.011093012877834
+            ]
+          },
+          "inference_ms": {
+            "n": 2,
+            "maps": 1,
+            "mean": 37.29602939876787,
+            "ci95": [
+              37.29602939876787,
+              37.29602939876787
+            ]
+          },
+          "adaptation_seconds": {
+            "n": 2,
+            "maps": 1,
+            "mean": 0.010143784806132317,
+            "ci95": [
+              0.010143784806132317,
+              0.010143784806132317
+            ]
+          },
+          "planning_seconds": {
+            "n": 2,
+            "maps": 1,
+            "mean": 77.9446627991274,
+            "ci95": [
+              77.9446627991274,
+              77.9446627991274
+            ]
+          },
+          "compute_seconds": {
+            "n": 2,
+            "maps": 1,
+            "mean": 77.95480658393353,
+            "ci95": [
+              77.95480658393353,
+              77.95480658393353
+            ]
+          }
+        },
+        "collision_count": 0,
+        "planning_failures": 0,
+        "fallbacks": 0,
+        "adaptation_attempts": 0,
+        "accepted_updates": 0
+      }
+    },
+    "bafm_execution": {
+      "0": {
+        "episodes": 2,
+        "successes": 2,
+        "metrics": {
+          "distance95": {
+            "n": 2,
+            "maps": 1,
+            "mean": 411.6593386339051,
+            "ci95": [
+              411.6593386339051,
+              411.6593386339051
+            ]
+          },
+          "time95": {
+            "n": 2,
+            "maps": 1,
+            "mean": 458.93603836316885,
+            "ci95": [
+              458.93603836316885,
+              458.93603836316885
+            ]
+          },
+          "steps": {
+            "n": 2,
+            "maps": 1,
+            "mean": 83.5,
+            "ci95": [
+              83.5,
+              83.5
+            ]
+          },
+          "redundant_distance": {
+            "n": 2,
+            "maps": 1,
+            "mean": 4.0,
+            "ci95": [
+              4.0,
+              4.0
+            ]
+          },
+          "efficiency": {
+            "n": 2,
+            "maps": 1,
+            "mean": 7.541429598468622,
+            "ci95": [
+              7.541429598468622,
+              7.541429598468622
+            ]
+          },
+          "inference_ms": {
+            "n": 2,
+            "maps": 1,
+            "mean": 38.58950627220734,
+            "ci95": [
+              38.58950627220734,
+              38.58950627220734
+            ]
+          },
+          "adaptation_seconds": {
+            "n": 2,
+            "maps": 1,
+            "mean": 0.15114155877381563,
+            "ci95": [
+              0.15114155877381563,
+              0.15114155877381563
+            ]
+          },
+          "planning_seconds": {
+            "n": 2,
+            "maps": 1,
+            "mean": 47.12555817048997,
+            "ci95": [
+              47.12555817048997,
+              47.12555817048997
+            ]
+          },
+          "compute_seconds": {
+            "n": 2,
+            "maps": 1,
+            "mean": 47.27669972926378,
+            "ci95": [
+              47.27669972926378,
+              47.27669972926378
+            ]
+          }
+        },
+        "collision_count": 0,
+        "planning_failures": 0,
+        "fallbacks": 0,
+        "adaptation_attempts": 0,
+        "accepted_updates": 0
+      },
+      "1": {
+        "episodes": 2,
+        "successes": 2,
+        "metrics": {
+          "distance95": {
+            "n": 2,
+            "maps": 1,
+            "mean": 410.6036105439042,
+            "ci95": [
+              410.6036105439042,
+              410.6036105439042
+            ]
+          },
+          "time95": {
+            "n": 2,
+            "maps": 1,
+            "mean": 482.76226122900596,
+            "ci95": [
+              482.76226122900596,
+              482.76226122900596
+            ]
+          },
+          "steps": {
+            "n": 2,
+            "maps": 1,
+            "mean": 80.5,
+            "ci95": [
+              80.5,
+              80.5
+            ]
+          },
+          "redundant_distance": {
+            "n": 2,
+            "maps": 1,
+            "mean": 8.0,
+            "ci95": [
+              8.0,
+              8.0
+            ]
+          },
+          "efficiency": {
+            "n": 2,
+            "maps": 1,
+            "mean": 9.6064459419462,
+            "ci95": [
+              9.6064459419462,
+              9.6064459419462
+            ]
+          },
+          "inference_ms": {
+            "n": 2,
+            "maps": 1,
+            "mean": 41.99569106877661,
+            "ci95": [
+              41.99569106877661,
+              41.99569106877661
+            ]
+          },
+          "adaptation_seconds": {
+            "n": 2,
+            "maps": 1,
+            "mean": 0.0071959709748625755,
+            "ci95": [
+              0.0071959709748625755,
+              0.0071959709748625755
+            ]
+          },
+          "planning_seconds": {
+            "n": 2,
+            "maps": 1,
+            "mean": 72.15145471412688,
+            "ci95": [
+              72.15145471412688,
+              72.15145471412688
+            ]
+          },
+          "compute_seconds": {
+            "n": 2,
+            "maps": 1,
+            "mean": 72.15865068510175,
+            "ci95": [
+              72.15865068510175,
+              72.15865068510175
+            ]
+          }
+        },
+        "collision_count": 0,
+        "planning_failures": 0,
+        "fallbacks": 0,
+        "adaptation_attempts": 0,
+        "accepted_updates": 0
+      },
+      "2": {
+        "episodes": 2,
+        "successes": 2,
+        "metrics": {
+          "distance95": {
+            "n": 2,
+            "maps": 1,
+            "mean": 511.4495716931406,
+            "ci95": [
+              511.4495716931406,
+              511.4495716931406
+            ]
+          },
+          "time95": {
+            "n": 2,
+            "maps": 1,
+            "mean": 582.2536836404463,
+            "ci95": [
+              582.2536836404463,
+              582.2536836404463
+            ]
+          },
+          "steps": {
+            "n": 2,
+            "maps": 1,
+            "mean": 98.0,
+            "ci95": [
+              98.0,
+              98.0
+            ]
+          },
+          "redundant_distance": {
+            "n": 2,
+            "maps": 1,
+            "mean": 24.0,
+            "ci95": [
+              24.0,
+              24.0
+            ]
+          },
+          "efficiency": {
+            "n": 2,
+            "maps": 1,
+            "mean": 7.06535720197105,
+            "ci95": [
+              7.06535720197105,
+              7.06535720197105
+            ]
+          },
+          "inference_ms": {
+            "n": 2,
+            "maps": 1,
+            "mean": 35.27086283054898,
+            "ci95": [
+              35.27086283054898,
+              35.27086283054898
+            ]
+          },
+          "adaptation_seconds": {
+            "n": 2,
+            "maps": 1,
+            "mean": 0.00893336720764637,
+            "ci95": [
+              0.00893336720764637,
+              0.00893336720764637
+            ]
+          },
+          "planning_seconds": {
+            "n": 2,
+            "maps": 1,
+            "mean": 70.79517858009785,
+            "ci95": [
+              70.79517858009785,
+              70.79517858009785
+            ]
+          },
+          "compute_seconds": {
+            "n": 2,
+            "maps": 1,
+            "mean": 70.8041119473055,
+            "ci95": [
+              70.8041119473055,
+              70.8041119473055
+            ]
+          }
+        },
+        "collision_count": 0,
+        "planning_failures": 0,
+        "fallbacks": 0,
+        "adaptation_attempts": 0,
+        "accepted_updates": 0
+      }
+    }
+  },
+  "bootstrap": {
+    "unit": "map, retaining all seeds",
+    "samples": 10000,
+    "seed": 7
+  },
+  "source": "/home3/mjk/BAFM/runs/bafm/evaluation/2026-12-03/execution_control_01",
+  "assessed_at": "2026-12-03T22:58:04.674295+09:00",
+  "expected_configs": [
+    "rerank",
+    "execution_frozen",
+    "bafm_execution_immediate",
+    "bafm_execution"
+  ],
+  "maps": [
+    0,
+    1,
+    2
+  ],
+  "seeds": [
+    7,
+    11
+  ],
+  "independent_map_count": 3,
+  "episodes_per_algorithm": 6,
+  "explicit_design_verified": true,
+  "coverage_target": 0.95,
+  "algorithms": {
+    "rerank": {
+      "episodes": 6,
+      "successes": 6,
+      "metrics": {
+        "distance95": {
+          "n": 6,
+          "maps": 3,
+          "mean": 403.6505750210792,
+          "ci95": [
+            352.1446200081438,
+            449.77518341915794
+          ]
+        },
+        "time95": {
+          "n": 6,
+          "maps": 3,
+          "mean": 462.8371865368594,
+          "ci95": [
+            416.9215391421049,
+            516.2615463076357
+          ]
+        },
+        "steps": {
+          "n": 6,
+          "maps": 3,
+          "mean": 83.33333333333333,
+          "ci95": [
+            72.5,
+            94.5
+          ]
+        },
+        "redundant_distance": {
+          "n": 6,
+          "maps": 3,
+          "mean": 6.666666666666667,
+          "ci95": [
+            0.0,
+            16.0
+          ]
+        },
+        "efficiency": {
+          "n": 6,
+          "maps": 3,
+          "mean": 8.894733339732728,
+          "ci95": [
+            7.587476272236597,
+            11.175986620127153
+          ]
+        },
+        "inference_ms": {
+          "n": 6,
+          "maps": 3,
+          "mean": 7.549087449536039,
+          "ci95": [
+            4.5292819969065645,
+            13.47802632140467
+          ]
+        },
+        "adaptation_seconds": {
+          "n": 6,
+          "maps": 3,
+          "mean": 0.05480484167734782,
+          "ci95": [
+            0.007036023773252964,
+            0.14855490997433662
+          ]
+        },
+        "planning_seconds": {
+          "n": 6,
+          "maps": 3,
+          "mean": 59.13180667410294,
+          "ci95": [
+            46.14799761492759,
+            66.47753929719329
+          ]
+        },
+        "compute_seconds": {
+          "n": 6,
+          "maps": 3,
+          "mean": 59.18661151578029,
+          "ci95": [
+            46.29655252490193,
+            66.48636288847774
+          ]
+        }
+      },
+      "collision_count": 0,
+      "planning_failures": 0,
+      "fallbacks": 0,
+      "adaptation_attempts": 0,
+      "accepted_updates": 0
+    },
+    "execution_frozen": {
+      "episodes": 6,
+      "successes": 6,
+      "metrics": {
+        "distance95": {
+          "n": 6,
+          "maps": 3,
+          "mean": 516.950516958222,
+          "ci95": [
+            468.7194553291572,
+            602.0726204823738
+          ]
+        },
+        "time95": {
+          "n": 6,
+          "maps": 3,
+          "mean": 592.987589545049,
+          "ci95": [
+            520.1497997375352,
+            680.2078543065154
+          ]
+        },
+        "steps": {
+          "n": 6,
+          "maps": 3,
+          "mean": 92.5,
+          "ci95": [
+            85.0,
+            106.0
+          ]
+        },
+        "redundant_distance": {
+          "n": 6,
+          "maps": 3,
+          "mean": 30.357754038163705,
+          "ci95": [
+            19.77269903474535,
+            45.30056307974578
+          ]
+        },
+        "efficiency": {
+          "n": 6,
+          "maps": 3,
+          "mean": 6.94024620220726,
+          "ci95": [
+            5.966113051232715,
+            8.225670094605384
+          ]
+        },
+        "inference_ms": {
+          "n": 6,
+          "maps": 3,
+          "mean": 41.08065226080537,
+          "ci95": [
+            35.17156767542256,
+            47.73714053646409
+          ]
+        },
+        "adaptation_seconds": {
+          "n": 6,
+          "maps": 3,
+          "mean": 0.055244590466221176,
+          "ci95": [
+            0.010649831965565681,
+            0.14433500356972218
+          ]
+        },
+        "planning_seconds": {
+          "n": 6,
+          "maps": 3,
+          "mean": 75.98182799636076,
+          "ci95": [
+            51.28600940480828,
+            98.53498969599605
+          ]
+        },
+        "compute_seconds": {
+          "n": 6,
+          "maps": 3,
+          "mean": 76.03707258682698,
+          "ci95": [
+            51.430344408378005,
+            98.54563952796161
+          ]
+        }
+      },
+      "collision_count": 0,
+      "planning_failures": 0,
+      "fallbacks": 0,
+      "adaptation_attempts": 0,
+      "accepted_updates": 0
+    },
+    "bafm_execution_immediate": {
+      "episodes": 6,
+      "successes": 6,
+      "metrics": {
+        "distance95": {
+          "n": 6,
+          "maps": 3,
+          "mean": 451.51803113831176,
+          "ci95": [
+            414.715066723906,
+            516.1621540326339
+          ]
+        },
+        "time95": {
+          "n": 6,
+          "maps": 3,
+          "mean": 524.6201060262257,
+          "ci95": [
+            468.58228197266203,
+            594.1169606165674
+          ]
+        },
+        "steps": {
+          "n": 6,
+          "maps": 3,
+          "mean": 88.83333333333333,
+          "ci95": [
+            82.0,
+            101.0
+          ]
+        },
+        "redundant_distance": {
+          "n": 6,
+          "maps": 3,
+          "mean": 17.333333333333332,
+          "ci95": [
+            8.0,
+            32.0
+          ]
+        },
+        "efficiency": {
+          "n": 6,
+          "maps": 3,
+          "mean": 7.94028718012327,
+          "ci95": [
+            7.011093012877834,
+            9.30225559099361
+          ]
+        },
+        "inference_ms": {
+          "n": 6,
+          "maps": 3,
+          "mean": 43.07850254019661,
+          "ci95": [
+            37.29602939876787,
+            48.58526054625131
+          ]
+        },
+        "adaptation_seconds": {
+          "n": 6,
+          "maps": 3,
+          "mean": 0.04959138917426268,
+          "ci95": [
+            0.009756632149219513,
+            0.12887375056743622
+          ]
+        },
+        "planning_seconds": {
+          "n": 6,
+          "maps": 3,
+          "mean": 73.0524834987397,
+          "ci95": [
+            53.738341498188674,
+            87.47444619890302
+          ]
+        },
+        "compute_seconds": {
+          "n": 6,
+          "maps": 3,
+          "mean": 73.10207488791396,
+          "ci95": [
+            53.86721524875611,
+            87.48420283105224
+          ]
+        }
+      },
+      "collision_count": 0,
+      "planning_failures": 0,
+      "fallbacks": 0,
+      "adaptation_attempts": 0,
+      "accepted_updates": 0
+    },
+    "bafm_execution": {
+      "episodes": 6,
+      "successes": 6,
+      "metrics": {
+        "distance95": {
+          "n": 6,
+          "maps": 3,
+          "mean": 444.57084029031665,
+          "ci95": [
+            410.60361054390415,
+            511.4495716931406
+          ]
+        },
+        "time95": {
+          "n": 6,
+          "maps": 3,
+          "mean": 507.9839944108737,
+          "ci95": [
+            458.93603836316885,
+            582.2536836404463
+          ]
+        },
+        "steps": {
+          "n": 6,
+          "maps": 3,
+          "mean": 87.33333333333333,
+          "ci95": [
+            80.5,
+            98.0
+          ]
+        },
+        "redundant_distance": {
+          "n": 6,
+          "maps": 3,
+          "mean": 12.0,
+          "ci95": [
+            4.0,
+            24.0
+          ]
+        },
+        "efficiency": {
+          "n": 6,
+          "maps": 3,
+          "mean": 8.071077580795292,
+          "ci95": [
+            7.06535720197105,
+            9.6064459419462
+          ]
+        },
+        "inference_ms": {
+          "n": 6,
+          "maps": 3,
+          "mean": 38.618686723844306,
+          "ci95": [
+            35.27086283054898,
+            41.99569106877661
+          ]
+        },
+        "adaptation_seconds": {
+          "n": 6,
+          "maps": 3,
+          "mean": 0.05575696565210819,
+          "ci95": [
+            0.0071959709748625755,
+            0.15114155877381563
+          ]
+        },
+        "planning_seconds": {
+          "n": 6,
+          "maps": 3,
+          "mean": 63.3573971549049,
+          "ci95": [
+            47.12555817048997,
+            72.15145471412688
+          ]
+        },
+        "compute_seconds": {
+          "n": 6,
+          "maps": 3,
+          "mean": 63.41315412055701,
+          "ci95": [
+            47.27669972926378,
+            72.15865068510175
+          ]
+        }
+      },
+      "collision_count": 0,
+      "planning_failures": 0,
+      "fallbacks": 0,
+      "adaptation_attempts": 0,
+      "accepted_updates": 0
+    }
+  },
+  "execution_audit": {
+    "execution_frozen": {
+      "executed_decisions": 555,
+      "ready_decisions": 459,
+      "conditioned_decisions": 0,
+      "nonzero_kl_decisions": 0,
+      "maximum_execution_kl": 0.0,
+      "mean_execution_kl": 0.0,
+      "maximum_kl_to_original_safe_base": 226.3656148670887,
+      "remapped_target_entries": 0,
+      "decisions_with_remapped_targets": 0,
+      "fallback_base_mass_logged_decisions": 555,
+      "summed_fallback_base_mass": 0.0,
+      "selected_fallback_decisions": 0,
+      "minimum_candidate_class_coverage": 0.8888888888888888,
+      "invalid_executed_certificates": 0,
+      "probability_audit_passed": true,
+      "terminal_rejections": 0
+    },
+    "bafm_execution_immediate": {
+      "executed_decisions": 533,
+      "ready_decisions": 437,
+      "conditioned_decisions": 437,
+      "nonzero_kl_decisions": 407,
+      "maximum_execution_kl": 0.19999998611368738,
+      "mean_execution_kl": 0.07652152109681831,
+      "maximum_kl_to_original_safe_base": 276.53563989687103,
+      "remapped_target_entries": 0,
+      "decisions_with_remapped_targets": 0,
+      "fallback_base_mass_logged_decisions": 533,
+      "summed_fallback_base_mass": 0.0,
+      "selected_fallback_decisions": 0,
+      "minimum_candidate_class_coverage": 0.8888888888888888,
+      "invalid_executed_certificates": 0,
+      "probability_audit_passed": true,
+      "terminal_rejections": 0
+    },
+    "bafm_execution": {
+      "executed_decisions": 524,
+      "ready_decisions": 428,
+      "conditioned_decisions": 428,
+      "nonzero_kl_decisions": 397,
+      "maximum_execution_kl": 0.19999999635974292,
+      "mean_execution_kl": 0.09680101722011214,
+      "maximum_kl_to_original_safe_base": 140.30815723350338,
+      "remapped_target_entries": 0,
+      "decisions_with_remapped_targets": 0,
+      "fallback_base_mass_logged_decisions": 524,
+      "summed_fallback_base_mass": 0.0,
+      "selected_fallback_decisions": 0,
+      "minimum_candidate_class_coverage": 0.8888888888888888,
+      "invalid_executed_certificates": 0,
+      "probability_audit_passed": true,
+      "terminal_rejections": 0
+    }
+  },
+  "terminal_execution_rejections": {
+    "execution_frozen": [],
+    "bafm_execution_immediate": [],
+    "bafm_execution": []
+  },
+  "active_policy": "bafm_execution",
+  "comparisons": {
+    "rerank": {
+      "paired_episodes": 6,
+      "equal_executed_paths": 0,
+      "distance_difference_m": {
+        "n": 6,
+        "maps": 3,
+        "mean": 40.92026526923757,
+        "ci95": [
+          2.627416997969533,
+          61.67438827398266
+        ]
+      },
+      "relative_distance_reduction_pct": {
+        "n": 6,
+        "maps": 3,
+        "mean": -10.357945499631624,
+        "ci95": [
+          -16.591124707422324,
+          -0.6423501098547835
+        ]
+      },
+      "time_difference_s": {
+        "n": 6,
+        "maps": 3,
+        "mean": 45.146807874014314,
+        "ci95": [
+          3.607564202331332,
+          65.99213733281053
+        ]
+      },
+      "success_difference": {
+        "n": 6,
+        "maps": 3,
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "execution_frozen": {
+      "paired_episodes": 6,
+      "equal_executed_paths": 0,
+      "distance_difference_m": {
+        "n": 6,
+        "maps": 3,
+        "mean": -72.37967666790527,
+        "ci95": [
+          -90.62304878923322,
+          -57.060116695252106
+        ]
+      },
+      "relative_distance_reduction_pct": {
+        "n": 6,
+        "maps": 3,
+        "mean": 13.873494246376476,
+        "ci95": [
+          12.13206519553004,
+          15.210544371532364
+        ]
+      },
+      "time_difference_s": {
+        "n": 6,
+        "maps": 3,
+        "mean": -85.00359513417536,
+        "ci95": [
+          -97.9541706660691,
+          -61.21376137436641
+        ]
+      },
+      "success_difference": {
+        "n": 6,
+        "maps": 3,
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "bafm_execution_immediate": {
+      "paired_episodes": 6,
+      "equal_executed_paths": 0,
+      "distance_difference_m": {
+        "n": 6,
+        "maps": 3,
+        "mean": -6.9471908479950555,
+        "ci95": [
+          -13.073262114491087,
+          -3.055728090000855
+        ]
+      },
+      "relative_distance_reduction_pct": {
+        "n": 6,
+        "maps": 3,
+        "mean": 1.5589302958276594,
+        "ci95": [
+          0.7403267770945021,
+          3.1025164238882237
+        ]
+      },
+      "time_difference_s": {
+        "n": 6,
+        "maps": 3,
+        "mean": -16.636111615352007,
+        "ci95": [
+          -28.398814260441583,
+          -9.646243609493183
+        ]
+      },
+      "success_difference": {
+        "n": 6,
+        "maps": 3,
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      }
+    }
+  },
+  "all_episodes_reached95": true,
+  "assessment_scope": "DESCRIPTIVE_DEVELOPMENT_ONLY",
+  "performance_superiority_established": false,
+  "source_sha256": {
+    "/home3/mjk/BAFM/runs/bafm/evaluation/2026-12-03/execution_control_01/report.json": "60ac6706d4c4251d51f20c65657b142349ac28f062fab451d264cca155b0f8c7",
+    "/home3/mjk/BAFM/runs/bafm/evaluation/2026-12-03/execution_control_01/experiment.json": "68d583b9f406712134c1f523a61041e0563c13053afc5aeb72417ebf2a4bba90",
+    "/home3/mjk/BAFM/runs/bafm/evaluation/2026-12-03/execution_control_01/rerank/config.json": "07c8eb33c25888c7c5a366a8cd0407b5a5de65daa5d3196c9fa043e1fd412241",
+    "/home3/mjk/BAFM/runs/bafm/evaluation/2026-12-03/execution_control_01/rerank/metadata.json": "8d99ac65302077b8e4aa78fb50286c03d95bc1b6764446776fcca9dea82ead1a",
+    "/home3/mjk/BAFM/runs/bafm/evaluation/2026-12-03/execution_control_01/rerank/episodes.jsonl": "ceb05fc15bf4772e4cb14b3b0d2e071d3c2cb6b43bc20b387b8ad11ae49ff2a8",
+    "/home3/mjk/BAFM/runs/bafm/evaluation/2026-12-03/execution_control_01/execution_frozen/config.json": "18edf7c84087a581a435c848cc64cffc6001a9a3c117fd28d0b83c05ead5f311",
+    "/home3/mjk/BAFM/runs/bafm/evaluation/2026-12-03/execution_control_01/execution_frozen/metadata.json": "8d99ac65302077b8e4aa78fb50286c03d95bc1b6764446776fcca9dea82ead1a",
+    "/home3/mjk/BAFM/runs/bafm/evaluation/2026-12-03/execution_control_01/execution_frozen/episodes.jsonl": "a8b0abb02e1356c7e17becadd3f3ae4bd5636f04d711f1268a4d6e7c23cfb9f5",
+    "/home3/mjk/BAFM/runs/bafm/evaluation/2026-12-03/execution_control_01/bafm_execution_immediate/config.json": "9bc14e2c5d641901aa99a1bf9c11dd37aaca94e42c84d4e1b270ed3f3c78d642",
+    "/home3/mjk/BAFM/runs/bafm/evaluation/2026-12-03/execution_control_01/bafm_execution_immediate/metadata.json": "8d99ac65302077b8e4aa78fb50286c03d95bc1b6764446776fcca9dea82ead1a",
+    "/home3/mjk/BAFM/runs/bafm/evaluation/2026-12-03/execution_control_01/bafm_execution_immediate/episodes.jsonl": "043ee2fa9674c8806285a6bb0eee8346ed9b507b0dbe43940b8553ac9bac1b8f",
+    "/home3/mjk/BAFM/runs/bafm/evaluation/2026-12-03/execution_control_01/bafm_execution/config.json": "2be525197cc2ef061844a4ebaeb4a3776eb36091336371d7025f213cdd5926d5",
+    "/home3/mjk/BAFM/runs/bafm/evaluation/2026-12-03/execution_control_01/bafm_execution/metadata.json": "8d99ac65302077b8e4aa78fb50286c03d95bc1b6764446776fcca9dea82ead1a",
+    "/home3/mjk/BAFM/runs/bafm/evaluation/2026-12-03/execution_control_01/bafm_execution/episodes.jsonl": "5fdd85d200addb61dc1198196a786ee4dca6c0a2d2038b645231f6091c1b4a7c",
+    "/home3/mjk/BAFM/runs/bafm/evaluation/2026-12-03/execution_control_01/rerank/trace_0_7.json": "cc19fee6bdc8ea7d1026ef56a701e0b891750ae9d8a731db9bc92054282db1a8",
+    "/home3/mjk/BAFM/runs/bafm/evaluation/2026-12-03/execution_control_01/rerank/trace_0_11.json": "30fad9bd51b21225a23b8e149a602850e93e748023d47802152d60b8f68da583",
+    "/home3/mjk/BAFM/runs/bafm/evaluation/2026-12-03/execution_control_01/rerank/trace_1_7.json": "9da1ab93a576f9398c2319400f15ac1174070fad7aebd77204b531036fd1f150",
+    "/home3/mjk/BAFM/runs/bafm/evaluation/2026-12-03/execution_control_01/rerank/trace_1_11.json": "de2252db1a88a7796f5bcea4a83a11e8248f53282f163174b443f02f62edffef",
+    "/home3/mjk/BAFM/runs/bafm/evaluation/2026-12-03/execution_control_01/rerank/trace_2_7.json": "71f5ed45ee30fc65ea8069a5c94e953023b6d52ac4b108a2fbb82976e2495adc",
+    "/home3/mjk/BAFM/runs/bafm/evaluation/2026-12-03/execution_control_01/rerank/trace_2_11.json": "2d8cbdf16329a6a556fa51aef24d110425827f639bb2012d7008a609a38ee931",
+    "/home3/mjk/BAFM/runs/bafm/evaluation/2026-12-03/execution_control_01/execution_frozen/trace_0_7.json": "8d75e860cb4e551437e2489eb8619bb6bc3e484628db99990435c9dc746159ed",
+    "/home3/mjk/BAFM/runs/bafm/evaluation/2026-12-03/execution_control_01/execution_frozen/trace_0_11.json": "2731cea9cbd1890c1427d144590f37084f4f3ca08ce51e7008dfeaf90b95b079",
+    "/home3/mjk/BAFM/runs/bafm/evaluation/2026-12-03/execution_control_01/execution_frozen/trace_1_7.json": "830cea6c720eba131967b01703737f3d3e7ad74059f3cddbbd754cf46b1a94a7",
+    "/home3/mjk/BAFM/runs/bafm/evaluation/2026-12-03/execution_control_01/execution_frozen/trace_1_11.json": "65fbbd9b299f041b0b0ccdd21c0a6de80f5b8e82e08604559dce15349defead1",
+    "/home3/mjk/BAFM/runs/bafm/evaluation/2026-12-03/execution_control_01/execution_frozen/trace_2_7.json": "7de6e7a7e208312c416bc2bf0d6a973e434fdfd6305b049e27f6e316ce416fe0",
+    "/home3/mjk/BAFM/runs/bafm/evaluation/2026-12-03/execution_control_01/execution_frozen/trace_2_11.json": "af9aaaa4444b702433230115b9145fc0c1fb61e81ef750c350bf763d9851177f",
+    "/home3/mjk/BAFM/runs/bafm/evaluation/2026-12-03/execution_control_01/bafm_execution_immediate/trace_0_7.json": "614613887fd48d0535c30adb2c7928d4644965e45d659e90ea2e251db4b373f1",
+    "/home3/mjk/BAFM/runs/bafm/evaluation/2026-12-03/execution_control_01/bafm_execution_immediate/trace_0_11.json": "eeefa7f719e88f7d410a8a987a75b68c365f307c54e3a6e84db8d0e2471eaa22",
+    "/home3/mjk/BAFM/runs/bafm/evaluation/2026-12-03/execution_control_01/bafm_execution_immediate/trace_1_7.json": "ab8b1e42b689704ac44c143d3e1e886e2806e20037c87d266eacced7d9088c8f",
+    "/home3/mjk/BAFM/runs/bafm/evaluation/2026-12-03/execution_control_01/bafm_execution_immediate/trace_1_11.json": "9613f47db123f9b7b800da610a79dda7bacb201f37eb5c92528fc895450359e5",
+    "/home3/mjk/BAFM/runs/bafm/evaluation/2026-12-03/execution_control_01/bafm_execution_immediate/trace_2_7.json": "9960012d3fbecc8d6ea4430e046465e7ddc81d1ff3f503af604c7231f834acc5",
+    "/home3/mjk/BAFM/runs/bafm/evaluation/2026-12-03/execution_control_01/bafm_execution_immediate/trace_2_11.json": "8f8431f082a946386b2643fbefddcf25d9599bb25fe58742dfa2b9c9e980b1c4",
+    "/home3/mjk/BAFM/runs/bafm/evaluation/2026-12-03/execution_control_01/bafm_execution/trace_0_7.json": "915820e44554e1f6cd7e245e21d84d0a966b9f8c9edd33e97a7c0f620a91a0ca",
+    "/home3/mjk/BAFM/runs/bafm/evaluation/2026-12-03/execution_control_01/bafm_execution/trace_0_11.json": "9b94cb404881e50892532a987154647282d1d69cba3416978b6698ba7c8e3263",
+    "/home3/mjk/BAFM/runs/bafm/evaluation/2026-12-03/execution_control_01/bafm_execution/trace_1_7.json": "93dfdfca3a8f109517aacef50f58fafe3f82d53061f54d89ea51855ae1543ea0",
+    "/home3/mjk/BAFM/runs/bafm/evaluation/2026-12-03/execution_control_01/bafm_execution/trace_1_11.json": "6ab3492e7393c3822855de6eef8e11b611fa46db1efd17545190d993ba289ea3",
+    "/home3/mjk/BAFM/runs/bafm/evaluation/2026-12-03/execution_control_01/bafm_execution/trace_2_7.json": "44c3e310830610de635ccdd5263e7b6659b510c462eaaf2785e6d87910294c86",
+    "/home3/mjk/BAFM/runs/bafm/evaluation/2026-12-03/execution_control_01/bafm_execution/trace_2_11.json": "677c0e5ce945186e00d1d36578102e09d265341e74b3bfe935ad776a5129c3e8"
+  },
+  "limitations": [
+    "3개 map cluster의 development 결과입니다. bootstrap 반복 횟수가 독립 환경 수를 늘리지 않습니다.",
+    "distance95/time95 평균은 성공 episode에 조건부이며 paired 차이는 두 policy가 모두 성공한 pair에 조건부입니다. 실패 episode는 success/failure 표에서 제외하지 않습니다.",
+    "execution KL bound의 reference는 safety mapping 후 broadened reference입니다. original checkpoint의 safe action marginal에 대한 KL은 별도로 보고하며 같은 bound를 주장하지 않습니다.",
+    "execution probabilities와 KL은 belief state 및 sampled suffix context에 조건부입니다. reference가 suffix bank와 독립일 때 같은 belief에서 bank를 marginalize한 KL도 convexity bound를 따릅니다. 서로 다른 policy trajectory의 KL이나 장기 성능 보장은 아닙니다.",
+    "snapshot certificate는 저장된 valid flag, digest 형식, propensity 및 actual action 일치를 검사했습니다. 전체 belief snapshot이 trace에 없으므로 occupancy map을 재구성한 독립 safety proof는 아닙니다.",
+    "remapped target 수는 action-level fallback 발생 횟수와 다릅니다. 원래 frontier를 추출하지 않는 controller에서 fallback=False는 fallback probability mass가 0이라는 뜻이 아닙니다. mass가 기록되지 않은 trace에는 추정값을 만들지 않습니다.",
+    "compute_seconds는 planning_seconds+adaptation_seconds이며 inference는 planning에 포함되므로 중복 합산하지 않습니다. GIF rendering은 평가 timing에서 제외됩니다.",
+    "동일 candidate count는 동일한 실제 계산 비용을 보장하지 않습니다. recorded compute와 inference latency를 함께 비교해야 합니다.",
+    "Gaussian event와 suffix utility는 reward-model/proxy 가정에 의존합니다. conditional KL 검증은 coverage 또는 return 개선을 증명하지 않습니다."
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "runs/bafm/validation/2026-12-15/selective_01/smoke_comparisons": {
+    "individual": 4,
+    "combined": 1,
+    "steps": 48,
+    "frame_count_sha256_and_last_frame_verified": true
+  },
+  "runs/bafm/visualizations/2026-12-15/selective_01/dev/comparisons": {
+    "individual": 84,
+    "combined": 12,
+    "steps": 7709,
+    "frame_count_sha256_and_last_frame_verified": true
+  },
+  "runs/bafm/visualizations/2026-12-15/selective_01/comparisons": {
+    "individual": 216,
+    "combined": 24,
+    "steps": 19660,
+    "frame_count_sha256_and_last_frame_verified": true
+  },
+  "runs/bafm/visualizations/2026-12-15/selective_confirm_01/comparisons": {
+    "individual": 160,
+    "combined": 32,
+    "steps": 15109,
+    "frame_count_sha256_and_last_frame_verified": true
+  }
+}

@@ -1,0 +1,25 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+build/
+dist/
+runs/
+.venv/
+
+# 실험 데이터와 학습 중 생성한 대용량 파일은 로컬에 보존
+/maps_train/
+*.pt
+*.pth
+*.ckpt
+*.npz
+*.gif
+*.log
+*.zip
+.env
+.env.*
+*.pem
+*.key
+.idea/
+.vscode/
+.DS_Store

@@ -1,0 +1,235 @@
+{
+  "active_independent_rng": {
+    "map_index": 0,
+    "seed": 0,
+    "mode": "bafm",
+    "training_maps": false,
+    "initial_coverage": 0.08816177127042228,
+    "coverage": 0.3522453352379252,
+    "distance95": null,
+    "time95": null,
+    "distance": 215.37506738644328,
+    "modeled_time": 225.97534946784612,
+    "success95": false,
+    "redundant_distance": 24.0,
+    "collision_count": 0,
+    "collision_rate": 0.0,
+    "planning_failures": 0,
+    "fallbacks": 0,
+    "steps": 34,
+    "stop_reason": "max_steps",
+    "inference_mean": 0.003933386137599454,
+    "adaptation_seconds": 0.10804553423076868,
+    "efficiency": 4.394937684693122,
+    "checkpoint": "runs/bafm/validation/integration_20261020/training/best.pt",
+    "untrained": false,
+    "map_file": "1.png"
+  },
+  "rerank": {
+    "map_index": 0,
+    "seed": 0,
+    "mode": "rerank",
+    "training_maps": false,
+    "initial_coverage": 0.08816177127042228,
+    "coverage": 0.3522453352379252,
+    "distance95": null,
+    "time95": null,
+    "distance": 215.37506738644328,
+    "modeled_time": 226.38127257734772,
+    "success95": false,
+    "redundant_distance": 24.0,
+    "collision_count": 0,
+    "collision_rate": 0.0,
+    "planning_failures": 0,
+    "fallbacks": 0,
+    "steps": 34,
+    "stop_reason": "max_steps",
+    "inference_mean": 0.0041087088996873185,
+    "adaptation_seconds": 0.0029164403676986694,
+    "efficiency": 4.394937684693122,
+    "checkpoint": "runs/bafm/validation/integration_20261020/training/best.pt",
+    "untrained": false,
+    "map_file": "1.png"
+  },
+  "dare": {
+    "map_index": 0,
+    "seed": 0,
+    "mode": "dare",
+    "training_maps": false,
+    "initial_coverage": 0.08816177127042228,
+    "coverage": 0.1008838496562807,
+    "distance95": null,
+    "time95": null,
+    "distance": 5.656854249492381,
+    "modeled_time": 17.66652528564641,
+    "success95": false,
+    "redundant_distance": 0.0,
+    "collision_count": 0,
+    "collision_rate": 0.0,
+    "planning_failures": 0,
+    "fallbacks": 0,
+    "steps": 1,
+    "stop_reason": "max_steps",
+    "inference_mean": 11.859432846307755,
+    "adaptation_seconds": 0.0,
+    "efficiency": 8.061017305526642,
+    "checkpoint": "/home3/mjk/DARE/runs/2026.05.08/08.30.44_train_diffusion_transformer_node_exploration_node/checkpoints/epoch=0190-val_loss=0.059.ckpt",
+    "untrained": false,
+    "map_file": "1.png"
+  },
+  "active_updates": [
+    {
+      "step": 16,
+      "reward_ready": true,
+      "ess": 19.667098999023438,
+      "adapt_accepted": true,
+      "log_probability_change": 0.00805974006652832,
+      "adapt_seconds": 0.06144713703542948
+    },
+    {
+      "step": 32,
+      "reward_ready": true,
+      "ess": 57.62471389770508,
+      "adapt_accepted": false,
+      "log_probability_change": 0.00029797106981277466,
+      "adapt_seconds": 0.0465983971953392
+    }
+  ],
+  "training": {
+    "config": {
+      "mode": "static",
+      "horizon": 4,
+      "candidates": 16,
+      "max_frontiers": 48,
+      "hidden": 64,
+      "belief": true,
+      "uncertainty": true,
+      "regularization": 0.2,
+      "seed": 0,
+      "device": "cpu",
+      "radius": 0.2,
+      "speed": 1.0,
+      "weights": [
+        0.01,
+        0.1,
+        0.01,
+        0.1,
+        0.1
+      ],
+      "discount": 0.5,
+      "frontier_area": 2.56,
+      "adapt_frequency": 16,
+      "adapt_samples": 64,
+      "adapt_steps": 3,
+      "adapt_lr": 0.0003,
+      "min_feedback": 16,
+      "replay_size": 512,
+      "quantile": 0.75,
+      "weight_clip": 10.0,
+      "min_ess": 0.25,
+      "max_log_change": 0.5,
+      "rollback_window": 16,
+      "rollback_drop": 1.0,
+      "max_steps": 256,
+      "reward_lcb": 1.0,
+      "torch_threads": 1
+    },
+    "history": [
+      {
+        "epoch": 0,
+        "train_loss": 1.734234889348348,
+        "val_loss": 1.9956467946370442
+      },
+      {
+        "epoch": 1,
+        "train_loss": 1.7313104073206584,
+        "val_loss": 1.9947842359542847
+      }
+    ],
+    "train_maps": [
+      0
+    ],
+    "heldout_map": 1,
+    "teacher": "belief-only greedy gain/distance tour"
+  },
+  "unit_tests": {
+    "passed": 8,
+    "skipped": 1,
+    "skip_reason": "CUDA unavailable",
+    "command": "python -m unittest discover -s tests/bafm -v"
+  },
+  "interpretation": "Integration smoke only. No 95% endpoint reached. Active and frozen reranking have identical travel and coverage in this single short paired rollout; no demonstrated improvement.",
+  "budget_calibration_smoke": {
+    "active": {
+      "mean_seconds": 0.2942445483058691,
+      "decisions": 17,
+      "update_attempts": 1,
+      "episodes": [
+        {
+          "map_index": 2,
+          "seed": 101,
+          "mode": "bafm",
+          "training_maps": true,
+          "initial_coverage": 0.08436096365863618,
+          "coverage": 0.24675377705185791,
+          "distance95": null,
+          "time95": null,
+          "distance": 91.82966931695262,
+          "modeled_time": 96.83182663815239,
+          "success95": false,
+          "redundant_distance": 0.0,
+          "collision_count": 0,
+          "collision_rate": 0.0,
+          "planning_failures": 0,
+          "fallbacks": 0,
+          "steps": 17,
+          "stop_reason": "max_steps",
+          "inference_mean": 0.004210473202607211,
+          "adaptation_seconds": 0.0779978996142745,
+          "efficiency": 6.92935088118116,
+          "checkpoint": "runs/bafm/validation/integration_20261020/training/best.pt",
+          "untrained": false
+        }
+      ]
+    },
+    "rerank_trials": [
+      {
+        "mean_seconds": 0.2723017797860153,
+        "decisions": 17,
+        "update_attempts": 0,
+        "episodes": [
+          {
+            "map_index": 2,
+            "seed": 101,
+            "mode": "rerank",
+            "training_maps": true,
+            "initial_coverage": 0.08436096365863618,
+            "coverage": 0.24675377705185791,
+            "distance95": null,
+            "time95": null,
+            "distance": 91.82966931695262,
+            "modeled_time": 96.45879957331488,
+            "success95": false,
+            "redundant_distance": 0.0,
+            "collision_count": 0,
+            "collision_rate": 0.0,
+            "planning_failures": 0,
+            "fallbacks": 0,
+            "steps": 17,
+            "stop_reason": "max_steps",
+            "inference_mean": 0.0038056741742526785,
+            "adaptation_seconds": 0.0008912328630685806,
+            "efficiency": 6.92935088118116,
+            "checkpoint": "runs/bafm/validation/integration_20261020/training/best.pt",
+            "untrained": false
+          }
+        ],
+        "candidates": 16,
+        "relative_error": 0.07457323728235798
+      }
+    ],
+    "matched": true,
+    "tolerance": 0.1,
+    "note": "Validation-map measured average only; verify test-run runtime and tail latency separately."
+  }
+}

@@ -1,0 +1,4 @@
+{
+  "mode": "defer_bounded",
+  "predictor_dir": "runs/bafm/training/2026-12-14/counterfactual_diversity_5000_200_01/training"
+}

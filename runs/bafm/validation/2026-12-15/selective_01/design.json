@@ -1,0 +1,16 @@
+{
+  "date_kst": "2026-12-15",
+  "design": "selective_01",
+  "development_maps": [19,39,58,74,88,95],
+  "holdout_maps": [13,23,29,36,37,41,49,53,62,70,85,92],
+  "draw": "np.random.default_rng(20261216).choice(sorted(set(eligible_test_indices)-set(selected_test_indices)-set(development_maps)),12,replace=False), sorted",
+  "original_plan": "runs/bafm/validation/2026-12-14/counterfactual_diversity_01/plan.json",
+  "seeds": [7,11],
+  "stop": {"coverage_target":0.95,"max_steps":512},
+  "flow": {"horizon":4,"candidates":16},
+  "references": ["classical","static","rerank","bafm","cf_interval","dare"],
+  "candidate_selection": "개발 지도에서 안전성과 95% 성공을 유지한 새 정책 중 평균 distance95가 가장 짧은 구성을 고정한 뒤 holdout 성능을 열람한다.",
+  "primary": "동일한 지도와 seed에서 전부 성공한 baseline 중 평균 distance95가 가장 짧은 baseline 대비 평균 거리 변화. 최소 개선율 없음.",
+  "uncertainty": "지도별 paired bootstrap 10000회. 두 seed는 동일한 시작 위치에서 반복한다.",
+  "diagnostics": ["time95","collision_count","planning_failures","fallbacks","inference_mean","redundant_distance","zero_gain_distance","overrides"]
+}

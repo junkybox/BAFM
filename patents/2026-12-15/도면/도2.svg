@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1890" height="2304" viewBox="0 0 960 1170">
+ <defs><marker id="arrow" orient="auto" markerWidth="6" markerHeight="6" refX="5.5" refY="3"><path d="M0,0 L6,3 L0,6 Z" fill="black"/></marker></defs>
+ <rect width="960" height="1170" fill="white"/>
+<rect x="119" y="25" width="680" height="78" stroke="black" stroke-width="2.5" stroke-dasharray="none" fill="none"/>
+<text xml:space="preserve" x="459.0" y="72.84" font-family="Noto Sans CJK KR" font-weight="400" font-size="26" text-anchor="middle" fill="black">지도 및 관측점별 경계 좌표 갱신</text>
+<text xml:space="preserve" x="822" y="71.82" font-family="Noto Sans CJK KR" font-weight="400" font-size="23" text-anchor="start" fill="black">S110</text>
+<path d="M459 103 v45" fill="none" stroke-width="2.8" stroke="black" stroke-dasharray="none" marker-end="url(#arrow)"/>
+<rect x="119" y="148" width="680" height="78" stroke="black" stroke-width="2.5" stroke-dasharray="none" fill="none"/>
+<text xml:space="preserve" x="459.0" y="195.84" font-family="Noto Sans CJK KR" font-weight="400" font-size="26" text-anchor="middle" fill="black">허용 집합 산출 및 소진 시 복원</text>
+<text xml:space="preserve" x="822" y="194.82" font-family="Noto Sans CJK KR" font-weight="400" font-size="23" text-anchor="start" fill="black">S120</text>
+<path d="M459 226 v45" fill="none" stroke-width="2.8" stroke="black" stroke-dasharray="none" marker-end="url(#arrow)"/>
+<rect x="119" y="271" width="680" height="78" stroke="black" stroke-width="2.5" stroke-dasharray="none" fill="none"/>
+<text xml:space="preserve" x="459.0" y="318.84" font-family="Noto Sans CJK KR" font-weight="400" font-size="26" text-anchor="middle" fill="black">국소 경계 집합과 외부 집합 구성</text>
+<text xml:space="preserve" x="822" y="317.82" font-family="Noto Sans CJK KR" font-weight="400" font-size="23" text-anchor="start" fill="black">S130</text>
+<path d="M459 349 v45" fill="none" stroke-width="2.8" stroke="black" stroke-dasharray="none" marker-end="url(#arrow)"/>
+<rect x="119" y="394" width="680" height="78" stroke="black" stroke-width="2.5" stroke-dasharray="none" fill="none"/>
+<text xml:space="preserve" x="459.0" y="441.84" font-family="Noto Sans CJK KR" font-weight="400" font-size="26" text-anchor="middle" fill="black">기준 관측점과 조건부 대안 생성</text>
+<text xml:space="preserve" x="822" y="440.82" font-family="Noto Sans CJK KR" font-weight="400" font-size="23" text-anchor="start" fill="black">S140</text>
+<path d="M459 472 v45" fill="none" stroke-width="2.8" stroke="black" stroke-dasharray="none" marker-end="url(#arrow)"/>
+<path d="M459 517 L831 641 L459 765 L87 641 Z" fill="none" stroke-width="2.8" stroke="black" stroke-dasharray="none" marker-end="none"/>
+<text xml:space="preserve" x="460" y="610.04" font-family="Noto Sans CJK KR" font-weight="400" font-size="24" text-anchor="middle" fill="black">비교 가능하고 추가 거리가 양수이며</text>
+<text xml:space="preserve" x="460" y="643.16" font-family="Noto Sans CJK KR" font-weight="400" font-size="24" text-anchor="middle" fill="black">평가값 &lt; 환산 면적 및</text>
+<text xml:space="preserve" x="460" y="676.28" font-family="Noto Sans CJK KR" font-weight="400" font-size="24" text-anchor="middle" fill="black">관측 상한 ≤ 설정 면적인가?</text>
+<text xml:space="preserve" x="766" y="555.82" font-family="Noto Sans CJK KR" font-weight="400" font-size="23" text-anchor="middle" fill="black">S150</text>
+<path d="M87 641 H39 V823 H78" fill="none" stroke-width="2.8" stroke="black" stroke-dasharray="none" marker-end="url(#arrow)"/>
+<text xml:space="preserve" x="67" y="749.82" font-family="Noto Sans CJK KR" font-weight="400" font-size="23" text-anchor="middle" fill="black">예</text>
+<path d="M831 641 H913 V823 H875" fill="none" stroke-width="2.8" stroke="black" stroke-dasharray="none" marker-end="url(#arrow)"/>
+<text xml:space="preserve" x="865" y="746.48" font-family="Noto Sans CJK KR" font-weight="400" font-size="22" text-anchor="middle" fill="black">아니요</text>
+<rect x="78" y="777" width="319" height="94" stroke="black" stroke-width="2.5" stroke-dasharray="none" fill="none"/>
+<text xml:space="preserve" x="237.5" y="815.6" font-family="Noto Sans CJK KR" font-weight="400" font-size="24" text-anchor="middle" fill="black">국소 경계 보류</text>
+<text xml:space="preserve" x="237.5" y="848.7199999999999" font-family="Noto Sans CJK KR" font-weight="400" font-size="24" text-anchor="middle" fill="black">대안 관측점 선택</text>
+<text xml:space="preserve" x="238" y="753.82" font-family="Noto Sans CJK KR" font-weight="400" font-size="23" text-anchor="middle" fill="black">S160</text>
+<rect x="551" y="777" width="324" height="94" stroke="black" stroke-width="2.5" stroke-dasharray="none" fill="none"/>
+<text xml:space="preserve" x="713.0" y="832.16" font-family="Noto Sans CJK KR" font-weight="400" font-size="24" text-anchor="middle" fill="black">기준 관측점 유지</text>
+<path d="M237 871 V910 H459 V946" fill="none" stroke-width="2.8" stroke="black" stroke-dasharray="none" marker-end="url(#arrow)"/>
+<path d="M713 871 V910 H459" fill="none" stroke-width="2.8" stroke="black" stroke-dasharray="none" marker-end="none"/>
+<rect x="119" y="946" width="680" height="78" stroke="black" stroke-width="2.5" stroke-dasharray="none" fill="none"/>
+<text xml:space="preserve" x="459.0" y="993.84" font-family="Noto Sans CJK KR" font-weight="400" font-size="26" text-anchor="middle" fill="black">경로 재검사 및 유효한 첫 구간 실행</text>
+<text xml:space="preserve" x="822" y="992.82" font-family="Noto Sans CJK KR" font-weight="400" font-size="23" text-anchor="start" fill="black">S170</text>
+<path d="M459 1024 V1065" fill="none" stroke-width="2.8" stroke="black" stroke-dasharray="none" marker-end="url(#arrow)"/>
+<rect x="119" y="1065" width="680" height="78" stroke="black" stroke-width="2.5" stroke-dasharray="none" fill="none"/>
+<text xml:space="preserve" x="459.0" y="1112.5" font-family="Noto Sans CJK KR" font-weight="400" font-size="25" text-anchor="middle" fill="black">실행 관측으로 면적·거리 및 대기 상태 갱신</text>
+<text xml:space="preserve" x="822" y="1111.82" font-family="Noto Sans CJK KR" font-weight="400" font-size="23" text-anchor="start" fill="black">S180</text>
+<path d="M119 1104 H12 V64 H119" fill="none" stroke-width="2.8" stroke="black" stroke-dasharray="none" marker-end="url(#arrow)"/>
+</svg>

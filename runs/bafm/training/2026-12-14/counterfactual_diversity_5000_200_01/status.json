@@ -1,0 +1,18 @@
+{
+  "stage": "complete",
+  "pid": 3059466,
+  "expected_episodes": {
+    "train": 5000,
+    "validation": 500,
+    "test": 20
+  },
+  "completed_episodes": {
+    "train": 5000,
+    "validation": 500,
+    "test": 20
+  },
+  "records": 44160,
+  "workers": 8,
+  "collection_source": "existing October production traces; only test episodes are new",
+  "elapsed_seconds": 64733.64507004991
+}

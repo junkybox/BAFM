@@ -1,0 +1,4302 @@
+[
+  {
+    "test_path": "maps_test/1.png",
+    "test_index": 0,
+    "nearest": [
+      {
+        "train_path": "maps_train/3512.png",
+        "train_index": 2793,
+        "normalized_free_iou": 0.551362279772793,
+        "transform": 6
+      },
+      {
+        "train_path": "maps_train/3513.png",
+        "train_index": 2794,
+        "normalized_free_iou": 0.551362279772793,
+        "transform": 4
+      },
+      {
+        "train_path": "maps_train/3514.png",
+        "train_index": 2795,
+        "normalized_free_iou": 0.551362279772793,
+        "transform": 2
+      },
+      {
+        "train_path": "maps_train/3515.png",
+        "train_index": 2796,
+        "normalized_free_iou": 0.551362279772793,
+        "transform": 0
+      },
+      {
+        "train_path": "maps_train/3147.png",
+        "train_index": 2387,
+        "normalized_free_iou": 0.5144899536321483,
+        "transform": 4
+      }
+    ],
+    "nearest_used": {
+      "train_path": "maps_train/1000.png",
+      "train_index": 3,
+      "normalized_free_iou": 0.3898576512455516,
+      "transform": 3
+    },
+    "flagged": false
+  },
+  {
+    "test_path": "maps_test/10.png",
+    "test_index": 1,
+    "nearest": [
+      {
+        "train_path": "maps_train/2810.png",
+        "train_index": 2013,
+        "normalized_free_iou": 0.5793523294157437,
+        "transform": 6
+      },
+      {
+        "train_path": "maps_train/2811.png",
+        "train_index": 2014,
+        "normalized_free_iou": 0.5793523294157437,
+        "transform": 4
+      },
+      {
+        "train_path": "maps_train/2812.png",
+        "train_index": 2015,
+        "normalized_free_iou": 0.5793523294157437,
+        "transform": 2
+      },
+      {
+        "train_path": "maps_train/2813.png",
+        "train_index": 2016,
+        "normalized_free_iou": 0.5793523294157437,
+        "transform": 0
+      },
+      {
+        "train_path": "maps_train/3450.png",
+        "train_index": 2724,
+        "normalized_free_iou": 0.5590721093328538,
+        "transform": 6
+      }
+    ],
+    "nearest_used": {
+      "train_path": "maps_train/10.png",
+      "train_index": 1,
+      "normalized_free_iou": 0.5335404248173957,
+      "transform": 6
+    },
+    "flagged": false
+  },
+  {
+    "test_path": "maps_test/100.png",
+    "test_index": 2,
+    "nearest": [
+      {
+        "train_path": "maps_train/3270.png",
+        "train_index": 2524,
+        "normalized_free_iou": 0.5288733566317191,
+        "transform": 6
+      },
+      {
+        "train_path": "maps_train/3271.png",
+        "train_index": 2525,
+        "normalized_free_iou": 0.5288733566317191,
+        "transform": 4
+      },
+      {
+        "train_path": "maps_train/3272.png",
+        "train_index": 2526,
+        "normalized_free_iou": 0.5288733566317191,
+        "transform": 2
+      },
+      {
+        "train_path": "maps_train/3273.png",
+        "train_index": 2527,
+        "normalized_free_iou": 0.5288733566317191,
+        "transform": 0
+      },
+      {
+        "train_path": "maps_train/1642.png",
+        "train_index": 715,
+        "normalized_free_iou": 0.5145826056584003,
+        "transform": 1
+      }
+    ],
+    "nearest_used": {
+      "train_path": "maps_train/10.png",
+      "train_index": 1,
+      "normalized_free_iou": 0.4355914067001399,
+      "transform": 0
+    },
+    "flagged": false
+  },
+  {
+    "test_path": "maps_test/11.png",
+    "test_index": 3,
+    "nearest": [
+      {
+        "train_path": "maps_train/2354.png",
+        "train_index": 1506,
+        "normalized_free_iou": 0.6144374051931828,
+        "transform": 6
+      },
+      {
+        "train_path": "maps_train/2355.png",
+        "train_index": 1507,
+        "normalized_free_iou": 0.6144374051931828,
+        "transform": 4
+      },
+      {
+        "train_path": "maps_train/2356.png",
+        "train_index": 1508,
+        "normalized_free_iou": 0.6144374051931828,
+        "transform": 2
+      },
+      {
+        "train_path": "maps_train/2357.png",
+        "train_index": 1509,
+        "normalized_free_iou": 0.6144374051931828,
+        "transform": 0
+      },
+      {
+        "train_path": "maps_train/3090.png",
+        "train_index": 2324,
+        "normalized_free_iou": 0.5594978641792346,
+        "transform": 6
+      }
+    ],
+    "nearest_used": {
+      "train_path": "maps_train/100.png",
+      "train_index": 2,
+      "normalized_free_iou": 0.46067121132669114,
+      "transform": 5
+    },
+    "flagged": false
+  },
+  {
+    "test_path": "maps_test/12.png",
+    "test_index": 4,
+    "nearest": [
+      {
+        "train_path": "maps_train/3046.png",
+        "train_index": 2275,
+        "normalized_free_iou": 0.5819505899705014,
+        "transform": 6
+      },
+      {
+        "train_path": "maps_train/3047.png",
+        "train_index": 2276,
+        "normalized_free_iou": 0.5819505899705014,
+        "transform": 4
+      },
+      {
+        "train_path": "maps_train/3048.png",
+        "train_index": 2277,
+        "normalized_free_iou": 0.5819505899705014,
+        "transform": 2
+      },
+      {
+        "train_path": "maps_train/3049.png",
+        "train_index": 2278,
+        "normalized_free_iou": 0.5819505899705014,
+        "transform": 0
+      },
+      {
+        "train_path": "maps_train/2810.png",
+        "train_index": 2013,
+        "normalized_free_iou": 0.5611670363419212,
+        "transform": 6
+      }
+    ],
+    "nearest_used": {
+      "train_path": "maps_train/1002.png",
+      "train_index": 5,
+      "normalized_free_iou": 0.4509688289806234,
+      "transform": 1
+    },
+    "flagged": false
+  },
+  {
+    "test_path": "maps_test/13.png",
+    "test_index": 5,
+    "nearest": [
+      {
+        "train_path": "maps_train/1462.png",
+        "train_index": 515,
+        "normalized_free_iou": 0.5697477568985949,
+        "transform": 6
+      },
+      {
+        "train_path": "maps_train/1463.png",
+        "train_index": 516,
+        "normalized_free_iou": 0.5697477568985949,
+        "transform": 4
+      },
+      {
+        "train_path": "maps_train/1464.png",
+        "train_index": 517,
+        "normalized_free_iou": 0.5697477568985949,
+        "transform": 2
+      },
+      {
+        "train_path": "maps_train/1465.png",
+        "train_index": 518,
+        "normalized_free_iou": 0.5697477568985949,
+        "transform": 0
+      },
+      {
+        "train_path": "maps_train/3230.png",
+        "train_index": 2480,
+        "normalized_free_iou": 0.5379009900990099,
+        "transform": 7
+      }
+    ],
+    "nearest_used": {
+      "train_path": "maps_train/1002.png",
+      "train_index": 5,
+      "normalized_free_iou": 0.47028293989619957,
+      "transform": 7
+    },
+    "flagged": false
+  },
+  {
+    "test_path": "maps_test/14.png",
+    "test_index": 6,
+    "nearest": [
+      {
+        "train_path": "maps_train/3279.png",
+        "train_index": 2533,
+        "normalized_free_iou": 0.5502274795268426,
+        "transform": 6
+      },
+      {
+        "train_path": "maps_train/3280.png",
+        "train_index": 2535,
+        "normalized_free_iou": 0.5502274795268426,
+        "transform": 4
+      },
+      {
+        "train_path": "maps_train/3281.png",
+        "train_index": 2536,
+        "normalized_free_iou": 0.5502274795268426,
+        "transform": 2
+      },
+      {
+        "train_path": "maps_train/3282.png",
+        "train_index": 2537,
+        "normalized_free_iou": 0.5502274795268426,
+        "transform": 0
+      },
+      {
+        "train_path": "maps_train/642.png",
+        "train_index": 3604,
+        "normalized_free_iou": 0.5269645608628659,
+        "transform": 1
+      }
+    ],
+    "nearest_used": {
+      "train_path": "maps_train/10.png",
+      "train_index": 1,
+      "normalized_free_iou": 0.5078574495491627,
+      "transform": 1
+    },
+    "flagged": false
+  },
+  {
+    "test_path": "maps_test/15.png",
+    "test_index": 7,
+    "nearest": [
+      {
+        "train_path": "maps_train/3697.png",
+        "train_index": 2997,
+        "normalized_free_iou": 0.5294578365677487,
+        "transform": 6
+      },
+      {
+        "train_path": "maps_train/3698.png",
+        "train_index": 2998,
+        "normalized_free_iou": 0.5294578365677487,
+        "transform": 4
+      },
+      {
+        "train_path": "maps_train/3699.png",
+        "train_index": 2999,
+        "normalized_free_iou": 0.5294578365677487,
+        "transform": 2
+      },
+      {
+        "train_path": "maps_train/3700.png",
+        "train_index": 3002,
+        "normalized_free_iou": 0.5294578365677487,
+        "transform": 0
+      },
+      {
+        "train_path": "maps_train/2266.png",
+        "train_index": 1408,
+        "normalized_free_iou": 0.525831685721654,
+        "transform": 1
+      }
+    ],
+    "nearest_used": {
+      "train_path": "maps_train/1.png",
+      "train_index": 0,
+      "normalized_free_iou": 0.4780975073313783,
+      "transform": 0
+    },
+    "flagged": false
+  },
+  {
+    "test_path": "maps_test/16.png",
+    "test_index": 8,
+    "nearest": [
+      {
+        "train_path": "maps_train/1914.png",
+        "train_index": 1017,
+        "normalized_free_iou": 0.569376763272634,
+        "transform": 6
+      },
+      {
+        "train_path": "maps_train/1915.png",
+        "train_index": 1018,
+        "normalized_free_iou": 0.569376763272634,
+        "transform": 4
+      },
+      {
+        "train_path": "maps_train/1916.png",
+        "train_index": 1019,
+        "normalized_free_iou": 0.569376763272634,
+        "transform": 2
+      },
+      {
+        "train_path": "maps_train/1917.png",
+        "train_index": 1020,
+        "normalized_free_iou": 0.569376763272634,
+        "transform": 0
+      },
+      {
+        "train_path": "maps_train/1794.png",
+        "train_index": 883,
+        "normalized_free_iou": 0.5411023893728975,
+        "transform": 0
+      }
+    ],
+    "nearest_used": {
+      "train_path": "maps_train/1002.png",
+      "train_index": 5,
+      "normalized_free_iou": 0.43828652387698974,
+      "transform": 0
+    },
+    "flagged": false
+  },
+  {
+    "test_path": "maps_test/17.png",
+    "test_index": 9,
+    "nearest": [
+      {
+        "train_path": "maps_train/42.png",
+        "train_index": 3357,
+        "normalized_free_iou": 0.5993073593073593,
+        "transform": 6
+      },
+      {
+        "train_path": "maps_train/43.png",
+        "train_index": 3368,
+        "normalized_free_iou": 0.5993073593073593,
+        "transform": 4
+      },
+      {
+        "train_path": "maps_train/44.png",
+        "train_index": 3379,
+        "normalized_free_iou": 0.5993073593073593,
+        "transform": 2
+      },
+      {
+        "train_path": "maps_train/45.png",
+        "train_index": 3390,
+        "normalized_free_iou": 0.5993073593073593,
+        "transform": 0
+      },
+      {
+        "train_path": "maps_train/1334.png",
+        "train_index": 373,
+        "normalized_free_iou": 0.5598778892280855,
+        "transform": 6
+      }
+    ],
+    "nearest_used": {
+      "train_path": "maps_train/100.png",
+      "train_index": 2,
+      "normalized_free_iou": 0.448727833461835,
+      "transform": 1
+    },
+    "flagged": false
+  },
+  {
+    "test_path": "maps_test/18.png",
+    "test_index": 10,
+    "nearest": [
+      {
+        "train_path": "maps_train/3380.png",
+        "train_index": 2646,
+        "normalized_free_iou": 0.5690866510538641,
+        "transform": 1
+      },
+      {
+        "train_path": "maps_train/3381.png",
+        "train_index": 2647,
+        "normalized_free_iou": 0.5690866510538641,
+        "transform": 3
+      },
+      {
+        "train_path": "maps_train/3382.png",
+        "train_index": 2648,
+        "normalized_free_iou": 0.5690866510538641,
+        "transform": 5
+      },
+      {
+        "train_path": "maps_train/3383.png",
+        "train_index": 2649,
+        "normalized_free_iou": 0.5690866510538641,
+        "transform": 7
+      },
+      {
+        "train_path": "maps_train/654.png",
+        "train_index": 3617,
+        "normalized_free_iou": 0.5354253493503309,
+        "transform": 2
+      }
+    ],
+    "nearest_used": {
+      "train_path": "maps_train/1002.png",
+      "train_index": 5,
+      "normalized_free_iou": 0.45313403253778184,
+      "transform": 5
+    },
+    "flagged": false
+  },
+  {
+    "test_path": "maps_test/19.png",
+    "test_index": 11,
+    "nearest": [
+      {
+        "train_path": "maps_train/3670.png",
+        "train_index": 2968,
+        "normalized_free_iou": 0.5257245755445035,
+        "transform": 1
+      },
+      {
+        "train_path": "maps_train/3672.png",
+        "train_index": 2970,
+        "normalized_free_iou": 0.5257245755445035,
+        "transform": 3
+      },
+      {
+        "train_path": "maps_train/3673.png",
+        "train_index": 2971,
+        "normalized_free_iou": 0.5257245755445035,
+        "transform": 5
+      },
+      {
+        "train_path": "maps_train/3674.png",
+        "train_index": 2972,
+        "normalized_free_iou": 0.5257245755445035,
+        "transform": 7
+      },
+      {
+        "train_path": "maps_train/3829.png",
+        "train_index": 3144,
+        "normalized_free_iou": 0.5102145045965271,
+        "transform": 5
+      }
+    ],
+    "nearest_used": {
+      "train_path": "maps_train/10.png",
+      "train_index": 1,
+      "normalized_free_iou": 0.43656319108854125,
+      "transform": 3
+    },
+    "flagged": false
+  },
+  {
+    "test_path": "maps_test/2.png",
+    "test_index": 12,
+    "nearest": [
+      {
+        "train_path": "maps_train/1874.png",
+        "train_index": 972,
+        "normalized_free_iou": 0.5820539968237163,
+        "transform": 2
+      },
+      {
+        "train_path": "maps_train/1875.png",
+        "train_index": 973,
+        "normalized_free_iou": 0.5820539968237163,
+        "transform": 0
+      },
+      {
+        "train_path": "maps_train/1876.png",
+        "train_index": 974,
+        "normalized_free_iou": 0.5820539968237163,
+        "transform": 6
+      },
+      {
+        "train_path": "maps_train/1877.png",
+        "train_index": 975,
+        "normalized_free_iou": 0.5820539968237163,
+        "transform": 4
+      },
+      {
+        "train_path": "maps_train/3222.png",
+        "train_index": 2471,
+        "normalized_free_iou": 0.5254061803122013,
+        "transform": 6
+      }
+    ],
+    "nearest_used": {
+      "train_path": "maps_train/1002.png",
+      "train_index": 5,
+      "normalized_free_iou": 0.4558295027162557,
+      "transform": 4
+    },
+    "flagged": false
+  },
+  {
+    "test_path": "maps_test/20.png",
+    "test_index": 13,
+    "nearest": [
+      {
+        "train_path": "maps_train/3085.png",
+        "train_index": 2318,
+        "normalized_free_iou": 0.5555735187131194,
+        "transform": 1
+      },
+      {
+        "train_path": "maps_train/3086.png",
+        "train_index": 2319,
+        "normalized_free_iou": 0.5555735187131194,
+        "transform": 3
+      },
+      {
+        "train_path": "maps_train/3087.png",
+        "train_index": 2320,
+        "normalized_free_iou": 0.5555735187131194,
+        "transform": 5
+      },
+      {
+        "train_path": "maps_train/3089.png",
+        "train_index": 2322,
+        "normalized_free_iou": 0.5555735187131194,
+        "transform": 7
+      },
+      {
+        "train_path": "maps_train/1514.png",
+        "train_index": 573,
+        "normalized_free_iou": 0.5553085997606428,
+        "transform": 1
+      }
+    ],
+    "nearest_used": {
+      "train_path": "maps_train/10.png",
+      "train_index": 1,
+      "normalized_free_iou": 0.45081313775510207,
+      "transform": 2
+    },
+    "flagged": false
+  },
+  {
+    "test_path": "maps_test/21.png",
+    "test_index": 14,
+    "nearest": [
+      {
+        "train_path": "maps_train/642.png",
+        "train_index": 3604,
+        "normalized_free_iou": 0.5392634941987556,
+        "transform": 6
+      },
+      {
+        "train_path": "maps_train/643.png",
+        "train_index": 3605,
+        "normalized_free_iou": 0.5392634941987556,
+        "transform": 4
+      },
+      {
+        "train_path": "maps_train/644.png",
+        "train_index": 3606,
+        "normalized_free_iou": 0.5392634941987556,
+        "transform": 2
+      },
+      {
+        "train_path": "maps_train/645.png",
+        "train_index": 3607,
+        "normalized_free_iou": 0.5392634941987556,
+        "transform": 0
+      },
+      {
+        "train_path": "maps_train/1358.png",
+        "train_index": 399,
+        "normalized_free_iou": 0.5188741178401445,
+        "transform": 1
+      }
+    ],
+    "nearest_used": {
+      "train_path": "maps_train/10.png",
+      "train_index": 1,
+      "normalized_free_iou": 0.4462538103641906,
+      "transform": 2
+    },
+    "flagged": false
+  },
+  {
+    "test_path": "maps_test/22.png",
+    "test_index": 15,
+    "nearest": [
+      {
+        "train_path": "maps_train/1738.png",
+        "train_index": 821,
+        "normalized_free_iou": 0.5384293719160325,
+        "transform": 1
+      },
+      {
+        "train_path": "maps_train/1739.png",
+        "train_index": 822,
+        "normalized_free_iou": 0.5384293719160325,
+        "transform": 3
+      },
+      {
+        "train_path": "maps_train/1740.png",
+        "train_index": 824,
+        "normalized_free_iou": 0.5384293719160325,
+        "transform": 5
+      },
+      {
+        "train_path": "maps_train/1741.png",
+        "train_index": 825,
+        "normalized_free_iou": 0.5384293719160325,
+        "transform": 7
+      },
+      {
+        "train_path": "maps_train/1678.png",
+        "train_index": 754,
+        "normalized_free_iou": 0.5264630833813483,
+        "transform": 3
+      }
+    ],
+    "nearest_used": {
+      "train_path": "maps_train/10.png",
+      "train_index": 1,
+      "normalized_free_iou": 0.4562474889513861,
+      "transform": 1
+    },
+    "flagged": false
+  },
+  {
+    "test_path": "maps_test/23.png",
+    "test_index": 16,
+    "nearest": [
+      {
+        "train_path": "maps_train/1406.png",
+        "train_index": 453,
+        "normalized_free_iou": 0.5529650278763305,
+        "transform": 7
+      },
+      {
+        "train_path": "maps_train/1407.png",
+        "train_index": 454,
+        "normalized_free_iou": 0.5529650278763305,
+        "transform": 1
+      },
+      {
+        "train_path": "maps_train/1408.png",
+        "train_index": 455,
+        "normalized_free_iou": 0.5529650278763305,
+        "transform": 3
+      },
+      {
+        "train_path": "maps_train/1409.png",
+        "train_index": 456,
+        "normalized_free_iou": 0.5529650278763305,
+        "transform": 5
+      },
+      {
+        "train_path": "maps_train/3411.png",
+        "train_index": 2681,
+        "normalized_free_iou": 0.5507989404426216,
+        "transform": 6
+      }
+    ],
+    "nearest_used": {
+      "train_path": "maps_train/1000.png",
+      "train_index": 3,
+      "normalized_free_iou": 0.47159041771166654,
+      "transform": 5
+    },
+    "flagged": false
+  },
+  {
+    "test_path": "maps_test/24.png",
+    "test_index": 17,
+    "nearest": [
+      {
+        "train_path": "maps_train/1142.png",
+        "train_index": 160,
+        "normalized_free_iou": 0.5383540101345449,
+        "transform": 6
+      },
+      {
+        "train_path": "maps_train/1143.png",
+        "train_index": 161,
+        "normalized_free_iou": 0.5383540101345449,
+        "transform": 4
+      },
+      {
+        "train_path": "maps_train/1144.png",
+        "train_index": 162,
+        "normalized_free_iou": 0.5383540101345449,
+        "transform": 2
+      },
+      {
+        "train_path": "maps_train/1145.png",
+        "train_index": 163,
+        "normalized_free_iou": 0.5383540101345449,
+        "transform": 0
+      },
+      {
+        "train_path": "maps_train/1186.png",
+        "train_index": 208,
+        "normalized_free_iou": 0.5324287421061614,
+        "transform": 5
+      }
+    ],
+    "nearest_used": {
+      "train_path": "maps_train/1000.png",
+      "train_index": 3,
+      "normalized_free_iou": 0.4543726235741445,
+      "transform": 3
+    },
+    "flagged": false
+  },
+  {
+    "test_path": "maps_test/25.png",
+    "test_index": 18,
+    "nearest": [
+      {
+        "train_path": "maps_train/2058.png",
+        "train_index": 1177,
+        "normalized_free_iou": 0.5731181887302526,
+        "transform": 1
+      },
+      {
+        "train_path": "maps_train/2059.png",
+        "train_index": 1178,
+        "normalized_free_iou": 0.5731181887302526,
+        "transform": 3
+      },
+      {
+        "train_path": "maps_train/2060.png",
+        "train_index": 1180,
+        "normalized_free_iou": 0.5731181887302526,
+        "transform": 5
+      },
+      {
+        "train_path": "maps_train/2061.png",
+        "train_index": 1181,
+        "normalized_free_iou": 0.5731181887302526,
+        "transform": 7
+      },
+      {
+        "train_path": "maps_train/3270.png",
+        "train_index": 2524,
+        "normalized_free_iou": 0.565685801575816,
+        "transform": 1
+      }
+    ],
+    "nearest_used": {
+      "train_path": "maps_train/1000.png",
+      "train_index": 3,
+      "normalized_free_iou": 0.44794050343249425,
+      "transform": 7
+    },
+    "flagged": false
+  },
+  {
+    "test_path": "maps_test/26.png",
+    "test_index": 19,
+    "nearest": [
+      {
+        "train_path": "maps_train/2382.png",
+        "train_index": 1537,
+        "normalized_free_iou": 0.5370401907356949,
+        "transform": 3
+      },
+      {
+        "train_path": "maps_train/2383.png",
+        "train_index": 1538,
+        "normalized_free_iou": 0.5370401907356949,
+        "transform": 5
+      },
+      {
+        "train_path": "maps_train/2384.png",
+        "train_index": 1539,
+        "normalized_free_iou": 0.5370401907356949,
+        "transform": 7
+      },
+      {
+        "train_path": "maps_train/2385.png",
+        "train_index": 1540,
+        "normalized_free_iou": 0.5370401907356949,
+        "transform": 1
+      },
+      {
+        "train_path": "maps_train/1706.png",
+        "train_index": 786,
+        "normalized_free_iou": 0.5354567307692307,
+        "transform": 6
+      }
+    ],
+    "nearest_used": {
+      "train_path": "maps_train/1002.png",
+      "train_index": 5,
+      "normalized_free_iou": 0.4468944622117489,
+      "transform": 2
+    },
+    "flagged": false
+  },
+  {
+    "test_path": "maps_test/27.png",
+    "test_index": 20,
+    "nearest": [
+      {
+        "train_path": "maps_train/3829.png",
+        "train_index": 3144,
+        "normalized_free_iou": 0.5841318824102647,
+        "transform": 1
+      },
+      {
+        "train_path": "maps_train/3830.png",
+        "train_index": 3146,
+        "normalized_free_iou": 0.5841318824102647,
+        "transform": 3
+      },
+      {
+        "train_path": "maps_train/3831.png",
+        "train_index": 3147,
+        "normalized_free_iou": 0.5841318824102647,
+        "transform": 5
+      },
+      {
+        "train_path": "maps_train/3832.png",
+        "train_index": 3148,
+        "normalized_free_iou": 0.5841318824102647,
+        "transform": 7
+      },
+      {
+        "train_path": "maps_train/3301.png",
+        "train_index": 2559,
+        "normalized_free_iou": 0.5753939097069148,
+        "transform": 5
+      }
+    ],
+    "nearest_used": {
+      "train_path": "maps_train/10.png",
+      "train_index": 1,
+      "normalized_free_iou": 0.5027245835279465,
+      "transform": 5
+    },
+    "flagged": false
+  },
+  {
+    "test_path": "maps_test/28.png",
+    "test_index": 21,
+    "nearest": [
+      {
+        "train_path": "maps_train/1050.png",
+        "train_index": 58,
+        "normalized_free_iou": 0.5467748478701826,
+        "transform": 1
+      },
+      {
+        "train_path": "maps_train/1051.png",
+        "train_index": 59,
+        "normalized_free_iou": 0.5467748478701826,
+        "transform": 3
+      },
+      {
+        "train_path": "maps_train/1052.png",
+        "train_index": 60,
+        "normalized_free_iou": 0.5467748478701826,
+        "transform": 5
+      },
+      {
+        "train_path": "maps_train/1053.png",
+        "train_index": 61,
+        "normalized_free_iou": 0.5467748478701826,
+        "transform": 7
+      },
+      {
+        "train_path": "maps_train/1738.png",
+        "train_index": 821,
+        "normalized_free_iou": 0.5393841166936791,
+        "transform": 6
+      }
+    ],
+    "nearest_used": {
+      "train_path": "maps_train/1000.png",
+      "train_index": 3,
+      "normalized_free_iou": 0.44553016231930875,
+      "transform": 7
+    },
+    "flagged": false
+  },
+  {
+    "test_path": "maps_test/29.png",
+    "test_index": 22,
+    "nearest": [
+      {
+        "train_path": "maps_train/3701.png",
+        "train_index": 3003,
+        "normalized_free_iou": 0.5703243152411359,
+        "transform": 6
+      },
+      {
+        "train_path": "maps_train/3702.png",
+        "train_index": 3004,
+        "normalized_free_iou": 0.5703243152411359,
+        "transform": 4
+      },
+      {
+        "train_path": "maps_train/3703.png",
+        "train_index": 3005,
+        "normalized_free_iou": 0.5703243152411359,
+        "transform": 2
+      },
+      {
+        "train_path": "maps_train/3705.png",
+        "train_index": 3007,
+        "normalized_free_iou": 0.5703243152411359,
+        "transform": 0
+      },
+      {
+        "train_path": "maps_train/3138.png",
+        "train_index": 2377,
+        "normalized_free_iou": 0.5697303816004824,
+        "transform": 7
+      }
+    ],
+    "nearest_used": {
+      "train_path": "maps_train/100.png",
+      "train_index": 2,
+      "normalized_free_iou": 0.4589983954057934,
+      "transform": 1
+    },
+    "flagged": false
+  },
+  {
+    "test_path": "maps_test/3.png",
+    "test_index": 23,
+    "nearest": [
+      {
+        "train_path": "maps_train/446.png",
+        "train_index": 3386,
+        "normalized_free_iou": 0.5487470114230054,
+        "transform": 1
+      },
+      {
+        "train_path": "maps_train/447.png",
+        "train_index": 3387,
+        "normalized_free_iou": 0.5487470114230054,
+        "transform": 3
+      },
+      {
+        "train_path": "maps_train/448.png",
+        "train_index": 3388,
+        "normalized_free_iou": 0.5487470114230054,
+        "transform": 5
+      },
+      {
+        "train_path": "maps_train/449.png",
+        "train_index": 3389,
+        "normalized_free_iou": 0.5487470114230054,
+        "transform": 7
+      },
+      {
+        "train_path": "maps_train/3767.png",
+        "train_index": 3075,
+        "normalized_free_iou": 0.5019581701524873,
+        "transform": 6
+      }
+    ],
+    "nearest_used": {
+      "train_path": "maps_train/10.png",
+      "train_index": 1,
+      "normalized_free_iou": 0.4700344624695301,
+      "transform": 6
+    },
+    "flagged": false
+  },
+  {
+    "test_path": "maps_test/30.png",
+    "test_index": 24,
+    "nearest": [
+      {
+        "train_path": "maps_train/1290.png",
+        "train_index": 324,
+        "normalized_free_iou": 0.5628165332462016,
+        "transform": 6
+      },
+      {
+        "train_path": "maps_train/1291.png",
+        "train_index": 325,
+        "normalized_free_iou": 0.5628165332462016,
+        "transform": 4
+      },
+      {
+        "train_path": "maps_train/1292.png",
+        "train_index": 326,
+        "normalized_free_iou": 0.5628165332462016,
+        "transform": 2
+      },
+      {
+        "train_path": "maps_train/1293.png",
+        "train_index": 327,
+        "normalized_free_iou": 0.5628165332462016,
+        "transform": 0
+      },
+      {
+        "train_path": "maps_train/1982.png",
+        "train_index": 1092,
+        "normalized_free_iou": 0.5331215970961888,
+        "transform": 6
+      }
+    ],
+    "nearest_used": {
+      "train_path": "maps_train/1.png",
+      "train_index": 0,
+      "normalized_free_iou": 0.4502771711741979,
+      "transform": 7
+    },
+    "flagged": false
+  },
+  {
+    "test_path": "maps_test/31.png",
+    "test_index": 25,
+    "nearest": [
+      {
+        "train_path": "maps_train/3252.png",
+        "train_index": 2504,
+        "normalized_free_iou": 0.5465876405473721,
+        "transform": 3
+      },
+      {
+        "train_path": "maps_train/3254.png",
+        "train_index": 2506,
+        "normalized_free_iou": 0.5465876405473721,
+        "transform": 5
+      },
+      {
+        "train_path": "maps_train/3255.png",
+        "train_index": 2507,
+        "normalized_free_iou": 0.5465876405473721,
+        "transform": 7
+      },
+      {
+        "train_path": "maps_train/3256.png",
+        "train_index": 2508,
+        "normalized_free_iou": 0.5465876405473721,
+        "transform": 1
+      },
+      {
+        "train_path": "maps_train/1830.png",
+        "train_index": 924,
+        "normalized_free_iou": 0.5409390444810543,
+        "transform": 4
+      }
+    ],
+    "nearest_used": {
+      "train_path": "maps_train/10.png",
+      "train_index": 1,
+      "normalized_free_iou": 0.4467965680378478,
+      "transform": 6
+    },
+    "flagged": false
+  },
+  {
+    "test_path": "maps_test/32.png",
+    "test_index": 26,
+    "nearest": [
+      {
+        "train_path": "maps_train/1166.png",
+        "train_index": 186,
+        "normalized_free_iou": 0.590408128121233,
+        "transform": 6
+      },
+      {
+        "train_path": "maps_train/1167.png",
+        "train_index": 187,
+        "normalized_free_iou": 0.590408128121233,
+        "transform": 4
+      },
+      {
+        "train_path": "maps_train/1168.png",
+        "train_index": 188,
+        "normalized_free_iou": 0.590408128121233,
+        "transform": 2
+      },
+      {
+        "train_path": "maps_train/1169.png",
+        "train_index": 189,
+        "normalized_free_iou": 0.590408128121233,
+        "transform": 0
+      },
+      {
+        "train_path": "maps_train/1918.png",
+        "train_index": 1021,
+        "normalized_free_iou": 0.5603074658598414,
+        "transform": 1
+      }
+    ],
+    "nearest_used": {
+      "train_path": "maps_train/100.png",
+      "train_index": 2,
+      "normalized_free_iou": 0.44565684337142364,
+      "transform": 2
+    },
+    "flagged": false
+  },
+  {
+    "test_path": "maps_test/33.png",
+    "test_index": 27,
+    "nearest": [
+      {
+        "train_path": "maps_train/3288.png",
+        "train_index": 2543,
+        "normalized_free_iou": 0.567178419637436,
+        "transform": 1
+      },
+      {
+        "train_path": "maps_train/3289.png",
+        "train_index": 2544,
+        "normalized_free_iou": 0.567178419637436,
+        "transform": 3
+      },
+      {
+        "train_path": "maps_train/3290.png",
+        "train_index": 2546,
+        "normalized_free_iou": 0.567178419637436,
+        "transform": 5
+      },
+      {
+        "train_path": "maps_train/3291.png",
+        "train_index": 2547,
+        "normalized_free_iou": 0.567178419637436,
+        "transform": 7
+      },
+      {
+        "train_path": "maps_train/3552.png",
+        "train_index": 2837,
+        "normalized_free_iou": 0.5299808262157922,
+        "transform": 6
+      }
+    ],
+    "nearest_used": {
+      "train_path": "maps_train/100.png",
+      "train_index": 2,
+      "normalized_free_iou": 0.5095298602287166,
+      "transform": 5
+    },
+    "flagged": false
+  },
+  {
+    "test_path": "maps_test/34.png",
+    "test_index": 28,
+    "nearest": [
+      {
+        "train_path": "maps_train/230.png",
+        "train_index": 1446,
+        "normalized_free_iou": 0.5512555899552803,
+        "transform": 4
+      },
+      {
+        "train_path": "maps_train/231.png",
+        "train_index": 1457,
+        "normalized_free_iou": 0.5512555899552803,
+        "transform": 2
+      },
+      {
+        "train_path": "maps_train/232.png",
+        "train_index": 1468,
+        "normalized_free_iou": 0.5512555899552803,
+        "transform": 0
+      },
+      {
+        "train_path": "maps_train/233.png",
+        "train_index": 1479,
+        "normalized_free_iou": 0.5512555899552803,
+        "transform": 6
+      },
+      {
+        "train_path": "maps_train/1282.png",
+        "train_index": 315,
+        "normalized_free_iou": 0.5146319347127195,
+        "transform": 1
+      }
+    ],
+    "nearest_used": {
+      "train_path": "maps_train/10.png",
+      "train_index": 1,
+      "normalized_free_iou": 0.45304671084532083,
+      "transform": 5
+    },
+    "flagged": false
+  },
+  {
+    "test_path": "maps_test/35.png",
+    "test_index": 29,
+    "nearest": [
+      {
+        "train_path": "maps_train/670.png",
+        "train_index": 3635,
+        "normalized_free_iou": 0.5250281214848144,
+        "transform": 1
+      },
+      {
+        "train_path": "maps_train/671.png",
+        "train_index": 3636,
+        "normalized_free_iou": 0.5250281214848144,
+        "transform": 3
+      },
+      {
+        "train_path": "maps_train/672.png",
+        "train_index": 3637,
+        "normalized_free_iou": 0.5250281214848144,
+        "transform": 5
+      },
+      {
+        "train_path": "maps_train/673.png",
+        "train_index": 3638,
+        "normalized_free_iou": 0.5250281214848144,
+        "transform": 7
+      },
+      {
+        "train_path": "maps_train/1874.png",
+        "train_index": 972,
+        "normalized_free_iou": 0.5230071289695398,
+        "transform": 6
+      }
+    ],
+    "nearest_used": {
+      "train_path": "maps_train/1000.png",
+      "train_index": 3,
+      "normalized_free_iou": 0.466629485034393,
+      "transform": 2
+    },
+    "flagged": false
+  },
+  {
+    "test_path": "maps_test/36.png",
+    "test_index": 30,
+    "nearest": [
+      {
+        "train_path": "maps_train/1150.png",
+        "train_index": 169,
+        "normalized_free_iou": 0.5781130145742777,
+        "transform": 1
+      },
+      {
+        "train_path": "maps_train/1151.png",
+        "train_index": 170,
+        "normalized_free_iou": 0.5781130145742777,
+        "transform": 3
+      },
+      {
+        "train_path": "maps_train/1152.png",
+        "train_index": 171,
+        "normalized_free_iou": 0.5781130145742777,
+        "transform": 5
+      },
+      {
+        "train_path": "maps_train/1153.png",
+        "train_index": 172,
+        "normalized_free_iou": 0.5781130145742777,
+        "transform": 7
+      },
+      {
+        "train_path": "maps_train/54.png",
+        "train_index": 3490,
+        "normalized_free_iou": 0.5381522809320644,
+        "transform": 7
+      }
+    ],
+    "nearest_used": {
+      "train_path": "maps_train/1002.png",
+      "train_index": 5,
+      "normalized_free_iou": 0.532575953180136,
+      "transform": 6
+    },
+    "flagged": false
+  },
+  {
+    "test_path": "maps_test/37.png",
+    "test_index": 31,
+    "nearest": [
+      {
+        "train_path": "maps_train/1690.png",
+        "train_index": 768,
+        "normalized_free_iou": 0.5584585809157637,
+        "transform": 1
+      },
+      {
+        "train_path": "maps_train/1691.png",
+        "train_index": 769,
+        "normalized_free_iou": 0.5584585809157637,
+        "transform": 3
+      },
+      {
+        "train_path": "maps_train/1692.png",
+        "train_index": 770,
+        "normalized_free_iou": 0.5584585809157637,
+        "transform": 5
+      },
+      {
+        "train_path": "maps_train/1693.png",
+        "train_index": 771,
+        "normalized_free_iou": 0.5584585809157637,
+        "transform": 7
+      },
+      {
+        "train_path": "maps_train/1918.png",
+        "train_index": 1021,
+        "normalized_free_iou": 0.5408475668707702,
+        "transform": 6
+      }
+    ],
+    "nearest_used": {
+      "train_path": "maps_train/1002.png",
+      "train_index": 5,
+      "normalized_free_iou": 0.4327626329787234,
+      "transform": 6
+    },
+    "flagged": false
+  },
+  {
+    "test_path": "maps_test/38.png",
+    "test_index": 32,
+    "nearest": [
+      {
+        "train_path": "maps_train/1802.png",
+        "train_index": 893,
+        "normalized_free_iou": 0.5675601999091322,
+        "transform": 1
+      },
+      {
+        "train_path": "maps_train/1803.png",
+        "train_index": 894,
+        "normalized_free_iou": 0.5675601999091322,
+        "transform": 3
+      },
+      {
+        "train_path": "maps_train/1804.png",
+        "train_index": 895,
+        "normalized_free_iou": 0.5675601999091322,
+        "transform": 5
+      },
+      {
+        "train_path": "maps_train/1805.png",
+        "train_index": 896,
+        "normalized_free_iou": 0.5675601999091322,
+        "transform": 7
+      },
+      {
+        "train_path": "maps_train/2642.png",
+        "train_index": 1826,
+        "normalized_free_iou": 0.5330467490596453,
+        "transform": 4
+      }
+    ],
+    "nearest_used": {
+      "train_path": "maps_train/100.png",
+      "train_index": 2,
+      "normalized_free_iou": 0.43185285641634175,
+      "transform": 4
+    },
+    "flagged": false
+  },
+  {
+    "test_path": "maps_test/39.png",
+    "test_index": 33,
+    "nearest": [
+      {
+        "train_path": "maps_train/1166.png",
+        "train_index": 186,
+        "normalized_free_iou": 0.5843768634466309,
+        "transform": 1
+      },
+      {
+        "train_path": "maps_train/1167.png",
+        "train_index": 187,
+        "normalized_free_iou": 0.5843768634466309,
+        "transform": 3
+      },
+      {
+        "train_path": "maps_train/1168.png",
+        "train_index": 188,
+        "normalized_free_iou": 0.5843768634466309,
+        "transform": 5
+      },
+      {
+        "train_path": "maps_train/1169.png",
+        "train_index": 189,
+        "normalized_free_iou": 0.5843768634466309,
+        "transform": 7
+      },
+      {
+        "train_path": "maps_train/3235.png",
+        "train_index": 2485,
+        "normalized_free_iou": 0.5407185628742515,
+        "transform": 6
+      }
+    ],
+    "nearest_used": {
+      "train_path": "maps_train/1002.png",
+      "train_index": 5,
+      "normalized_free_iou": 0.48746350678344497,
+      "transform": 6
+    },
+    "flagged": false
+  },
+  {
+    "test_path": "maps_test/4.png",
+    "test_index": 34,
+    "nearest": [
+      {
+        "train_path": "maps_train/3767.png",
+        "train_index": 3075,
+        "normalized_free_iou": 0.579267784171462,
+        "transform": 4
+      },
+      {
+        "train_path": "maps_train/3768.png",
+        "train_index": 3076,
+        "normalized_free_iou": 0.579267784171462,
+        "transform": 2
+      },
+      {
+        "train_path": "maps_train/3769.png",
+        "train_index": 3077,
+        "normalized_free_iou": 0.579267784171462,
+        "transform": 0
+      },
+      {
+        "train_path": "maps_train/3771.png",
+        "train_index": 3080,
+        "normalized_free_iou": 0.579267784171462,
+        "transform": 6
+      },
+      {
+        "train_path": "maps_train/3279.png",
+        "train_index": 2533,
+        "normalized_free_iou": 0.5602583122436513,
+        "transform": 1
+      }
+    ],
+    "nearest_used": {
+      "train_path": "maps_train/10.png",
+      "train_index": 1,
+      "normalized_free_iou": 0.4736125570593417,
+      "transform": 2
+    },
+    "flagged": false
+  },
+  {
+    "test_path": "maps_test/40.png",
+    "test_index": 35,
+    "nearest": [
+      {
+        "train_path": "maps_train/3919.png",
+        "train_index": 3244,
+        "normalized_free_iou": 0.5242092242445662,
+        "transform": 6
+      },
+      {
+        "train_path": "maps_train/3921.png",
+        "train_index": 3247,
+        "normalized_free_iou": 0.5242092242445662,
+        "transform": 4
+      },
+      {
+        "train_path": "maps_train/3922.png",
+        "train_index": 3248,
+        "normalized_free_iou": 0.5242092242445662,
+        "transform": 2
+      },
+      {
+        "train_path": "maps_train/3923.png",
+        "train_index": 3249,
+        "normalized_free_iou": 0.5242092242445662,
+        "transform": 0
+      },
+      {
+        "train_path": "maps_train/430.png",
+        "train_index": 3369,
+        "normalized_free_iou": 0.5193851409052093,
+        "transform": 1
+      }
+    ],
+    "nearest_used": {
+      "train_path": "maps_train/10.png",
+      "train_index": 1,
+      "normalized_free_iou": 0.4742714404662781,
+      "transform": 6
+    },
+    "flagged": false
+  },
+  {
+    "test_path": "maps_test/41.png",
+    "test_index": 36,
+    "nearest": [
+      {
+        "train_path": "maps_train/2142.png",
+        "train_index": 1271,
+        "normalized_free_iou": 0.5527757487216947,
+        "transform": 6
+      },
+      {
+        "train_path": "maps_train/2143.png",
+        "train_index": 1272,
+        "normalized_free_iou": 0.5527757487216947,
+        "transform": 4
+      },
+      {
+        "train_path": "maps_train/2144.png",
+        "train_index": 1273,
+        "normalized_free_iou": 0.5527757487216947,
+        "transform": 2
+      },
+      {
+        "train_path": "maps_train/2145.png",
+        "train_index": 1274,
+        "normalized_free_iou": 0.5527757487216947,
+        "transform": 0
+      },
+      {
+        "train_path": "maps_train/3560.png",
+        "train_index": 2846,
+        "normalized_free_iou": 0.5303352847259181,
+        "transform": 6
+      }
+    ],
+    "nearest_used": {
+      "train_path": "maps_train/1000.png",
+      "train_index": 3,
+      "normalized_free_iou": 0.47361419068736144,
+      "transform": 5
+    },
+    "flagged": false
+  },
+  {
+    "test_path": "maps_test/42.png",
+    "test_index": 37,
+    "nearest": [
+      {
+        "train_path": "maps_train/2474.png",
+        "train_index": 1639,
+        "normalized_free_iou": 0.5287307397633438,
+        "transform": 1
+      },
+      {
+        "train_path": "maps_train/2475.png",
+        "train_index": 1640,
+        "normalized_free_iou": 0.5287307397633438,
+        "transform": 3
+      },
+      {
+        "train_path": "maps_train/2476.png",
+        "train_index": 1641,
+        "normalized_free_iou": 0.5287307397633438,
+        "transform": 5
+      },
+      {
+        "train_path": "maps_train/2477.png",
+        "train_index": 1642,
+        "normalized_free_iou": 0.5287307397633438,
+        "transform": 7
+      },
+      {
+        "train_path": "maps_train/618.png",
+        "train_index": 3577,
+        "normalized_free_iou": 0.5232323232323233,
+        "transform": 7
+      }
+    ],
+    "nearest_used": {
+      "train_path": "maps_train/1002.png",
+      "train_index": 5,
+      "normalized_free_iou": 0.413669364933656,
+      "transform": 6
+    },
+    "flagged": false
+  },
+  {
+    "test_path": "maps_test/43.png",
+    "test_index": 38,
+    "nearest": [
+      {
+        "train_path": "maps_train/2354.png",
+        "train_index": 1506,
+        "normalized_free_iou": 0.5440067767894959,
+        "transform": 6
+      },
+      {
+        "train_path": "maps_train/2355.png",
+        "train_index": 1507,
+        "normalized_free_iou": 0.5440067767894959,
+        "transform": 4
+      },
+      {
+        "train_path": "maps_train/2356.png",
+        "train_index": 1508,
+        "normalized_free_iou": 0.5440067767894959,
+        "transform": 2
+      },
+      {
+        "train_path": "maps_train/2357.png",
+        "train_index": 1509,
+        "normalized_free_iou": 0.5440067767894959,
+        "transform": 0
+      },
+      {
+        "train_path": "maps_train/3459.png",
+        "train_index": 2733,
+        "normalized_free_iou": 0.5368046132971506,
+        "transform": 4
+      }
+    ],
+    "nearest_used": {
+      "train_path": "maps_train/10.png",
+      "train_index": 1,
+      "normalized_free_iou": 0.4478905174508057,
+      "transform": 0
+    },
+    "flagged": false
+  },
+  {
+    "test_path": "maps_test/44.png",
+    "test_index": 39,
+    "nearest": [
+      {
+        "train_path": "maps_train/3116.png",
+        "train_index": 2353,
+        "normalized_free_iou": 0.5614963825657314,
+        "transform": 1
+      },
+      {
+        "train_path": "maps_train/3117.png",
+        "train_index": 2354,
+        "normalized_free_iou": 0.5614963825657314,
+        "transform": 3
+      },
+      {
+        "train_path": "maps_train/3118.png",
+        "train_index": 2355,
+        "normalized_free_iou": 0.5614963825657314,
+        "transform": 5
+      },
+      {
+        "train_path": "maps_train/3119.png",
+        "train_index": 2356,
+        "normalized_free_iou": 0.5614963825657314,
+        "transform": 7
+      },
+      {
+        "train_path": "maps_train/3420.png",
+        "train_index": 2691,
+        "normalized_free_iou": 0.5602874634016503,
+        "transform": 6
+      }
+    ],
+    "nearest_used": {
+      "train_path": "maps_train/1002.png",
+      "train_index": 5,
+      "normalized_free_iou": 0.4502833590932509,
+      "transform": 6
+    },
+    "flagged": false
+  },
+  {
+    "test_path": "maps_test/45.png",
+    "test_index": 40,
+    "nearest": [
+      {
+        "train_path": "maps_train/1650.png",
+        "train_index": 724,
+        "normalized_free_iou": 0.5554505626664376,
+        "transform": 6
+      },
+      {
+        "train_path": "maps_train/1651.png",
+        "train_index": 725,
+        "normalized_free_iou": 0.5554505626664376,
+        "transform": 4
+      },
+      {
+        "train_path": "maps_train/1652.png",
+        "train_index": 726,
+        "normalized_free_iou": 0.5554505626664376,
+        "transform": 2
+      },
+      {
+        "train_path": "maps_train/1653.png",
+        "train_index": 727,
+        "normalized_free_iou": 0.5554505626664376,
+        "transform": 0
+      },
+      {
+        "train_path": "maps_train/1858.png",
+        "train_index": 954,
+        "normalized_free_iou": 0.5519978594363182,
+        "transform": 1
+      }
+    ],
+    "nearest_used": {
+      "train_path": "maps_train/100.png",
+      "train_index": 2,
+      "normalized_free_iou": 0.44599393676916416,
+      "transform": 5
+    },
+    "flagged": false
+  },
+  {
+    "test_path": "maps_test/46.png",
+    "test_index": 41,
+    "nearest": [
+      {
+        "train_path": "maps_train/242.png",
+        "train_index": 1579,
+        "normalized_free_iou": 0.5237621973256235,
+        "transform": 3
+      },
+      {
+        "train_path": "maps_train/243.png",
+        "train_index": 1590,
+        "normalized_free_iou": 0.5237621973256235,
+        "transform": 5
+      },
+      {
+        "train_path": "maps_train/244.png",
+        "train_index": 1601,
+        "normalized_free_iou": 0.5237621973256235,
+        "transform": 7
+      },
+      {
+        "train_path": "maps_train/245.png",
+        "train_index": 1612,
+        "normalized_free_iou": 0.5237621973256235,
+        "transform": 1
+      },
+      {
+        "train_path": "maps_train/1314.png",
+        "train_index": 351,
+        "normalized_free_iou": 0.5168906647293862,
+        "transform": 1
+      }
+    ],
+    "nearest_used": {
+      "train_path": "maps_train/1002.png",
+      "train_index": 5,
+      "normalized_free_iou": 0.3891394864677307,
+      "transform": 7
+    },
+    "flagged": false
+  },
+  {
+    "test_path": "maps_test/47.png",
+    "test_index": 42,
+    "nearest": [
+      {
+        "train_path": "maps_train/3543.png",
+        "train_index": 2827,
+        "normalized_free_iou": 0.5625885269121813,
+        "transform": 6
+      },
+      {
+        "train_path": "maps_train/3544.png",
+        "train_index": 2828,
+        "normalized_free_iou": 0.5625885269121813,
+        "transform": 4
+      },
+      {
+        "train_path": "maps_train/3545.png",
+        "train_index": 2829,
+        "normalized_free_iou": 0.5625885269121813,
+        "transform": 2
+      },
+      {
+        "train_path": "maps_train/3546.png",
+        "train_index": 2830,
+        "normalized_free_iou": 0.5625885269121813,
+        "transform": 0
+      },
+      {
+        "train_path": "maps_train/1910.png",
+        "train_index": 1013,
+        "normalized_free_iou": 0.542118357917185,
+        "transform": 3
+      }
+    ],
+    "nearest_used": {
+      "train_path": "maps_train/1002.png",
+      "train_index": 5,
+      "normalized_free_iou": 0.4476584022038568,
+      "transform": 1
+    },
+    "flagged": false
+  },
+  {
+    "test_path": "maps_test/48.png",
+    "test_index": 43,
+    "nearest": [
+      {
+        "train_path": "maps_train/1430.png",
+        "train_index": 480,
+        "normalized_free_iou": 0.5666837870227701,
+        "transform": 1
+      },
+      {
+        "train_path": "maps_train/1431.png",
+        "train_index": 481,
+        "normalized_free_iou": 0.5666837870227701,
+        "transform": 3
+      },
+      {
+        "train_path": "maps_train/1432.png",
+        "train_index": 482,
+        "normalized_free_iou": 0.5666837870227701,
+        "transform": 5
+      },
+      {
+        "train_path": "maps_train/1433.png",
+        "train_index": 483,
+        "normalized_free_iou": 0.5666837870227701,
+        "transform": 7
+      },
+      {
+        "train_path": "maps_train/2730.png",
+        "train_index": 1924,
+        "normalized_free_iou": 0.5452457901003572,
+        "transform": 1
+      }
+    ],
+    "nearest_used": {
+      "train_path": "maps_train/1000.png",
+      "train_index": 3,
+      "normalized_free_iou": 0.4746890117484451,
+      "transform": 5
+    },
+    "flagged": false
+  },
+  {
+    "test_path": "maps_test/49.png",
+    "test_index": 44,
+    "nearest": [
+      {
+        "train_path": "maps_train/3767.png",
+        "train_index": 3075,
+        "normalized_free_iou": 0.5261037705446342,
+        "transform": 1
+      },
+      {
+        "train_path": "maps_train/3768.png",
+        "train_index": 3076,
+        "normalized_free_iou": 0.5261037705446342,
+        "transform": 3
+      },
+      {
+        "train_path": "maps_train/3769.png",
+        "train_index": 3077,
+        "normalized_free_iou": 0.5261037705446342,
+        "transform": 5
+      },
+      {
+        "train_path": "maps_train/3771.png",
+        "train_index": 3080,
+        "normalized_free_iou": 0.5261037705446342,
+        "transform": 7
+      },
+      {
+        "train_path": "maps_train/3820.png",
+        "train_index": 3135,
+        "normalized_free_iou": 0.5223807181505165,
+        "transform": 0
+      }
+    ],
+    "nearest_used": {
+      "train_path": "maps_train/100.png",
+      "train_index": 2,
+      "normalized_free_iou": 0.426823258869908,
+      "transform": 3
+    },
+    "flagged": false
+  },
+  {
+    "test_path": "maps_test/5.png",
+    "test_index": 45,
+    "nearest": [
+      {
+        "train_path": "maps_train/3856.png",
+        "train_index": 3174,
+        "normalized_free_iou": 0.5641848523748395,
+        "transform": 2
+      },
+      {
+        "train_path": "maps_train/3869.png",
+        "train_index": 3188,
+        "normalized_free_iou": 0.5641848523748395,
+        "transform": 0
+      },
+      {
+        "train_path": "maps_train/3914.png",
+        "train_index": 3239,
+        "normalized_free_iou": 0.5584578152382542,
+        "transform": 6
+      },
+      {
+        "train_path": "maps_train/3915.png",
+        "train_index": 3240,
+        "normalized_free_iou": 0.5584578152382542,
+        "transform": 4
+      },
+      {
+        "train_path": "maps_train/3916.png",
+        "train_index": 3241,
+        "normalized_free_iou": 0.5584578152382542,
+        "transform": 2
+      }
+    ],
+    "nearest_used": {
+      "train_path": "maps_train/10.png",
+      "train_index": 1,
+      "normalized_free_iou": 0.4972071696540225,
+      "transform": 1
+    },
+    "flagged": false
+  },
+  {
+    "test_path": "maps_test/50.png",
+    "test_index": 46,
+    "nearest": [
+      {
+        "train_path": "maps_train/3275.png",
+        "train_index": 2529,
+        "normalized_free_iou": 0.5131624825662483,
+        "transform": 6
+      },
+      {
+        "train_path": "maps_train/3286.png",
+        "train_index": 2541,
+        "normalized_free_iou": 0.5131624825662483,
+        "transform": 4
+      },
+      {
+        "train_path": "maps_train/3297.png",
+        "train_index": 2553,
+        "normalized_free_iou": 0.5131624825662483,
+        "transform": 2
+      },
+      {
+        "train_path": "maps_train/3308.png",
+        "train_index": 2566,
+        "normalized_free_iou": 0.5131624825662483,
+        "transform": 0
+      },
+      {
+        "train_path": "maps_train/554.png",
+        "train_index": 3506,
+        "normalized_free_iou": 0.5115438108484005,
+        "transform": 6
+      }
+    ],
+    "nearest_used": {
+      "train_path": "maps_train/1002.png",
+      "train_index": 5,
+      "normalized_free_iou": 0.4447229665485349,
+      "transform": 6
+    },
+    "flagged": false
+  },
+  {
+    "test_path": "maps_test/51.png",
+    "test_index": 47,
+    "nearest": [
+      {
+        "train_path": "maps_train/886.png",
+        "train_index": 3874,
+        "normalized_free_iou": 0.5009387908374014,
+        "transform": 6
+      },
+      {
+        "train_path": "maps_train/887.png",
+        "train_index": 3875,
+        "normalized_free_iou": 0.5009387908374014,
+        "transform": 4
+      },
+      {
+        "train_path": "maps_train/888.png",
+        "train_index": 3876,
+        "normalized_free_iou": 0.5009387908374014,
+        "transform": 2
+      },
+      {
+        "train_path": "maps_train/889.png",
+        "train_index": 3877,
+        "normalized_free_iou": 0.5009387908374014,
+        "transform": 0
+      },
+      {
+        "train_path": "maps_train/2946.png",
+        "train_index": 2163,
+        "normalized_free_iou": 0.48776716689404276,
+        "transform": 6
+      }
+    ],
+    "nearest_used": {
+      "train_path": "maps_train/1002.png",
+      "train_index": 5,
+      "normalized_free_iou": 0.4414742451154529,
+      "transform": 6
+    },
+    "flagged": false
+  },
+  {
+    "test_path": "maps_test/52.png",
+    "test_index": 48,
+    "nearest": [
+      {
+        "train_path": "maps_train/1918.png",
+        "train_index": 1021,
+        "normalized_free_iou": 0.5533756491633006,
+        "transform": 1
+      },
+      {
+        "train_path": "maps_train/1919.png",
+        "train_index": 1022,
+        "normalized_free_iou": 0.5533756491633006,
+        "transform": 3
+      },
+      {
+        "train_path": "maps_train/1920.png",
+        "train_index": 1024,
+        "normalized_free_iou": 0.5533756491633006,
+        "transform": 5
+      },
+      {
+        "train_path": "maps_train/1921.png",
+        "train_index": 1025,
+        "normalized_free_iou": 0.5533756491633006,
+        "transform": 7
+      },
+      {
+        "train_path": "maps_train/3802.png",
+        "train_index": 3115,
+        "normalized_free_iou": 0.549732892393793,
+        "transform": 7
+      }
+    ],
+    "nearest_used": {
+      "train_path": "maps_train/1000.png",
+      "train_index": 3,
+      "normalized_free_iou": 0.4626033957335655,
+      "transform": 0
+    },
+    "flagged": false
+  },
+  {
+    "test_path": "maps_test/53.png",
+    "test_index": 49,
+    "nearest": [
+      {
+        "train_path": "maps_train/482.png",
+        "train_index": 3426,
+        "normalized_free_iou": 0.5557214367260912,
+        "transform": 1
+      },
+      {
+        "train_path": "maps_train/483.png",
+        "train_index": 3427,
+        "normalized_free_iou": 0.5557214367260912,
+        "transform": 3
+      },
+      {
+        "train_path": "maps_train/484.png",
+        "train_index": 3428,
+        "normalized_free_iou": 0.5557214367260912,
+        "transform": 5
+      },
+      {
+        "train_path": "maps_train/485.png",
+        "train_index": 3429,
+        "normalized_free_iou": 0.5557214367260912,
+        "transform": 7
+      },
+      {
+        "train_path": "maps_train/3994.png",
+        "train_index": 3327,
+        "normalized_free_iou": 0.5535874038289498,
+        "transform": 1
+      }
+    ],
+    "nearest_used": {
+      "train_path": "maps_train/1002.png",
+      "train_index": 5,
+      "normalized_free_iou": 0.431673373574782,
+      "transform": 7
+    },
+    "flagged": false
+  },
+  {
+    "test_path": "maps_test/54.png",
+    "test_index": 50,
+    "nearest": [
+      {
+        "train_path": "maps_train/1314.png",
+        "train_index": 351,
+        "normalized_free_iou": 0.565472027972028,
+        "transform": 6
+      },
+      {
+        "train_path": "maps_train/1315.png",
+        "train_index": 352,
+        "normalized_free_iou": 0.565472027972028,
+        "transform": 4
+      },
+      {
+        "train_path": "maps_train/1316.png",
+        "train_index": 353,
+        "normalized_free_iou": 0.565472027972028,
+        "transform": 2
+      },
+      {
+        "train_path": "maps_train/1317.png",
+        "train_index": 354,
+        "normalized_free_iou": 0.565472027972028,
+        "transform": 0
+      },
+      {
+        "train_path": "maps_train/3261.png",
+        "train_index": 2514,
+        "normalized_free_iou": 0.5321077600813283,
+        "transform": 6
+      }
+    ],
+    "nearest_used": {
+      "train_path": "maps_train/1000.png",
+      "train_index": 3,
+      "normalized_free_iou": 0.46003081136597057,
+      "transform": 1
+    },
+    "flagged": false
+  },
+  {
+    "test_path": "maps_test/55.png",
+    "test_index": 51,
+    "nearest": [
+      {
+        "train_path": "maps_train/42.png",
+        "train_index": 3357,
+        "normalized_free_iou": 0.5334121821407452,
+        "transform": 1
+      },
+      {
+        "train_path": "maps_train/43.png",
+        "train_index": 3368,
+        "normalized_free_iou": 0.5334121821407452,
+        "transform": 3
+      },
+      {
+        "train_path": "maps_train/44.png",
+        "train_index": 3379,
+        "normalized_free_iou": 0.5334121821407452,
+        "transform": 5
+      },
+      {
+        "train_path": "maps_train/45.png",
+        "train_index": 3390,
+        "normalized_free_iou": 0.5334121821407452,
+        "transform": 7
+      },
+      {
+        "train_path": "maps_train/2778.png",
+        "train_index": 1976,
+        "normalized_free_iou": 0.530158459703527,
+        "transform": 6
+      }
+    ],
+    "nearest_used": {
+      "train_path": "maps_train/1000.png",
+      "train_index": 3,
+      "normalized_free_iou": 0.46154515399338786,
+      "transform": 2
+    },
+    "flagged": false
+  },
+  {
+    "test_path": "maps_test/56.png",
+    "test_index": 52,
+    "nearest": [
+      {
+        "train_path": "maps_train/2274.png",
+        "train_index": 1417,
+        "normalized_free_iou": 0.507017704797725,
+        "transform": 1
+      },
+      {
+        "train_path": "maps_train/2275.png",
+        "train_index": 1418,
+        "normalized_free_iou": 0.507017704797725,
+        "transform": 3
+      },
+      {
+        "train_path": "maps_train/2276.png",
+        "train_index": 1419,
+        "normalized_free_iou": 0.507017704797725,
+        "transform": 5
+      },
+      {
+        "train_path": "maps_train/2277.png",
+        "train_index": 1420,
+        "normalized_free_iou": 0.507017704797725,
+        "transform": 7
+      },
+      {
+        "train_path": "maps_train/3988.png",
+        "train_index": 3320,
+        "normalized_free_iou": 0.5062185512199753,
+        "transform": 6
+      }
+    ],
+    "nearest_used": {
+      "train_path": "maps_train/10.png",
+      "train_index": 1,
+      "normalized_free_iou": 0.4113642094645709,
+      "transform": 1
+    },
+    "flagged": false
+  },
+  {
+    "test_path": "maps_test/57.png",
+    "test_index": 53,
+    "nearest": [
+      {
+        "train_path": "maps_train/3288.png",
+        "train_index": 2543,
+        "normalized_free_iou": 0.562420866042036,
+        "transform": 1
+      },
+      {
+        "train_path": "maps_train/3289.png",
+        "train_index": 2544,
+        "normalized_free_iou": 0.562420866042036,
+        "transform": 3
+      },
+      {
+        "train_path": "maps_train/3290.png",
+        "train_index": 2546,
+        "normalized_free_iou": 0.562420866042036,
+        "transform": 5
+      },
+      {
+        "train_path": "maps_train/3291.png",
+        "train_index": 2547,
+        "normalized_free_iou": 0.562420866042036,
+        "transform": 7
+      },
+      {
+        "train_path": "maps_train/1350.png",
+        "train_index": 391,
+        "normalized_free_iou": 0.558039250198011,
+        "transform": 3
+      }
+    ],
+    "nearest_used": {
+      "train_path": "maps_train/1000.png",
+      "train_index": 3,
+      "normalized_free_iou": 0.48377403846153844,
+      "transform": 2
+    },
+    "flagged": false
+  },
+  {
+    "test_path": "maps_test/58.png",
+    "test_index": 54,
+    "nearest": [
+      {
+        "train_path": "maps_train/3578.png",
+        "train_index": 2865,
+        "normalized_free_iou": 0.5377405857740586,
+        "transform": 1
+      },
+      {
+        "train_path": "maps_train/3579.png",
+        "train_index": 2866,
+        "normalized_free_iou": 0.5377405857740586,
+        "transform": 3
+      },
+      {
+        "train_path": "maps_train/3580.png",
+        "train_index": 2868,
+        "normalized_free_iou": 0.5377405857740586,
+        "transform": 5
+      },
+      {
+        "train_path": "maps_train/3581.png",
+        "train_index": 2869,
+        "normalized_free_iou": 0.5377405857740586,
+        "transform": 7
+      },
+      {
+        "train_path": "maps_train/1086.png",
+        "train_index": 97,
+        "normalized_free_iou": 0.524796885578876,
+        "transform": 1
+      }
+    ],
+    "nearest_used": {
+      "train_path": "maps_train/10.png",
+      "train_index": 1,
+      "normalized_free_iou": 0.49306305557863256,
+      "transform": 1
+    },
+    "flagged": false
+  },
+  {
+    "test_path": "maps_test/59.png",
+    "test_index": 55,
+    "nearest": [
+      {
+        "train_path": "maps_train/2962.png",
+        "train_index": 2181,
+        "normalized_free_iou": 0.5569311246730602,
+        "transform": 6
+      },
+      {
+        "train_path": "maps_train/2963.png",
+        "train_index": 2182,
+        "normalized_free_iou": 0.5569311246730602,
+        "transform": 4
+      },
+      {
+        "train_path": "maps_train/2964.png",
+        "train_index": 2183,
+        "normalized_free_iou": 0.5569311246730602,
+        "transform": 2
+      },
+      {
+        "train_path": "maps_train/2965.png",
+        "train_index": 2184,
+        "normalized_free_iou": 0.5569311246730602,
+        "transform": 0
+      },
+      {
+        "train_path": "maps_train/2018.png",
+        "train_index": 1133,
+        "normalized_free_iou": 0.5386767610269915,
+        "transform": 1
+      }
+    ],
+    "nearest_used": {
+      "train_path": "maps_train/10.png",
+      "train_index": 1,
+      "normalized_free_iou": 0.43406333700961086,
+      "transform": 5
+    },
+    "flagged": false
+  },
+  {
+    "test_path": "maps_test/6.png",
+    "test_index": 56,
+    "nearest": [
+      {
+        "train_path": "maps_train/1406.png",
+        "train_index": 453,
+        "normalized_free_iou": 0.5331125827814569,
+        "transform": 1
+      },
+      {
+        "train_path": "maps_train/1407.png",
+        "train_index": 454,
+        "normalized_free_iou": 0.5331125827814569,
+        "transform": 3
+      },
+      {
+        "train_path": "maps_train/1408.png",
+        "train_index": 455,
+        "normalized_free_iou": 0.5331125827814569,
+        "transform": 5
+      },
+      {
+        "train_path": "maps_train/1409.png",
+        "train_index": 456,
+        "normalized_free_iou": 0.5331125827814569,
+        "transform": 7
+      },
+      {
+        "train_path": "maps_train/2150.png",
+        "train_index": 1280,
+        "normalized_free_iou": 0.5089903181189488,
+        "transform": 6
+      }
+    ],
+    "nearest_used": {
+      "train_path": "maps_train/100.png",
+      "train_index": 2,
+      "normalized_free_iou": 0.4467491396149195,
+      "transform": 5
+    },
+    "flagged": false
+  },
+  {
+    "test_path": "maps_test/60.png",
+    "test_index": 57,
+    "nearest": [
+      {
+        "train_path": "maps_train/3626.png",
+        "train_index": 2919,
+        "normalized_free_iou": 0.5482536003972852,
+        "transform": 1
+      },
+      {
+        "train_path": "maps_train/3628.png",
+        "train_index": 2921,
+        "normalized_free_iou": 0.5482536003972852,
+        "transform": 3
+      },
+      {
+        "train_path": "maps_train/3629.png",
+        "train_index": 2922,
+        "normalized_free_iou": 0.5482536003972852,
+        "transform": 5
+      },
+      {
+        "train_path": "maps_train/3630.png",
+        "train_index": 2924,
+        "normalized_free_iou": 0.5482536003972852,
+        "transform": 7
+      },
+      {
+        "train_path": "maps_train/1386.png",
+        "train_index": 430,
+        "normalized_free_iou": 0.5371657754010695,
+        "transform": 1
+      }
+    ],
+    "nearest_used": {
+      "train_path": "maps_train/1002.png",
+      "train_index": 5,
+      "normalized_free_iou": 0.4550074987502083,
+      "transform": 1
+    },
+    "flagged": false
+  },
+  {
+    "test_path": "maps_test/61.png",
+    "test_index": 58,
+    "nearest": [
+      {
+        "train_path": "maps_train/1494.png",
+        "train_index": 550,
+        "normalized_free_iou": 0.5628688964407083,
+        "transform": 2
+      },
+      {
+        "train_path": "maps_train/1495.png",
+        "train_index": 551,
+        "normalized_free_iou": 0.5628688964407083,
+        "transform": 0
+      },
+      {
+        "train_path": "maps_train/1496.png",
+        "train_index": 552,
+        "normalized_free_iou": 0.5628688964407083,
+        "transform": 6
+      },
+      {
+        "train_path": "maps_train/1497.png",
+        "train_index": 553,
+        "normalized_free_iou": 0.5628688964407083,
+        "transform": 4
+      },
+      {
+        "train_path": "maps_train/42.png",
+        "train_index": 3357,
+        "normalized_free_iou": 0.5457383966244725,
+        "transform": 1
+      }
+    ],
+    "nearest_used": {
+      "train_path": "maps_train/100.png",
+      "train_index": 2,
+      "normalized_free_iou": 0.4546401597360882,
+      "transform": 2
+    },
+    "flagged": false
+  },
+  {
+    "test_path": "maps_test/62.png",
+    "test_index": 59,
+    "nearest": [
+      {
+        "train_path": "maps_train/1374.png",
+        "train_index": 417,
+        "normalized_free_iou": 0.5432469304229195,
+        "transform": 1
+      },
+      {
+        "train_path": "maps_train/1375.png",
+        "train_index": 418,
+        "normalized_free_iou": 0.5432469304229195,
+        "transform": 3
+      },
+      {
+        "train_path": "maps_train/1376.png",
+        "train_index": 419,
+        "normalized_free_iou": 0.5432469304229195,
+        "transform": 5
+      },
+      {
+        "train_path": "maps_train/1377.png",
+        "train_index": 420,
+        "normalized_free_iou": 0.5432469304229195,
+        "transform": 7
+      },
+      {
+        "train_path": "maps_train/726.png",
+        "train_index": 3697,
+        "normalized_free_iou": 0.5328384279475983,
+        "transform": 6
+      }
+    ],
+    "nearest_used": {
+      "train_path": "maps_train/100.png",
+      "train_index": 2,
+      "normalized_free_iou": 0.4597925347991843,
+      "transform": 2
+    },
+    "flagged": false
+  },
+  {
+    "test_path": "maps_test/63.png",
+    "test_index": 60,
+    "nearest": [
+      {
+        "train_path": "maps_train/1722.png",
+        "train_index": 804,
+        "normalized_free_iou": 0.5132911940427742,
+        "transform": 1
+      },
+      {
+        "train_path": "maps_train/1723.png",
+        "train_index": 805,
+        "normalized_free_iou": 0.5132911940427742,
+        "transform": 3
+      },
+      {
+        "train_path": "maps_train/1724.png",
+        "train_index": 806,
+        "normalized_free_iou": 0.5132911940427742,
+        "transform": 5
+      },
+      {
+        "train_path": "maps_train/1725.png",
+        "train_index": 807,
+        "normalized_free_iou": 0.5132911940427742,
+        "transform": 7
+      },
+      {
+        "train_path": "maps_train/1358.png",
+        "train_index": 399,
+        "normalized_free_iou": 0.5083333333333333,
+        "transform": 6
+      }
+    ],
+    "nearest_used": {
+      "train_path": "maps_train/100.png",
+      "train_index": 2,
+      "normalized_free_iou": 0.4567890391709116,
+      "transform": 5
+    },
+    "flagged": false
+  },
+  {
+    "test_path": "maps_test/64.png",
+    "test_index": 61,
+    "nearest": [
+      {
+        "train_path": "maps_train/3640.png",
+        "train_index": 2935,
+        "normalized_free_iou": 0.6136681915787509,
+        "transform": 6
+      },
+      {
+        "train_path": "maps_train/3641.png",
+        "train_index": 2936,
+        "normalized_free_iou": 0.6136681915787509,
+        "transform": 4
+      },
+      {
+        "train_path": "maps_train/3642.png",
+        "train_index": 2937,
+        "normalized_free_iou": 0.6136681915787509,
+        "transform": 2
+      },
+      {
+        "train_path": "maps_train/3643.png",
+        "train_index": 2938,
+        "normalized_free_iou": 0.6136681915787509,
+        "transform": 0
+      },
+      {
+        "train_path": "maps_train/3301.png",
+        "train_index": 2559,
+        "normalized_free_iou": 0.56905633425587,
+        "transform": 1
+      }
+    ],
+    "nearest_used": {
+      "train_path": "maps_train/10.png",
+      "train_index": 1,
+      "normalized_free_iou": 0.4304775852249614,
+      "transform": 3
+    },
+    "flagged": false
+  },
+  {
+    "test_path": "maps_test/65.png",
+    "test_index": 62,
+    "nearest": [
+      {
+        "train_path": "maps_train/2430.png",
+        "train_index": 1591,
+        "normalized_free_iou": 0.564458446866485,
+        "transform": 1
+      },
+      {
+        "train_path": "maps_train/2431.png",
+        "train_index": 1592,
+        "normalized_free_iou": 0.564458446866485,
+        "transform": 3
+      },
+      {
+        "train_path": "maps_train/2432.png",
+        "train_index": 1593,
+        "normalized_free_iou": 0.564458446866485,
+        "transform": 5
+      },
+      {
+        "train_path": "maps_train/2433.png",
+        "train_index": 1594,
+        "normalized_free_iou": 0.564458446866485,
+        "transform": 7
+      },
+      {
+        "train_path": "maps_train/3736.png",
+        "train_index": 3041,
+        "normalized_free_iou": 0.5566944266495836,
+        "transform": 6
+      }
+    ],
+    "nearest_used": {
+      "train_path": "maps_train/1000.png",
+      "train_index": 3,
+      "normalized_free_iou": 0.47732779508480444,
+      "transform": 5
+    },
+    "flagged": false
+  },
+  {
+    "test_path": "maps_test/66.png",
+    "test_index": 63,
+    "nearest": [
+      {
+        "train_path": "maps_train/2002.png",
+        "train_index": 1116,
+        "normalized_free_iou": 0.5339814328253635,
+        "transform": 6
+      },
+      {
+        "train_path": "maps_train/2003.png",
+        "train_index": 1117,
+        "normalized_free_iou": 0.5339814328253635,
+        "transform": 4
+      },
+      {
+        "train_path": "maps_train/2004.png",
+        "train_index": 1118,
+        "normalized_free_iou": 0.5339814328253635,
+        "transform": 2
+      },
+      {
+        "train_path": "maps_train/2005.png",
+        "train_index": 1119,
+        "normalized_free_iou": 0.5339814328253635,
+        "transform": 0
+      },
+      {
+        "train_path": "maps_train/3653.png",
+        "train_index": 2949,
+        "normalized_free_iou": 0.5218598817416233,
+        "transform": 6
+      }
+    ],
+    "nearest_used": {
+      "train_path": "maps_train/100.png",
+      "train_index": 2,
+      "normalized_free_iou": 0.44429053761579085,
+      "transform": 2
+    },
+    "flagged": false
+  },
+  {
+    "test_path": "maps_test/67.png",
+    "test_index": 64,
+    "nearest": [
+      {
+        "train_path": "maps_train/3732.png",
+        "train_index": 3037,
+        "normalized_free_iou": 0.5279277684340975,
+        "transform": 4
+      },
+      {
+        "train_path": "maps_train/3733.png",
+        "train_index": 3038,
+        "normalized_free_iou": 0.5279277684340975,
+        "transform": 2
+      },
+      {
+        "train_path": "maps_train/3734.png",
+        "train_index": 3039,
+        "normalized_free_iou": 0.5279277684340975,
+        "transform": 0
+      },
+      {
+        "train_path": "maps_train/3735.png",
+        "train_index": 3040,
+        "normalized_free_iou": 0.5279277684340975,
+        "transform": 6
+      },
+      {
+        "train_path": "maps_train/1450.png",
+        "train_index": 502,
+        "normalized_free_iou": 0.5260767013191229,
+        "transform": 1
+      }
+    ],
+    "nearest_used": {
+      "train_path": "maps_train/10.png",
+      "train_index": 1,
+      "normalized_free_iou": 0.44878785336800603,
+      "transform": 2
+    },
+    "flagged": false
+  },
+  {
+    "test_path": "maps_test/68.png",
+    "test_index": 65,
+    "nearest": [
+      {
+        "train_path": "maps_train/3750.png",
+        "train_index": 3057,
+        "normalized_free_iou": 0.5581637976004173,
+        "transform": 1
+      },
+      {
+        "train_path": "maps_train/3751.png",
+        "train_index": 3058,
+        "normalized_free_iou": 0.5581637976004173,
+        "transform": 3
+      },
+      {
+        "train_path": "maps_train/3752.png",
+        "train_index": 3059,
+        "normalized_free_iou": 0.5581637976004173,
+        "transform": 5
+      },
+      {
+        "train_path": "maps_train/3753.png",
+        "train_index": 3060,
+        "normalized_free_iou": 0.5581637976004173,
+        "transform": 7
+      },
+      {
+        "train_path": "maps_train/94.png",
+        "train_index": 3934,
+        "normalized_free_iou": 0.5329257208956457,
+        "transform": 1
+      }
+    ],
+    "nearest_used": {
+      "train_path": "maps_train/1002.png",
+      "train_index": 5,
+      "normalized_free_iou": 0.46296914095079233,
+      "transform": 3
+    },
+    "flagged": false
+  },
+  {
+    "test_path": "maps_test/69.png",
+    "test_index": 66,
+    "nearest": [
+      {
+        "train_path": "maps_train/1026.png",
+        "train_index": 31,
+        "normalized_free_iou": 0.511773145413115,
+        "transform": 6
+      },
+      {
+        "train_path": "maps_train/1027.png",
+        "train_index": 32,
+        "normalized_free_iou": 0.511773145413115,
+        "transform": 4
+      },
+      {
+        "train_path": "maps_train/1028.png",
+        "train_index": 33,
+        "normalized_free_iou": 0.511773145413115,
+        "transform": 2
+      },
+      {
+        "train_path": "maps_train/1029.png",
+        "train_index": 34,
+        "normalized_free_iou": 0.511773145413115,
+        "transform": 0
+      },
+      {
+        "train_path": "maps_train/258.png",
+        "train_index": 1756,
+        "normalized_free_iou": 0.5077607181810555,
+        "transform": 1
+      }
+    ],
+    "nearest_used": {
+      "train_path": "maps_train/10.png",
+      "train_index": 1,
+      "normalized_free_iou": 0.4600641605659291,
+      "transform": 1
+    },
+    "flagged": false
+  },
+  {
+    "test_path": "maps_test/7.png",
+    "test_index": 67,
+    "nearest": [
+      {
+        "train_path": "maps_train/258.png",
+        "train_index": 1756,
+        "normalized_free_iou": 0.5436288088642659,
+        "transform": 5
+      },
+      {
+        "train_path": "maps_train/259.png",
+        "train_index": 1767,
+        "normalized_free_iou": 0.5436288088642659,
+        "transform": 7
+      },
+      {
+        "train_path": "maps_train/260.png",
+        "train_index": 1779,
+        "normalized_free_iou": 0.5436288088642659,
+        "transform": 1
+      },
+      {
+        "train_path": "maps_train/261.png",
+        "train_index": 1790,
+        "normalized_free_iou": 0.5436288088642659,
+        "transform": 3
+      },
+      {
+        "train_path": "maps_train/450.png",
+        "train_index": 3391,
+        "normalized_free_iou": 0.5252323460436029,
+        "transform": 3
+      }
+    ],
+    "nearest_used": {
+      "train_path": "maps_train/1.png",
+      "train_index": 0,
+      "normalized_free_iou": 0.4208981769675411,
+      "transform": 0
+    },
+    "flagged": false
+  },
+  {
+    "test_path": "maps_test/70.png",
+    "test_index": 68,
+    "nearest": [
+      {
+        "train_path": "maps_train/1290.png",
+        "train_index": 324,
+        "normalized_free_iou": 0.5302257199688662,
+        "transform": 6
+      },
+      {
+        "train_path": "maps_train/1291.png",
+        "train_index": 325,
+        "normalized_free_iou": 0.5302257199688662,
+        "transform": 4
+      },
+      {
+        "train_path": "maps_train/1292.png",
+        "train_index": 326,
+        "normalized_free_iou": 0.5302257199688662,
+        "transform": 2
+      },
+      {
+        "train_path": "maps_train/1293.png",
+        "train_index": 327,
+        "normalized_free_iou": 0.5302257199688662,
+        "transform": 0
+      },
+      {
+        "train_path": "maps_train/3838.png",
+        "train_index": 3154,
+        "normalized_free_iou": 0.5250043713936002,
+        "transform": 6
+      }
+    ],
+    "nearest_used": {
+      "train_path": "maps_train/10.png",
+      "train_index": 1,
+      "normalized_free_iou": 0.495930780433479,
+      "transform": 1
+    },
+    "flagged": false
+  },
+  {
+    "test_path": "maps_test/71.png",
+    "test_index": 69,
+    "nearest": [
+      {
+        "train_path": "maps_train/3367.png",
+        "train_index": 2631,
+        "normalized_free_iou": 0.5493138151875572,
+        "transform": 1
+      },
+      {
+        "train_path": "maps_train/3368.png",
+        "train_index": 2632,
+        "normalized_free_iou": 0.5493138151875572,
+        "transform": 3
+      },
+      {
+        "train_path": "maps_train/3369.png",
+        "train_index": 2633,
+        "normalized_free_iou": 0.5493138151875572,
+        "transform": 5
+      },
+      {
+        "train_path": "maps_train/3370.png",
+        "train_index": 2635,
+        "normalized_free_iou": 0.5493138151875572,
+        "transform": 7
+      },
+      {
+        "train_path": "maps_train/54.png",
+        "train_index": 3490,
+        "normalized_free_iou": 0.547945205479452,
+        "transform": 7
+      }
+    ],
+    "nearest_used": {
+      "train_path": "maps_train/100.png",
+      "train_index": 2,
+      "normalized_free_iou": 0.466625299175605,
+      "transform": 2
+    },
+    "flagged": false
+  },
+  {
+    "test_path": "maps_test/72.png",
+    "test_index": 70,
+    "nearest": [
+      {
+        "train_path": "maps_train/2786.png",
+        "train_index": 1985,
+        "normalized_free_iou": 0.5325870410776966,
+        "transform": 1
+      },
+      {
+        "train_path": "maps_train/2787.png",
+        "train_index": 1986,
+        "normalized_free_iou": 0.5325870410776966,
+        "transform": 3
+      },
+      {
+        "train_path": "maps_train/2788.png",
+        "train_index": 1987,
+        "normalized_free_iou": 0.5325870410776966,
+        "transform": 5
+      },
+      {
+        "train_path": "maps_train/2789.png",
+        "train_index": 1988,
+        "normalized_free_iou": 0.5325870410776966,
+        "transform": 7
+      },
+      {
+        "train_path": "maps_train/3719.png",
+        "train_index": 3022,
+        "normalized_free_iou": 0.5111048371917937,
+        "transform": 1
+      }
+    ],
+    "nearest_used": {
+      "train_path": "maps_train/10.png",
+      "train_index": 1,
+      "normalized_free_iou": 0.4509699234739277,
+      "transform": 1
+    },
+    "flagged": false
+  },
+  {
+    "test_path": "maps_test/73.png",
+    "test_index": 71,
+    "nearest": [
+      {
+        "train_path": "maps_train/2926.png",
+        "train_index": 2141,
+        "normalized_free_iou": 0.5617204301075269,
+        "transform": 1
+      },
+      {
+        "train_path": "maps_train/2927.png",
+        "train_index": 2142,
+        "normalized_free_iou": 0.5617204301075269,
+        "transform": 3
+      },
+      {
+        "train_path": "maps_train/2928.png",
+        "train_index": 2143,
+        "normalized_free_iou": 0.5617204301075269,
+        "transform": 5
+      },
+      {
+        "train_path": "maps_train/2929.png",
+        "train_index": 2144,
+        "normalized_free_iou": 0.5617204301075269,
+        "transform": 7
+      },
+      {
+        "train_path": "maps_train/1000.png",
+        "train_index": 3,
+        "normalized_free_iou": 0.5490535129231889,
+        "transform": 5
+      }
+    ],
+    "nearest_used": {
+      "train_path": "maps_train/1000.png",
+      "train_index": 3,
+      "normalized_free_iou": 0.5490535129231889,
+      "transform": 5
+    },
+    "flagged": false
+  },
+  {
+    "test_path": "maps_test/74.png",
+    "test_index": 72,
+    "nearest": [
+      {
+        "train_path": "maps_train/2298.png",
+        "train_index": 1443,
+        "normalized_free_iou": 0.5581375333505465,
+        "transform": 6
+      },
+      {
+        "train_path": "maps_train/2299.png",
+        "train_index": 1444,
+        "normalized_free_iou": 0.5581375333505465,
+        "transform": 4
+      },
+      {
+        "train_path": "maps_train/2300.png",
+        "train_index": 1447,
+        "normalized_free_iou": 0.5581375333505465,
+        "transform": 2
+      },
+      {
+        "train_path": "maps_train/2301.png",
+        "train_index": 1448,
+        "normalized_free_iou": 0.5581375333505465,
+        "transform": 0
+      },
+      {
+        "train_path": "maps_train/3446.png",
+        "train_index": 2719,
+        "normalized_free_iou": 0.5346160453530321,
+        "transform": 0
+      }
+    ],
+    "nearest_used": {
+      "train_path": "maps_train/1000.png",
+      "train_index": 3,
+      "normalized_free_iou": 0.4522856899633949,
+      "transform": 1
+    },
+    "flagged": false
+  },
+  {
+    "test_path": "maps_test/75.png",
+    "test_index": 73,
+    "nearest": [
+      {
+        "train_path": "maps_train/2606.png",
+        "train_index": 1786,
+        "normalized_free_iou": 0.6038338658146964,
+        "transform": 1
+      },
+      {
+        "train_path": "maps_train/2607.png",
+        "train_index": 1787,
+        "normalized_free_iou": 0.6038338658146964,
+        "transform": 3
+      },
+      {
+        "train_path": "maps_train/2608.png",
+        "train_index": 1788,
+        "normalized_free_iou": 0.6038338658146964,
+        "transform": 5
+      },
+      {
+        "train_path": "maps_train/2609.png",
+        "train_index": 1789,
+        "normalized_free_iou": 0.6038338658146964,
+        "transform": 7
+      },
+      {
+        "train_path": "maps_train/1586.png",
+        "train_index": 652,
+        "normalized_free_iou": 0.5648246546227418,
+        "transform": 1
+      }
+    ],
+    "nearest_used": {
+      "train_path": "maps_train/1002.png",
+      "train_index": 5,
+      "normalized_free_iou": 0.4830471541880938,
+      "transform": 0
+    },
+    "flagged": false
+  },
+  {
+    "test_path": "maps_test/76.png",
+    "test_index": 74,
+    "nearest": [
+      {
+        "train_path": "maps_train/3820.png",
+        "train_index": 3135,
+        "normalized_free_iou": 0.5738691688058777,
+        "transform": 6
+      },
+      {
+        "train_path": "maps_train/3821.png",
+        "train_index": 3136,
+        "normalized_free_iou": 0.5738691688058777,
+        "transform": 4
+      },
+      {
+        "train_path": "maps_train/3822.png",
+        "train_index": 3137,
+        "normalized_free_iou": 0.5738691688058777,
+        "transform": 2
+      },
+      {
+        "train_path": "maps_train/3823.png",
+        "train_index": 3138,
+        "normalized_free_iou": 0.5738691688058777,
+        "transform": 0
+      },
+      {
+        "train_path": "maps_train/3530.png",
+        "train_index": 2813,
+        "normalized_free_iou": 0.5443927211172239,
+        "transform": 6
+      }
+    ],
+    "nearest_used": {
+      "train_path": "maps_train/1000.png",
+      "train_index": 3,
+      "normalized_free_iou": 0.4453434326045791,
+      "transform": 2
+    },
+    "flagged": false
+  },
+  {
+    "test_path": "maps_test/77.png",
+    "test_index": 75,
+    "nearest": [
+      {
+        "train_path": "maps_train/3736.png",
+        "train_index": 3041,
+        "normalized_free_iou": 0.5556235252993096,
+        "transform": 2
+      },
+      {
+        "train_path": "maps_train/3738.png",
+        "train_index": 3043,
+        "normalized_free_iou": 0.5556235252993096,
+        "transform": 0
+      },
+      {
+        "train_path": "maps_train/3739.png",
+        "train_index": 3044,
+        "normalized_free_iou": 0.5556235252993096,
+        "transform": 6
+      },
+      {
+        "train_path": "maps_train/3740.png",
+        "train_index": 3046,
+        "normalized_free_iou": 0.5556235252993096,
+        "transform": 4
+      },
+      {
+        "train_path": "maps_train/1174.png",
+        "train_index": 195,
+        "normalized_free_iou": 0.5526690955171868,
+        "transform": 6
+      }
+    ],
+    "nearest_used": {
+      "train_path": "maps_train/100.png",
+      "train_index": 2,
+      "normalized_free_iou": 0.45348262802568745,
+      "transform": 3
+    },
+    "flagged": false
+  },
+  {
+    "test_path": "maps_test/78.png",
+    "test_index": 76,
+    "nearest": [
+      {
+        "train_path": "maps_train/1670.png",
+        "train_index": 746,
+        "normalized_free_iou": 0.5470799565544323,
+        "transform": 1
+      },
+      {
+        "train_path": "maps_train/1671.png",
+        "train_index": 747,
+        "normalized_free_iou": 0.5470799565544323,
+        "transform": 3
+      },
+      {
+        "train_path": "maps_train/1672.png",
+        "train_index": 748,
+        "normalized_free_iou": 0.5470799565544323,
+        "transform": 5
+      },
+      {
+        "train_path": "maps_train/1673.png",
+        "train_index": 749,
+        "normalized_free_iou": 0.5470799565544323,
+        "transform": 7
+      },
+      {
+        "train_path": "maps_train/1446.png",
+        "train_index": 497,
+        "normalized_free_iou": 0.5312473925740508,
+        "transform": 6
+      }
+    ],
+    "nearest_used": {
+      "train_path": "maps_train/1002.png",
+      "train_index": 5,
+      "normalized_free_iou": 0.4758870134343782,
+      "transform": 1
+    },
+    "flagged": false
+  },
+  {
+    "test_path": "maps_test/79.png",
+    "test_index": 77,
+    "nearest": [
+      {
+        "train_path": "maps_train/86.png",
+        "train_index": 3845,
+        "normalized_free_iou": 0.5655806182121972,
+        "transform": 1
+      },
+      {
+        "train_path": "maps_train/87.png",
+        "train_index": 3856,
+        "normalized_free_iou": 0.5655806182121972,
+        "transform": 3
+      },
+      {
+        "train_path": "maps_train/88.png",
+        "train_index": 3867,
+        "normalized_free_iou": 0.5655806182121972,
+        "transform": 5
+      },
+      {
+        "train_path": "maps_train/89.png",
+        "train_index": 3878,
+        "normalized_free_iou": 0.5655806182121972,
+        "transform": 7
+      },
+      {
+        "train_path": "maps_train/42.png",
+        "train_index": 3357,
+        "normalized_free_iou": 0.5546075085324232,
+        "transform": 1
+      }
+    ],
+    "nearest_used": {
+      "train_path": "maps_train/1000.png",
+      "train_index": 3,
+      "normalized_free_iou": 0.44239818270322895,
+      "transform": 0
+    },
+    "flagged": false
+  },
+  {
+    "test_path": "maps_test/8.png",
+    "test_index": 78,
+    "nearest": [
+      {
+        "train_path": "maps_train/1226.png",
+        "train_index": 253,
+        "normalized_free_iou": 0.5389766483516484,
+        "transform": 6
+      },
+      {
+        "train_path": "maps_train/1227.png",
+        "train_index": 254,
+        "normalized_free_iou": 0.5389766483516484,
+        "transform": 4
+      },
+      {
+        "train_path": "maps_train/1228.png",
+        "train_index": 255,
+        "normalized_free_iou": 0.5389766483516484,
+        "transform": 2
+      },
+      {
+        "train_path": "maps_train/1229.png",
+        "train_index": 256,
+        "normalized_free_iou": 0.5389766483516484,
+        "transform": 0
+      },
+      {
+        "train_path": "maps_train/58.png",
+        "train_index": 3534,
+        "normalized_free_iou": 0.5254106776180698,
+        "transform": 6
+      }
+    ],
+    "nearest_used": {
+      "train_path": "maps_train/1002.png",
+      "train_index": 5,
+      "normalized_free_iou": 0.4459760273972603,
+      "transform": 1
+    },
+    "flagged": false
+  },
+  {
+    "test_path": "maps_test/80.png",
+    "test_index": 79,
+    "nearest": [
+      {
+        "train_path": "maps_train/82.png",
+        "train_index": 3801,
+        "normalized_free_iou": 0.5426867545511613,
+        "transform": 1
+      },
+      {
+        "train_path": "maps_train/83.png",
+        "train_index": 3812,
+        "normalized_free_iou": 0.5426867545511613,
+        "transform": 3
+      },
+      {
+        "train_path": "maps_train/84.png",
+        "train_index": 3823,
+        "normalized_free_iou": 0.5426867545511613,
+        "transform": 5
+      },
+      {
+        "train_path": "maps_train/85.png",
+        "train_index": 3834,
+        "normalized_free_iou": 0.5426867545511613,
+        "transform": 7
+      },
+      {
+        "train_path": "maps_train/3288.png",
+        "train_index": 2543,
+        "normalized_free_iou": 0.5401073936389922,
+        "transform": 1
+      }
+    ],
+    "nearest_used": {
+      "train_path": "maps_train/100.png",
+      "train_index": 2,
+      "normalized_free_iou": 0.42832240391798787,
+      "transform": 2
+    },
+    "flagged": false
+  },
+  {
+    "test_path": "maps_test/81.png",
+    "test_index": 80,
+    "nearest": [
+      {
+        "train_path": "maps_train/2842.png",
+        "train_index": 2048,
+        "normalized_free_iou": 0.51058843950703,
+        "transform": 2
+      },
+      {
+        "train_path": "maps_train/2843.png",
+        "train_index": 2049,
+        "normalized_free_iou": 0.51058843950703,
+        "transform": 0
+      },
+      {
+        "train_path": "maps_train/2844.png",
+        "train_index": 2050,
+        "normalized_free_iou": 0.51058843950703,
+        "transform": 6
+      },
+      {
+        "train_path": "maps_train/2845.png",
+        "train_index": 2051,
+        "normalized_free_iou": 0.51058843950703,
+        "transform": 4
+      },
+      {
+        "train_path": "maps_train/1390.png",
+        "train_index": 435,
+        "normalized_free_iou": 0.5065169276170178,
+        "transform": 2
+      }
+    ],
+    "nearest_used": {
+      "train_path": "maps_train/1000.png",
+      "train_index": 3,
+      "normalized_free_iou": 0.45055042613636365,
+      "transform": 6
+    },
+    "flagged": false
+  },
+  {
+    "test_path": "maps_test/82.png",
+    "test_index": 81,
+    "nearest": [
+      {
+        "train_path": "maps_train/1306.png",
+        "train_index": 342,
+        "normalized_free_iou": 0.5203728362183755,
+        "transform": 4
+      },
+      {
+        "train_path": "maps_train/1307.png",
+        "train_index": 343,
+        "normalized_free_iou": 0.5203728362183755,
+        "transform": 2
+      },
+      {
+        "train_path": "maps_train/1308.png",
+        "train_index": 344,
+        "normalized_free_iou": 0.5203728362183755,
+        "transform": 0
+      },
+      {
+        "train_path": "maps_train/1309.png",
+        "train_index": 345,
+        "normalized_free_iou": 0.5203728362183755,
+        "transform": 6
+      },
+      {
+        "train_path": "maps_train/1562.png",
+        "train_index": 626,
+        "normalized_free_iou": 0.5129488950276243,
+        "transform": 6
+      }
+    ],
+    "nearest_used": {
+      "train_path": "maps_train/10.png",
+      "train_index": 1,
+      "normalized_free_iou": 0.44163197335553706,
+      "transform": 0
+    },
+    "flagged": false
+  },
+  {
+    "test_path": "maps_test/83.png",
+    "test_index": 82,
+    "nearest": [
+      {
+        "train_path": "maps_train/3855.png",
+        "train_index": 3173,
+        "normalized_free_iou": 0.5667937314697162,
+        "transform": 6
+      },
+      {
+        "train_path": "maps_train/3857.png",
+        "train_index": 3175,
+        "normalized_free_iou": 0.5667937314697162,
+        "transform": 4
+      },
+      {
+        "train_path": "maps_train/3858.png",
+        "train_index": 3176,
+        "normalized_free_iou": 0.5667937314697162,
+        "transform": 2
+      },
+      {
+        "train_path": "maps_train/3859.png",
+        "train_index": 3177,
+        "normalized_free_iou": 0.5667937314697162,
+        "transform": 0
+      },
+      {
+        "train_path": "maps_train/1326.png",
+        "train_index": 364,
+        "normalized_free_iou": 0.5398873768183952,
+        "transform": 1
+      }
+    ],
+    "nearest_used": {
+      "train_path": "maps_train/10.png",
+      "train_index": 1,
+      "normalized_free_iou": 0.46847409953902647,
+      "transform": 5
+    },
+    "flagged": false
+  },
+  {
+    "test_path": "maps_test/84.png",
+    "test_index": 83,
+    "nearest": [
+      {
+        "train_path": "maps_train/1722.png",
+        "train_index": 804,
+        "normalized_free_iou": 0.5390469287914478,
+        "transform": 6
+      },
+      {
+        "train_path": "maps_train/1723.png",
+        "train_index": 805,
+        "normalized_free_iou": 0.5390469287914478,
+        "transform": 4
+      },
+      {
+        "train_path": "maps_train/1724.png",
+        "train_index": 806,
+        "normalized_free_iou": 0.5390469287914478,
+        "transform": 2
+      },
+      {
+        "train_path": "maps_train/1725.png",
+        "train_index": 807,
+        "normalized_free_iou": 0.5390469287914478,
+        "transform": 0
+      },
+      {
+        "train_path": "maps_train/1666.png",
+        "train_index": 741,
+        "normalized_free_iou": 0.5319168092194112,
+        "transform": 6
+      }
+    ],
+    "nearest_used": {
+      "train_path": "maps_train/10.png",
+      "train_index": 1,
+      "normalized_free_iou": 0.4504275675218017,
+      "transform": 6
+    },
+    "flagged": false
+  },
+  {
+    "test_path": "maps_test/85.png",
+    "test_index": 84,
+    "nearest": [
+      {
+        "train_path": "maps_train/1702.png",
+        "train_index": 782,
+        "normalized_free_iou": 0.5650898097101191,
+        "transform": 6
+      },
+      {
+        "train_path": "maps_train/1703.png",
+        "train_index": 783,
+        "normalized_free_iou": 0.5650898097101191,
+        "transform": 4
+      },
+      {
+        "train_path": "maps_train/1704.png",
+        "train_index": 784,
+        "normalized_free_iou": 0.5650898097101191,
+        "transform": 2
+      },
+      {
+        "train_path": "maps_train/1705.png",
+        "train_index": 785,
+        "normalized_free_iou": 0.5650898097101191,
+        "transform": 0
+      },
+      {
+        "train_path": "maps_train/1874.png",
+        "train_index": 972,
+        "normalized_free_iou": 0.5491269220745374,
+        "transform": 1
+      }
+    ],
+    "nearest_used": {
+      "train_path": "maps_train/1002.png",
+      "train_index": 5,
+      "normalized_free_iou": 0.4640743871513102,
+      "transform": 0
+    },
+    "flagged": false
+  },
+  {
+    "test_path": "maps_test/86.png",
+    "test_index": 85,
+    "nearest": [
+      {
+        "train_path": "maps_train/2622.png",
+        "train_index": 1804,
+        "normalized_free_iou": 0.5909445069690936,
+        "transform": 6
+      },
+      {
+        "train_path": "maps_train/2623.png",
+        "train_index": 1805,
+        "normalized_free_iou": 0.5909445069690936,
+        "transform": 4
+      },
+      {
+        "train_path": "maps_train/2624.png",
+        "train_index": 1806,
+        "normalized_free_iou": 0.5909445069690936,
+        "transform": 2
+      },
+      {
+        "train_path": "maps_train/2625.png",
+        "train_index": 1807,
+        "normalized_free_iou": 0.5909445069690936,
+        "transform": 0
+      },
+      {
+        "train_path": "maps_train/3881.png",
+        "train_index": 3202,
+        "normalized_free_iou": 0.568326626425218,
+        "transform": 6
+      }
+    ],
+    "nearest_used": {
+      "train_path": "maps_train/100.png",
+      "train_index": 2,
+      "normalized_free_iou": 0.44521812080536916,
+      "transform": 3
+    },
+    "flagged": false
+  },
+  {
+    "test_path": "maps_test/87.png",
+    "test_index": 86,
+    "nearest": [
+      {
+        "train_path": "maps_train/3679.png",
+        "train_index": 2977,
+        "normalized_free_iou": 0.5285817005213015,
+        "transform": 1
+      },
+      {
+        "train_path": "maps_train/3680.png",
+        "train_index": 2979,
+        "normalized_free_iou": 0.5285817005213015,
+        "transform": 3
+      },
+      {
+        "train_path": "maps_train/3681.png",
+        "train_index": 2980,
+        "normalized_free_iou": 0.5285817005213015,
+        "transform": 5
+      },
+      {
+        "train_path": "maps_train/3683.png",
+        "train_index": 2982,
+        "normalized_free_iou": 0.5285817005213015,
+        "transform": 7
+      },
+      {
+        "train_path": "maps_train/3270.png",
+        "train_index": 2524,
+        "normalized_free_iou": 0.5276996857946089,
+        "transform": 1
+      }
+    ],
+    "nearest_used": {
+      "train_path": "maps_train/1000.png",
+      "train_index": 3,
+      "normalized_free_iou": 0.47916482349818634,
+      "transform": 2
+    },
+    "flagged": false
+  },
+  {
+    "test_path": "maps_test/88.png",
+    "test_index": 87,
+    "nearest": [
+      {
+        "train_path": "maps_train/814.png",
+        "train_index": 3795,
+        "normalized_free_iou": 0.5591460456089277,
+        "transform": 6
+      },
+      {
+        "train_path": "maps_train/815.png",
+        "train_index": 3796,
+        "normalized_free_iou": 0.5591460456089277,
+        "transform": 4
+      },
+      {
+        "train_path": "maps_train/816.png",
+        "train_index": 3797,
+        "normalized_free_iou": 0.5591460456089277,
+        "transform": 2
+      },
+      {
+        "train_path": "maps_train/817.png",
+        "train_index": 3798,
+        "normalized_free_iou": 0.5591460456089277,
+        "transform": 0
+      },
+      {
+        "train_path": "maps_train/3363.png",
+        "train_index": 2627,
+        "normalized_free_iou": 0.5306630893062476,
+        "transform": 1
+      }
+    ],
+    "nearest_used": {
+      "train_path": "maps_train/1002.png",
+      "train_index": 5,
+      "normalized_free_iou": 0.39590264402031167,
+      "transform": 6
+    },
+    "flagged": false
+  },
+  {
+    "test_path": "maps_test/89.png",
+    "test_index": 88,
+    "nearest": [
+      {
+        "train_path": "maps_train/174.png",
+        "train_index": 823,
+        "normalized_free_iou": 0.5336138136558857,
+        "transform": 1
+      },
+      {
+        "train_path": "maps_train/175.png",
+        "train_index": 834,
+        "normalized_free_iou": 0.5336138136558857,
+        "transform": 3
+      },
+      {
+        "train_path": "maps_train/176.png",
+        "train_index": 845,
+        "normalized_free_iou": 0.5336138136558857,
+        "transform": 5
+      },
+      {
+        "train_path": "maps_train/177.png",
+        "train_index": 856,
+        "normalized_free_iou": 0.5336138136558857,
+        "transform": 7
+      },
+      {
+        "train_path": "maps_train/1350.png",
+        "train_index": 391,
+        "normalized_free_iou": 0.5222043873729267,
+        "transform": 2
+      }
+    ],
+    "nearest_used": {
+      "train_path": "maps_train/1002.png",
+      "train_index": 5,
+      "normalized_free_iou": 0.4569645488428534,
+      "transform": 7
+    },
+    "flagged": false
+  },
+  {
+    "test_path": "maps_test/9.png",
+    "test_index": 89,
+    "nearest": [
+      {
+        "train_path": "maps_train/1618.png",
+        "train_index": 688,
+        "normalized_free_iou": 0.5685241659735699,
+        "transform": 1
+      },
+      {
+        "train_path": "maps_train/1619.png",
+        "train_index": 689,
+        "normalized_free_iou": 0.5685241659735699,
+        "transform": 3
+      },
+      {
+        "train_path": "maps_train/1620.png",
+        "train_index": 691,
+        "normalized_free_iou": 0.5685241659735699,
+        "transform": 5
+      },
+      {
+        "train_path": "maps_train/1621.png",
+        "train_index": 692,
+        "normalized_free_iou": 0.5685241659735699,
+        "transform": 7
+      },
+      {
+        "train_path": "maps_train/3802.png",
+        "train_index": 3115,
+        "normalized_free_iou": 0.5665543750539863,
+        "transform": 7
+      }
+    ],
+    "nearest_used": {
+      "train_path": "maps_train/1002.png",
+      "train_index": 5,
+      "normalized_free_iou": 0.47707711224310556,
+      "transform": 6
+    },
+    "flagged": false
+  },
+  {
+    "test_path": "maps_test/90.png",
+    "test_index": 90,
+    "nearest": [
+      {
+        "train_path": "maps_train/3710.png",
+        "train_index": 3013,
+        "normalized_free_iou": 0.5448824113945014,
+        "transform": 6
+      },
+      {
+        "train_path": "maps_train/3711.png",
+        "train_index": 3014,
+        "normalized_free_iou": 0.5448824113945014,
+        "transform": 4
+      },
+      {
+        "train_path": "maps_train/3712.png",
+        "train_index": 3015,
+        "normalized_free_iou": 0.5448824113945014,
+        "transform": 2
+      },
+      {
+        "train_path": "maps_train/3713.png",
+        "train_index": 3016,
+        "normalized_free_iou": 0.5448824113945014,
+        "transform": 0
+      },
+      {
+        "train_path": "maps_train/634.png",
+        "train_index": 3595,
+        "normalized_free_iou": 0.5311636740331491,
+        "transform": 1
+      }
+    ],
+    "nearest_used": {
+      "train_path": "maps_train/10.png",
+      "train_index": 1,
+      "normalized_free_iou": 0.4447128936135943,
+      "transform": 0
+    },
+    "flagged": false
+  },
+  {
+    "test_path": "maps_test/91.png",
+    "test_index": 91,
+    "nearest": [
+      {
+        "train_path": "maps_train/1734.png",
+        "train_index": 817,
+        "normalized_free_iou": 0.5687026152142431,
+        "transform": 1
+      },
+      {
+        "train_path": "maps_train/1735.png",
+        "train_index": 818,
+        "normalized_free_iou": 0.5687026152142431,
+        "transform": 3
+      },
+      {
+        "train_path": "maps_train/1736.png",
+        "train_index": 819,
+        "normalized_free_iou": 0.5687026152142431,
+        "transform": 5
+      },
+      {
+        "train_path": "maps_train/1737.png",
+        "train_index": 820,
+        "normalized_free_iou": 0.5687026152142431,
+        "transform": 7
+      },
+      {
+        "train_path": "maps_train/2354.png",
+        "train_index": 1506,
+        "normalized_free_iou": 0.5599629442479367,
+        "transform": 1
+      }
+    ],
+    "nearest_used": {
+      "train_path": "maps_train/10.png",
+      "train_index": 1,
+      "normalized_free_iou": 0.5045112159589438,
+      "transform": 6
+    },
+    "flagged": false
+  },
+  {
+    "test_path": "maps_test/92.png",
+    "test_index": 92,
+    "nearest": [
+      {
+        "train_path": "maps_train/3292.png",
+        "train_index": 2548,
+        "normalized_free_iou": 0.5454313207868517,
+        "transform": 0
+      },
+      {
+        "train_path": "maps_train/3293.png",
+        "train_index": 2549,
+        "normalized_free_iou": 0.5454313207868517,
+        "transform": 6
+      },
+      {
+        "train_path": "maps_train/3294.png",
+        "train_index": 2550,
+        "normalized_free_iou": 0.5454313207868517,
+        "transform": 4
+      },
+      {
+        "train_path": "maps_train/3295.png",
+        "train_index": 2551,
+        "normalized_free_iou": 0.5454313207868517,
+        "transform": 2
+      },
+      {
+        "train_path": "maps_train/1562.png",
+        "train_index": 626,
+        "normalized_free_iou": 0.5447640180933686,
+        "transform": 1
+      }
+    ],
+    "nearest_used": {
+      "train_path": "maps_train/100.png",
+      "train_index": 2,
+      "normalized_free_iou": 0.4972905747534867,
+      "transform": 3
+    },
+    "flagged": false
+  },
+  {
+    "test_path": "maps_test/93.png",
+    "test_index": 93,
+    "nearest": [
+      {
+        "train_path": "maps_train/1170.png",
+        "train_index": 191,
+        "normalized_free_iou": 0.5144927536231884,
+        "transform": 7
+      },
+      {
+        "train_path": "maps_train/1171.png",
+        "train_index": 192,
+        "normalized_free_iou": 0.5144927536231884,
+        "transform": 1
+      },
+      {
+        "train_path": "maps_train/1172.png",
+        "train_index": 193,
+        "normalized_free_iou": 0.5144927536231884,
+        "transform": 3
+      },
+      {
+        "train_path": "maps_train/1173.png",
+        "train_index": 194,
+        "normalized_free_iou": 0.5144927536231884,
+        "transform": 5
+      },
+      {
+        "train_path": "maps_train/1494.png",
+        "train_index": 550,
+        "normalized_free_iou": 0.5022477971587844,
+        "transform": 6
+      }
+    ],
+    "nearest_used": {
+      "train_path": "maps_train/1000.png",
+      "train_index": 3,
+      "normalized_free_iou": 0.4381992541289291,
+      "transform": 2
+    },
+    "flagged": false
+  },
+  {
+    "test_path": "maps_test/94.png",
+    "test_index": 94,
+    "nearest": [
+      {
+        "train_path": "maps_train/2890.png",
+        "train_index": 2101,
+        "normalized_free_iou": 0.5820017559262511,
+        "transform": 1
+      },
+      {
+        "train_path": "maps_train/2891.png",
+        "train_index": 2102,
+        "normalized_free_iou": 0.5820017559262511,
+        "transform": 3
+      },
+      {
+        "train_path": "maps_train/2892.png",
+        "train_index": 2103,
+        "normalized_free_iou": 0.5820017559262511,
+        "transform": 5
+      },
+      {
+        "train_path": "maps_train/2893.png",
+        "train_index": 2104,
+        "normalized_free_iou": 0.5820017559262511,
+        "transform": 7
+      },
+      {
+        "train_path": "maps_train/2430.png",
+        "train_index": 1591,
+        "normalized_free_iou": 0.5605904565739788,
+        "transform": 6
+      }
+    ],
+    "nearest_used": {
+      "train_path": "maps_train/10.png",
+      "train_index": 1,
+      "normalized_free_iou": 0.47080322285904147,
+      "transform": 5
+    },
+    "flagged": false
+  },
+  {
+    "test_path": "maps_test/95.png",
+    "test_index": 95,
+    "nearest": [
+      {
+        "train_path": "maps_train/1718.png",
+        "train_index": 799,
+        "normalized_free_iou": 0.5414768413059985,
+        "transform": 6
+      },
+      {
+        "train_path": "maps_train/1719.png",
+        "train_index": 800,
+        "normalized_free_iou": 0.5414768413059985,
+        "transform": 4
+      },
+      {
+        "train_path": "maps_train/1720.png",
+        "train_index": 802,
+        "normalized_free_iou": 0.5414768413059985,
+        "transform": 2
+      },
+      {
+        "train_path": "maps_train/1721.png",
+        "train_index": 803,
+        "normalized_free_iou": 0.5414768413059985,
+        "transform": 0
+      },
+      {
+        "train_path": "maps_train/1014.png",
+        "train_index": 18,
+        "normalized_free_iou": 0.5335049177314092,
+        "transform": 1
+      }
+    ],
+    "nearest_used": {
+      "train_path": "maps_train/1000.png",
+      "train_index": 3,
+      "normalized_free_iou": 0.4447890818858561,
+      "transform": 7
+    },
+    "flagged": false
+  },
+  {
+    "test_path": "maps_test/96.png",
+    "test_index": 96,
+    "nearest": [
+      {
+        "train_path": "maps_train/650.png",
+        "train_index": 3613,
+        "normalized_free_iou": 0.5332971407889975,
+        "transform": 1
+      },
+      {
+        "train_path": "maps_train/651.png",
+        "train_index": 3614,
+        "normalized_free_iou": 0.5332971407889975,
+        "transform": 3
+      },
+      {
+        "train_path": "maps_train/652.png",
+        "train_index": 3615,
+        "normalized_free_iou": 0.5332971407889975,
+        "transform": 5
+      },
+      {
+        "train_path": "maps_train/653.png",
+        "train_index": 3616,
+        "normalized_free_iou": 0.5332971407889975,
+        "transform": 7
+      },
+      {
+        "train_path": "maps_train/498.png",
+        "train_index": 3443,
+        "normalized_free_iou": 0.5242762501134404,
+        "transform": 1
+      }
+    ],
+    "nearest_used": {
+      "train_path": "maps_train/1.png",
+      "train_index": 0,
+      "normalized_free_iou": 0.40490134246328496,
+      "transform": 7
+    },
+    "flagged": false
+  },
+  {
+    "test_path": "maps_test/97.png",
+    "test_index": 97,
+    "nearest": [
+      {
+        "train_path": "maps_train/3864.png",
+        "train_index": 3183,
+        "normalized_free_iou": 0.5094662897284331,
+        "transform": 6
+      },
+      {
+        "train_path": "maps_train/3866.png",
+        "train_index": 3185,
+        "normalized_free_iou": 0.5094662897284331,
+        "transform": 4
+      },
+      {
+        "train_path": "maps_train/3867.png",
+        "train_index": 3186,
+        "normalized_free_iou": 0.5094662897284331,
+        "transform": 2
+      },
+      {
+        "train_path": "maps_train/3870.png",
+        "train_index": 3190,
+        "normalized_free_iou": 0.5094662897284331,
+        "transform": 0
+      },
+      {
+        "train_path": "maps_train/1446.png",
+        "train_index": 497,
+        "normalized_free_iou": 0.5083193277310925,
+        "transform": 1
+      }
+    ],
+    "nearest_used": {
+      "train_path": "maps_train/10.png",
+      "train_index": 1,
+      "normalized_free_iou": 0.43520580714344637,
+      "transform": 1
+    },
+    "flagged": false
+  },
+  {
+    "test_path": "maps_test/98.png",
+    "test_index": 98,
+    "nearest": [
+      {
+        "train_path": "maps_train/3266.png",
+        "train_index": 2519,
+        "normalized_free_iou": 0.5436537050623624,
+        "transform": 1
+      },
+      {
+        "train_path": "maps_train/3267.png",
+        "train_index": 2520,
+        "normalized_free_iou": 0.5436537050623624,
+        "transform": 3
+      },
+      {
+        "train_path": "maps_train/3268.png",
+        "train_index": 2521,
+        "normalized_free_iou": 0.5436537050623624,
+        "transform": 5
+      },
+      {
+        "train_path": "maps_train/3269.png",
+        "train_index": 2522,
+        "normalized_free_iou": 0.5436537050623624,
+        "transform": 7
+      },
+      {
+        "train_path": "maps_train/670.png",
+        "train_index": 3635,
+        "normalized_free_iou": 0.5299880963281751,
+        "transform": 1
+      }
+    ],
+    "nearest_used": {
+      "train_path": "maps_train/100.png",
+      "train_index": 2,
+      "normalized_free_iou": 0.43655778894472363,
+      "transform": 4
+    },
+    "flagged": false
+  },
+  {
+    "test_path": "maps_test/99.png",
+    "test_index": 99,
+    "nearest": [
+      {
+        "train_path": "maps_train/3142.png",
+        "train_index": 2382,
+        "normalized_free_iou": 0.5809372118367004,
+        "transform": 1
+      },
+      {
+        "train_path": "maps_train/3144.png",
+        "train_index": 2384,
+        "normalized_free_iou": 0.5809372118367004,
+        "transform": 3
+      },
+      {
+        "train_path": "maps_train/3145.png",
+        "train_index": 2385,
+        "normalized_free_iou": 0.5809372118367004,
+        "transform": 5
+      },
+      {
+        "train_path": "maps_train/3146.png",
+        "train_index": 2386,
+        "normalized_free_iou": 0.5809372118367004,
+        "transform": 7
+      },
+      {
+        "train_path": "maps_train/2842.png",
+        "train_index": 2048,
+        "normalized_free_iou": 0.5684040472748916,
+        "transform": 6
+      }
+    ],
+    "nearest_used": {
+      "train_path": "maps_train/1000.png",
+      "train_index": 3,
+      "normalized_free_iou": 0.4958258025647646,
+      "transform": 2
+    },
+    "flagged": false
+  }
+]

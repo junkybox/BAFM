@@ -1,0 +1,59 @@
+{
+  "frozen_at": "2026-12-15T20:00:58.690581+09:00",
+  "candidate": "defer_bounded",
+  "development_distance95_m": {
+    "static": 475.55633209600876,
+    "selective": 489.34948749265936,
+    "transit": 476.74657769519183,
+    "local_gain": 482.9673059508271,
+    "defer": 485.7195554225054,
+    "defer_upper": 477.42191468017467,
+    "defer_bounded": 460.19711858884705
+  },
+  "holdout_configs": [
+    "classical",
+    "static",
+    "rerank",
+    "bafm",
+    "cf_interval",
+    "dare",
+    "defer",
+    "defer_geo",
+    "defer_bounded"
+  ],
+  "primary_references": [
+    "classical",
+    "static",
+    "rerank",
+    "bafm",
+    "cf_interval",
+    "dare"
+  ],
+  "ablations": [
+    "defer",
+    "defer_geo"
+  ],
+  "implementation_sha256": {
+    "bafm/selective.py": "e6ee63a25f56c7775c1a4d02558ef88c90d38db6b0a9ec82e0fbc0d72614b978",
+    "bafm/flow.py": "4f47b95252498ca8c0f8bca289b9fdaa7e9a85d6b8fb8f89b0febe1ea16420ef",
+    "bafm/config.py": "aa6087e80f73492eaee38cd40a3ed3fa94b030ea66636f8ba29ccf60d48cca7d",
+    "bafm/belief.py": "df59c2fc7fe73413a9c6abe052eb63bb00d0fb645c435d06d78a4e6a12eb106e",
+    "bafm/runner.py": "bdd92c5eef3aa440f74668161f915b6aba7199d38b446ccd630c65dbc418b2e1",
+    "bafm/counterfactual_policy.py": "2f2ad9b9ab4bcb45024710c721c8575bb782d2fc798365026b39c0b8018fb1d1",
+    "bafm/counterfactual.py": "79f9020de18a99d2ca27dc599f15aa8ca7002e4d166bab5d727a750bb76b2398",
+    "bafm/counterfactual_predictor.py": "b93b4925831b11b8d41d7aa397b632eed9261af32b5b2940c410171906de5b58",
+    "parameter.py": "f5a2c19f512a97872e9fd98fe4c62303ba078eea5ef390a177927b9e6459a70d",
+    "runs/bafm/validation/2026-12-15/selective_01/evaluate.py": "ef4a6b2e2582e0d0ee083c4d0ccbd09a697a32b5b1b5b88bb94ae2abb7640636",
+    "runs/bafm/validation/2026-12-15/selective_01/design.json": "fe0d1bfee0bb5a85702fde4879d76234f77db776a7cf57196245f607e1a51efb",
+    "bafm/configs/classical.json": "98467fd9b4e67691f71f3185dec89806383fa8772e4ecc973c313de183045de8",
+    "bafm/configs/static.json": "47ec82664da32bb688cd07c80655d7665076f6fa8619acb356797f5115877247",
+    "bafm/configs/rerank.json": "79dde0a9434d15fc2222bf0a27db2d1d15591da942af94ca62fb19d07d294d7f",
+    "bafm/configs/bafm.json": "9f712de2a23d2213c046d5fe69f992abec0bf17f16ff098ae2d8a970e28dbdb4",
+    "bafm/configs/cf_interval.json": "f5f31c22adc55a9a8aa068cb1a85e80250ee9866ce04954d39d6f4fb60da5404",
+    "bafm/configs/dare.json": "ab2922764d7bdf369374ad9d81ba09f4e0bc9c5f2dd963bdceb47d6aad89ca73",
+    "bafm/configs/defer.json": "d88ec5f2013abf2dbb13f2c7d8236fde8aa3b6eb7afbea2e780770220ceae519",
+    "bafm/configs/defer_geo.json": "9859614f804498eb98afa6c8fa57eab37ab8b675f614e84539c94a5a846de1a0",
+    "bafm/configs/defer_bounded.json": "510dd16d3d6bf54ecc61d25b17c796a78b6e7780e3fbd2b9491c7cc87cdfa06c"
+  },
+  "selection_note": "6개 개발 지도에서 추가 변형을 설계하고 최소 평균 거리로 선택했다. DARE는 병렬로 먼저 평가했으며 이 시점까지 holdout 성능을 열람하지 않았다."
+}

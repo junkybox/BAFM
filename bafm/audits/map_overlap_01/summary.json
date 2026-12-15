@@ -1,0 +1,230 @@
+{
+  "train_maps": 4000,
+  "test_maps": 100,
+  "cross_folder_duplicate_groups": {
+    "file_sha256": 0,
+    "pixel_sha256": 0,
+    "occupancy_sha256": 0,
+    "layout_sha256": 0
+  },
+  "flagged_near_test": 0,
+  "exact_layout_overlapping_test": 0,
+  "final_test_candidates": 95,
+  "used_test_nearest": [
+    {
+      "test_path": "maps_test/1.png",
+      "test_index": 0,
+      "nearest": [
+        {
+          "train_path": "maps_train/3512.png",
+          "train_index": 2793,
+          "normalized_free_iou": 0.551362279772793,
+          "transform": 6
+        },
+        {
+          "train_path": "maps_train/3513.png",
+          "train_index": 2794,
+          "normalized_free_iou": 0.551362279772793,
+          "transform": 4
+        },
+        {
+          "train_path": "maps_train/3514.png",
+          "train_index": 2795,
+          "normalized_free_iou": 0.551362279772793,
+          "transform": 2
+        },
+        {
+          "train_path": "maps_train/3515.png",
+          "train_index": 2796,
+          "normalized_free_iou": 0.551362279772793,
+          "transform": 0
+        },
+        {
+          "train_path": "maps_train/3147.png",
+          "train_index": 2387,
+          "normalized_free_iou": 0.5144899536321483,
+          "transform": 4
+        }
+      ],
+      "nearest_used": {
+        "train_path": "maps_train/1000.png",
+        "train_index": 3,
+        "normalized_free_iou": 0.3898576512455516,
+        "transform": 3
+      },
+      "flagged": false
+    },
+    {
+      "test_path": "maps_test/10.png",
+      "test_index": 1,
+      "nearest": [
+        {
+          "train_path": "maps_train/2810.png",
+          "train_index": 2013,
+          "normalized_free_iou": 0.5793523294157437,
+          "transform": 6
+        },
+        {
+          "train_path": "maps_train/2811.png",
+          "train_index": 2014,
+          "normalized_free_iou": 0.5793523294157437,
+          "transform": 4
+        },
+        {
+          "train_path": "maps_train/2812.png",
+          "train_index": 2015,
+          "normalized_free_iou": 0.5793523294157437,
+          "transform": 2
+        },
+        {
+          "train_path": "maps_train/2813.png",
+          "train_index": 2016,
+          "normalized_free_iou": 0.5793523294157437,
+          "transform": 0
+        },
+        {
+          "train_path": "maps_train/3450.png",
+          "train_index": 2724,
+          "normalized_free_iou": 0.5590721093328538,
+          "transform": 6
+        }
+      ],
+      "nearest_used": {
+        "train_path": "maps_train/10.png",
+        "train_index": 1,
+        "normalized_free_iou": 0.5335404248173957,
+        "transform": 6
+      },
+      "flagged": false
+    },
+    {
+      "test_path": "maps_test/100.png",
+      "test_index": 2,
+      "nearest": [
+        {
+          "train_path": "maps_train/3270.png",
+          "train_index": 2524,
+          "normalized_free_iou": 0.5288733566317191,
+          "transform": 6
+        },
+        {
+          "train_path": "maps_train/3271.png",
+          "train_index": 2525,
+          "normalized_free_iou": 0.5288733566317191,
+          "transform": 4
+        },
+        {
+          "train_path": "maps_train/3272.png",
+          "train_index": 2526,
+          "normalized_free_iou": 0.5288733566317191,
+          "transform": 2
+        },
+        {
+          "train_path": "maps_train/3273.png",
+          "train_index": 2527,
+          "normalized_free_iou": 0.5288733566317191,
+          "transform": 0
+        },
+        {
+          "train_path": "maps_train/1642.png",
+          "train_index": 715,
+          "normalized_free_iou": 0.5145826056584003,
+          "transform": 1
+        }
+      ],
+      "nearest_used": {
+        "train_path": "maps_train/10.png",
+        "train_index": 1,
+        "normalized_free_iou": 0.4355914067001399,
+        "transform": 0
+      },
+      "flagged": false
+    },
+    {
+      "test_path": "maps_test/11.png",
+      "test_index": 3,
+      "nearest": [
+        {
+          "train_path": "maps_train/2354.png",
+          "train_index": 1506,
+          "normalized_free_iou": 0.6144374051931828,
+          "transform": 6
+        },
+        {
+          "train_path": "maps_train/2355.png",
+          "train_index": 1507,
+          "normalized_free_iou": 0.6144374051931828,
+          "transform": 4
+        },
+        {
+          "train_path": "maps_train/2356.png",
+          "train_index": 1508,
+          "normalized_free_iou": 0.6144374051931828,
+          "transform": 2
+        },
+        {
+          "train_path": "maps_train/2357.png",
+          "train_index": 1509,
+          "normalized_free_iou": 0.6144374051931828,
+          "transform": 0
+        },
+        {
+          "train_path": "maps_train/3090.png",
+          "train_index": 2324,
+          "normalized_free_iou": 0.5594978641792346,
+          "transform": 6
+        }
+      ],
+      "nearest_used": {
+        "train_path": "maps_train/100.png",
+        "train_index": 2,
+        "normalized_free_iou": 0.46067121132669114,
+        "transform": 5
+      },
+      "flagged": false
+    },
+    {
+      "test_path": "maps_test/12.png",
+      "test_index": 4,
+      "nearest": [
+        {
+          "train_path": "maps_train/3046.png",
+          "train_index": 2275,
+          "normalized_free_iou": 0.5819505899705014,
+          "transform": 6
+        },
+        {
+          "train_path": "maps_train/3047.png",
+          "train_index": 2276,
+          "normalized_free_iou": 0.5819505899705014,
+          "transform": 4
+        },
+        {
+          "train_path": "maps_train/3048.png",
+          "train_index": 2277,
+          "normalized_free_iou": 0.5819505899705014,
+          "transform": 2
+        },
+        {
+          "train_path": "maps_train/3049.png",
+          "train_index": 2278,
+          "normalized_free_iou": 0.5819505899705014,
+          "transform": 0
+        },
+        {
+          "train_path": "maps_train/2810.png",
+          "train_index": 2013,
+          "normalized_free_iou": 0.5611670363419212,
+          "transform": 6
+        }
+      ],
+      "nearest_used": {
+        "train_path": "maps_train/1002.png",
+        "train_index": 5,
+        "normalized_free_iou": 0.4509688289806234,
+        "transform": 1
+      },
+      "flagged": false
+    }
+  ]
+}

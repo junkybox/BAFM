@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bafm-exploration"
+version = "0.1.0"
+description = "Belief-conditioned active frontier sequence planning research prototype"
+readme = "README.md"
+requires-python = ">=3.11"
+license = {file = "LICENSE"}
+dependencies = ["torch>=2.4", "numpy", "scipy", "scikit-image", "matplotlib", "imageio", "Pillow"]
+
+[tool.setuptools]
+py-modules = ["parameter"]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["bafm*", "classes*", "diffusion_policy*"]
+
+[tool.setuptools.package-data]
+bafm = ["configs/*.json", "audits/*/*.json", "*.md"]

@@ -1,0 +1,22 @@
+{
+  "runs": [
+    {
+      "date": "2026-10-20",
+      "comparisons": 25,
+      "episodes_verified": 125,
+      "manifest": "runs/bafm/visualizations/2026-10-20/legacy_sweep_01/comparisons/manifest.json"
+    },
+    {
+      "date": "2026-10-21",
+      "comparisons": 25,
+      "episodes_verified": 125,
+      "manifest": "runs/bafm/visualizations/2026-10-21/dev_2gpu_01/comparisons/manifest.json"
+    }
+  ],
+  "unit_tests": {
+    "passed": 10,
+    "skipped_cuda": 1
+  },
+  "alignment": "decision index",
+  "visual_inspection": "Current map 0 seed 0, decision 40: all five panels readable."
+}

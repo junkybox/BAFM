@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1890" height="2304" viewBox="0 0 960 1170">
+ <defs><marker id="arrow" orient="auto" markerWidth="6" markerHeight="6" refX="5.5" refY="3"><path d="M0,0 L6,3 L0,6 Z" fill="black"/></marker></defs>
+ <rect width="960" height="1170" fill="white"/>
+<rect x="20" y="24" width="920" height="524" stroke="black" stroke-width="2.5" stroke-dasharray="none" fill="none"/>
+<text xml:space="preserve" x="480" y="74.52" font-family="Noto Sans CJK KR" font-weight="400" font-size="28" text-anchor="middle" fill="black">경유에 따른 추가 거리</text>
+<circle cx="165" cy="270" r="36" fill="white" stroke-width="3" stroke="black"/>
+<text xml:space="preserve" x="165" y="279.86" font-family="Noto Sans CJK KR" font-weight="400" font-size="29" text-anchor="middle" fill="black">r</text>
+<circle cx="408" cy="270" r="36" fill="white" stroke-width="3" stroke="black"/>
+<text xml:space="preserve" x="408" y="279.86" font-family="Noto Sans CJK KR" font-weight="400" font-size="29" text-anchor="middle" fill="black">x</text>
+<circle cx="797" cy="270" r="36" fill="white" stroke-width="3" stroke="black"/>
+<text xml:space="preserve" x="797" y="279.86" font-family="Noto Sans CJK KR" font-weight="400" font-size="29" text-anchor="middle" fill="black">a</text>
+<path d="M372 270 H201" fill="none" stroke-width="2.8" stroke="black" stroke-dasharray="none" marker-end="url(#arrow)"/>
+<text xml:space="preserve" x="285" y="242.5" font-family="Noto Sans CJK KR" font-weight="400" font-size="25" text-anchor="middle" fill="black">4 m</text>
+<path d="M444 270 H761" fill="none" stroke-width="2.8" stroke="black" stroke-dasharray="none" marker-end="url(#arrow)"/>
+<text xml:space="preserve" x="600" y="242.16" font-family="Noto Sans CJK KR" font-weight="400" font-size="24" text-anchor="middle" fill="black">106.833 m</text>
+<path d="M165 234 V144 H797 V234" fill="none" stroke-width="2.8" stroke="black" stroke-dasharray="12 8" marker-end="url(#arrow)"/>
+<text xml:space="preserve" x="480" y="122.16" font-family="Noto Sans CJK KR" font-weight="400" font-size="24" text-anchor="middle" fill="black">110.833 m</text>
+<text xml:space="preserve" x="480" y="376.52" font-family="Noto Sans CJK KR" font-weight="400" font-size="28" text-anchor="middle" fill="black">Δd = d(x,r) + d(r,a) − d(x,a)</text>
+<text xml:space="preserve" x="480" y="435.5" font-family="Noto Sans CJK KR" font-weight="400" font-size="25" text-anchor="middle" fill="black">Δd = 4 + 110.833 − 106.833 = 8 m</text>
+<text xml:space="preserve" x="480" y="502.48" font-family="Noto Sans CJK KR" font-weight="400" font-size="22" text-anchor="middle" fill="black">x   현재 위치          r   기준 관측점          a   대안 관측점</text>
+<rect x="20" y="585" width="920" height="546" stroke="black" stroke-width="2.5" stroke-dasharray="none" fill="none"/>
+<text xml:space="preserve" x="480" y="639.52" font-family="Noto Sans CJK KR" font-weight="400" font-size="28" text-anchor="middle" fill="black">기준 관측점의 단일 관측</text>
+<rect x="86" y="727" width="72" height="72" stroke="black" stroke-width="2.5" stroke-dasharray="none" fill="none"/>
+<text xml:space="preserve" x="122" y="772.18" font-family="Noto Sans CJK KR" font-weight="400" font-size="27" text-anchor="middle" fill="black">r</text>
+<rect x="158" y="727" width="72" height="72" stroke="black" stroke-width="2.5" stroke-dasharray="none" fill="none"/>
+<text xml:space="preserve" x="194" y="772.18" font-family="Noto Sans CJK KR" font-weight="400" font-size="27" text-anchor="middle" fill="black">F</text>
+<rect x="230" y="727" width="72" height="72" stroke="black" stroke-width="2.5" stroke-dasharray="none" fill="none"/>
+<text xml:space="preserve" x="266" y="772.18" font-family="Noto Sans CJK KR" font-weight="400" font-size="27" text-anchor="middle" fill="black">F</text>
+<rect x="302" y="727" width="72" height="72" stroke="black" stroke-width="2.5" stroke-dasharray="none" fill="none"/>
+<text xml:space="preserve" x="338" y="772.18" font-family="Noto Sans CJK KR" font-weight="400" font-size="27" text-anchor="middle" fill="black">F</text>
+<rect x="374" y="727" width="72" height="72" stroke="black" stroke-width="2.5" stroke-dasharray="none" fill="none"/>
+<text xml:space="preserve" x="410" y="772.18" font-family="Noto Sans CJK KR" font-weight="400" font-size="27" text-anchor="middle" fill="black">?</text>
+<rect x="446" y="727" width="72" height="72" stroke="black" stroke-width="2.5" stroke-dasharray="none" fill="none"/>
+<text xml:space="preserve" x="482" y="772.18" font-family="Noto Sans CJK KR" font-weight="400" font-size="27" text-anchor="middle" fill="black">?</text>
+<rect x="518" y="727" width="72" height="72" stroke="black" stroke-width="2.5" stroke-dasharray="none" fill="none"/>
+<text xml:space="preserve" x="554" y="772.18" font-family="Noto Sans CJK KR" font-weight="400" font-size="27" text-anchor="middle" fill="black">?</text>
+<rect x="590" y="727" width="72" height="72" stroke="black" stroke-width="2.5" stroke-dasharray="none" fill="none"/>
+<rect x="590" y="727" width="72" height="72" fill="black"/>
+<rect x="662" y="727" width="72" height="72" stroke="black" stroke-width="2.5" stroke-dasharray="none" fill="none"/>
+<text xml:space="preserve" x="698" y="772.18" font-family="Noto Sans CJK KR" font-weight="400" font-size="27" text-anchor="middle" fill="black">?</text>
+<rect x="734" y="727" width="72" height="72" stroke="black" stroke-width="2.5" stroke-dasharray="none" fill="none"/>
+<text xml:space="preserve" x="770" y="772.18" font-family="Noto Sans CJK KR" font-weight="400" font-size="27" text-anchor="middle" fill="black">?</text>
+<rect x="806" y="727" width="72" height="72" stroke="black" stroke-width="2.5" stroke-dasharray="none" fill="none"/>
+<text xml:space="preserve" x="842" y="772.18" font-family="Noto Sans CJK KR" font-weight="400" font-size="27" text-anchor="middle" fill="black">?</text>
+<path d="M122 727 V690 H590 V720" fill="none" stroke-width="2.8" stroke="black" stroke-dasharray="none" marker-end="url(#arrow)"/>
+<text xml:space="preserve" x="480" y="866.48" font-family="Noto Sans CJK KR" font-weight="400" font-size="22" text-anchor="middle" fill="black">F   자유 격자           ?   미관측 격자           검은 칸   점유 격자</text>
+<text xml:space="preserve" x="480" y="920.82" font-family="Noto Sans CJK KR" font-weight="400" font-size="23" text-anchor="middle" fill="black">한 광선에서 계수한 미관측 격자 3개</text>
+<text xml:space="preserve" x="480" y="992.82" font-family="Noto Sans CJK KR" font-weight="400" font-size="23" text-anchor="middle" fill="black">전체 광선의 중복 제거 후 87개</text>
+<text xml:space="preserve" x="480" y="1059.86" font-family="Noto Sans CJK KR" font-weight="400" font-size="29" text-anchor="middle" fill="black">U = 87 × (0.4 m)² = 13.92 m²</text>
+</svg>

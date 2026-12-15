@@ -1,0 +1,13 @@
+{
+  "stage": "complete",
+  "pid": 1364029,
+  "requested_training_episodes": 5000,
+  "requested_validation_episodes": 500,
+  "requested_epochs": 200,
+  "completed_training_episodes": 5000,
+  "completed_validation_episodes": 500,
+  "decisions": 609245,
+  "collection_workers": 8,
+  "collection_seconds": 65566.16116170865,
+  "elapsed_seconds": 73288.01668614615
+}
